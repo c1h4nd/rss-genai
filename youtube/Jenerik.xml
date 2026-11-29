@@ -4,7 +4,38 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Sun, 29 Nov 2026 00:48:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:51:01 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / Ray Dalio's Holy Grail of Investing</title>
+      <link>https://www.youtube.com/watch?v=SMlulTNl95A</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=SMlulTNl95A</guid>
+      <pubDate>Sat, 28 Nov 2026 21:37:40 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/SMlulTNl95A/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-11-28T21:37:40+00:00</p>
+<p>Finansal mekanikler ve "history rhymes": Finansal dünyada fundamental cause-effect ilişkileri tekrarlanır; örneğin borç alanın geri ödemesi gerekir ve hükümetlerin de borcunu ödemesi gerekir ama onların printing press'i vardır [00:08].</p>
+<p>Kendi sayını ("your number") bilmek ve güvenlik ağı kurmak: İlk adım, hiç para gelmese aileniz ve sizin kaç hafta, ay veya yıl idare edebileceğinizi hesaplamaktır [00:33]. Success'in para veya status'a bağlı olmadığını vurgulayarak, kötü senaryoda bile güvende olduğunuzu bilmenin freedom, security ve peace of mind sağladığını belirtir [01:08].</p>
+<p>Inflation ve worst-case buying power hesabı: Paraya bakarken storing buying power açısından inflation sonrası getiriyi düşünmek gerekir [01:33]. Örnek olarak inflation'ın yılda yaklaşık %3 erittiğini, varlıkların inip çıkabileceğini ve worst case'te buying power'ın %50 düşebileceğini hesaba katmak gerektiğini söyler [01:48].</p>
+<p>İki aşamalı portföy yaklaşımı ve All-Weather Portfolio: Önce güvende olacağınız bir base portfolio kurup ardından daha fazla risk alabileceğiniz ikinci bir yapıya geçmeyi önerir [03:17]. onlarca yıl fırtınalara dayanmak üzere tasarlanan All-Weather Portfolio'da return azaltmadan risk düşürmenin hedeflendiğini anlatır [03:32].</p>
+<p>"Holy Grail of Investing" ve diversification kuralı: Eşit derecede iyi ama birbirinden farklı hareket eden yatırımlarla aynı return'ü daha az riskle elde edebilirsiniz [03:53]. Mantrası, 10 to 15 good uncorrelated investments'ın riski yaklaşık five times (1/5'ine) düşürmesidir [04:26].</p>
+<p>Humility ve piyasaların zero-sum doğası: Piyasalarda rekabet etmenin Olympics'te yarışmaktan zor olduğunu, birinin daha iyi return elde etmesi için başkasının daha kötü return alması gereken zero-sum bir durum bulunduğunu (örneğin active management zorluğu) ifade eder [04:58]. Stocks gibi bir asset class'ın bile real dollars bazında sık sık %50-%70 düşebileceğini hatırlatır ve bonds ile risk balance yapmanın önemine değinir [05:25].</p>
+<p>Gold rolü ve %10-%15 oranı: Credit system normal işlerken çoğu financial market iyi gider ama aşırı debt ve büyük sorunlar olduğunda gold bir store of value ve effective diversifier olarak öne çıkar [06:05]. Geleneksel bir portföyde yaklaşık 10 to 15% oranında gold bulundurmanın hem iyi hem kötü zamanlara karşı diversifier sağladığını söyler [06:37].</p>
+<p>Crypto vs. Gold ve Bitcoin: Zor zamanlarda ownership privacy aransa da gold'un central banks tarafından elde tutulabildiğini ve başkasının bir şey vermesine bağımlı olmayan tek investment asset olduğu yönünde bir söz bulunduğunu aktarır [07:08]. Crypto'nun sahipliğinin ve işlemlerinin izlenebilmesi, yasal yollarla alınabilmesi gibi nedenlerle gold'un yerini alamayacağını; kendisinde gold'a kıyasla çok daha küçük miktarda Bitcoin bulunduğunu ama debt ve credit sorunlarına karşı nontraditional money tipi yatırımların diversifier olarak yer almasının önemli olduğunu belirtir [07:41].</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / I Cloned TradingView and Made It FREE (Insanely Cool)</title>
+      <link>https://www.youtube.com/watch?v=ifQKpTFfBdQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=ifQKpTFfBdQ</guid>
+      <pubDate>Sat, 28 Nov 2026 21:37:09 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/ifQKpTFfBdQ/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-11-28T21:37:09+00:00</p>
+<p>Konunun arka planı ve güvenlik vurgusu: Konuşmacı, X'te popüler olan birinin TradingView'i REA (Reverse Engineer Anything) yaklaşımıyla reverse engineer etmesinden yola çıkarak kendi sürümünü oluşturduğunu anlatıyor. İlk sürümde güvenlik sorunları gördüğünü, bu yüzden aynı mekanikleri kullanarak kendi kurulumunu daha güvenli (ironclad) hale getirdiğini belirtiyor.</p>
+<p>Ücretsiz prompt ve kurulum süreci: Açıklamanın üst kısmındaki bağlantı veya ekrandaki QR kod üzerinden gidilen sayfada ad, soyad ve e-posta girildiğinde ücretsiz bir prompt açılıyor. Bu prompt'un tek seferde yapıştırılmasıyla Windows, Mac, Linux, Claude Code ve Codex gibi ortamlarda yerel kurulumun yapıldığı (Claude Code'da yaklaşık 1 dakika, Codex'te yavaşlığı nedeniyle yaklaşık 6 dakika sürdüğü) ifade ediliyor.</p>
+<p>Kurulum sırasında özelleştirme ve demo: Kurulum esnasında hangi piyasaların/varlıkların işlem gördüğü gibi sorular soruluyor; konuşmacı demo için karışık bir yapı seçip watchlist'e XRP, Solana ve Apple ekliyor. Uygulamanın tarayıcıdaki bir web sitesi yerine doğrudan kullanıcının kendi bilgisayarında çalıştığı vurgulanıyor.</p>
+<p>TradingView benzeri özellikler: Oluşturulan yerel terminalde tek ekranda 16'ya kadar chart, istenen time frame (örneğin 1 dakikalık), sınırsız/yüksek sayıda indicator (konuşmacı chart başına 59 indicator ve limitsiz yapıdan söz ediyor), çizim araçları, webhook destekli alert ve desktop notification, bar replay, strategy tester, screener (örneğin top 100 crypto içinde Bollinger bandwidth 21'in 38'in altında olduğu tarama ve 72 eşleşme gösterimi), heat map, seasonals, financials, indicator editor ve paper trading gibi araçlar gösteriliyor.</p>
+<p>Doğal dil ile tasarım ve strategy oluşturma: Kullanıcıların menülerle uğraşmak yerine doğal dil veya sesle Claude'a komut vererek arayüzü ve stratejileri değiştirebildiği gösteriliyor. Demoda ekranın siyah arka plan ve neon yeşil Matrix stiline çevrilmesi, EMA cross stratejisinin test edilmesi ve rubber band snap adlı strateji/indicator'ın grafikte al/sat sinyalleriyle gösterilmesi örneklendiriliyor.</p>
+<p>Quantitative analysis ve backtest kontrolleri: Standart backtest'lerin fee ve yüksek frekanslı işlemlerdeki maliyetleri hesaba katmayarak yanıltıcı sonuç verebildiği belirtiliyor. Konuşmacının PTQ yazılımından getirdiği 5 hedge fund / quantitative kontrolünün (overfitting, deflated Sharpe, cost stress, nearby settings ve Monte Carlo simülasyonları gibi) ücretsiz eklendiği ve stratejilerin canlı işleme geçmeden önce bu 5 kontrolü geçmesinin hedeflendiği anlatılıyor.</p>
+<p>Gerçek işlem bağlantısı (PTQ), akademi ve yarışma: Kendi geliştirdiği PTQ sistemine lisans anahtarıyla bağlanarak gerçek işlemlerin yürütülebildiği aktarılıyor. Ayrıca AI quant odaklı 7 günlük kurs/akademi, koçluk çağrıları, leaderboard ve ayda 29 dolarlık üyelikle aylık 500 dolar ödüllü strategy yarışması bulunduğu belirtiliyor.</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / Only 1% Of People Know These 5 Body Language Secrets (COMMAND ANY ROOM)</title>
       <link>https://www.youtube.com/watch?v=lvNVIUgMmq4</link>
