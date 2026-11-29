@@ -4,7 +4,23 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Sun, 29 Nov 2026 23:33:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:36:02 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / Türkiye’nin Yerli Çipi ÇELİK: Arçelik’e 53 Numune, Hedef 30 Milyon! Yongatek’in Hikâyesi</title>
+      <link>https://www.youtube.com/watch?v=UxIk8dj-9yc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=UxIk8dj-9yc</guid>
+      <pubDate>Sun, 29 Nov 2026 20:26:12 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/UxIk8dj-9yc/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-11-29T20:26:12+00:00</p>
+<p>Açılış ve "53 numune" irsaliyesi: 2026 sonbaharında İstanbul'da tasarlanmış 53 kontrol çipinin Arçelik'e sevk edilmesiyle hikâye açılıyor; hedef yıllık yaklaşık 30 milyon adet seviyesine ulaşmak. Çip krizinin (örneğin 2021'de otomotivdeki tedarik aksaklıkları ve eksik donanımlar) ikinci ve güvenilir tedarikçilerin önemini nasıl artırdığı vurgulanıyor.</p>
+<p>Yongatek'in kuruluşu ve "fabless" modeli: 2014'te Ericsson'un Türkiye'deki bazı mikroelektronik faaliyetlerini sonlandırma kararı sonrası Ali Baran ve dört mühendis arkadaşının Yongatek'i kurması anlatılıyor. Kendi fabrikasını kurmak yerine (örneğin Malezya'da işbirliği yapılan tesisin 1,6 milyar dolarlık ölçeğine dikkat çekilerek) tasarım odaklı ilerlemenin avantajları ve fabrika kapasitesi/takvimine bağımlılık gibi zorlukları ele alınıyor.</p>
+<p>Erken dönem projeleri ve TSMC / Silterra adımları: Büyük adetli ürünlerden önce görüntü işleme, haberleşme ve hedef takip çözümleri geliştirilmesi, ASELSAN'a video işleme sistemleri sağlanması ve 2019'da Malezya'daki Silterra işbirliği aktarılıyor. Kurucu ortak Rıfat Demircioğlu'nun anlattığı görüntü sıkıştırma devreleri ile RISC-V tabanlı işlemciyi birleştiren çipin TSMC hattında üretilip 2022'de olumlu saha sonuçları vermesi inceleniyor.</p>
+<p>Mikrodenetleyici pazarı, ÇENTİK ailesi ve Arçelik süreci: 2023'te kameralardan daha yüksek adetli mikrodenetleyicilere yöneliş; bu çiplerde hız rekorundan ziyade buzdolabı gibi beyaz eşyalarda uzun yıllar hatasız çalışma ve güvenilirliğin kritik olduğu belirtiliyor. NXP, Renesas ve STMicroelectronics gibi yerleşik oyuncular karşısında düşük maliyetli ÇENTİK ailesi (Skywater 130 nm denemeleri, Ocak 2024'te Dubai merkezli müşteri ve yaklaşık 25 milyon adetlik beyaz eşya hedefi) anlatılıyor; Nisan 2024'te Arçelik ile 2 yıllık ortak tasarım projesinin başlaması ve Temmuz ayında destek belgelerinin alınması vurgulanıyor.</p>
+<p>ÇELİK çipi, RISC-V, FPGA doğrulaması ve MPW üretimi: ÇENTİK ailesinden çıkan ÇELİK'in 32 bitlik RISC-V işlemci mimarisine dayandığı, ancak tek başına açık komut mimarisinin yetmediği; geliştirme kartları, bağlantı araçları ve yazılım katmanının da hazırlandığı aktarılıyor. Fiziksel çip öncesinde FPGA üzerinde doğrulama yapılması ve ilk üretim maliyetini düşürmek için MPW (çok projeli silikon pul) yönteminin kullanılması anlatılıyor.</p>
+<p>Eylül 2026 ilk silikon, saha testleri ve değişen takvim: Eylül 2026'da paketlenmiş ilk ÇELİK örneklerinin gelmesi, ilk silikon testlerinden olumlu sonuç alınması (Ali Baran'ın "Bebeğimiz bize göz kırptı" paylaşımı) ve Arçelik ile Beko ekiplerine 53 adetlik numunenin saha testleri için teslim edilmesi detaylandırılıyor. Proje operasyonunu yürüten Emine Gündüz Akkuş'un 2,5 yıllık kapanış raporu paylaşılırken, seri üretim takviminin 2025 sonu/2026 hedeflerinden Ekim 2026 itibarıyla 2027'de milyon adetlik teslimat ve 2028-2029'da yaklaşık 30 milyon adet ölçeğine evrildiği belirtiliyor.</p>
+<p>SAKA, EMPA Elektronik işbirliği ve yatırım haberi: Aynı dönemde dijital bağlantıları yeniden programlanabilen FPGA türündeki SAKA tasarımının ilk silikona ulaştığı; savunma ve haberleşmede dışa bağımlılığı azaltmak için Avrupa ortaklıkları ve Open FPGA gibi açık araçlarla ilerlenirken yabancı ortaklıklara da ihtiyaç duyulduğu aktarılıyor. 2026'da EMPA Elektronik ile geliştirme ve satış kanalları için niyet mektubu duyurulması ile 20 Kasım'da arkasında savunma sanayi kuruluşları da bulunan bir girişim sermayesi fonundan yatırım alınması (tutar açıklanmadan) değerlendiriliyor.</p>
+<p>Kapanış ve temel soru: 53 numunenin milyonlarca adetlik kesin sipariş anlamına gelmediği, asıl sınavın saha testleri ve ticari/üretim sürekliliği olduğu vurgulanarak yerli çipin başarısının ilk çalışmasıyla mı yoksa müşterinin ikinci kez sipariş vermesiyle mi ölçüleceği sorusuyla video tamamlanıyor.</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / 10 Online Jobs You Can Do 24/7</title>
       <link>https://www.youtube.com/watch?v=yzmm9hyRZgY</link>
