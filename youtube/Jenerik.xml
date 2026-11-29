@@ -4,7 +4,25 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Sun, 29 Nov 2026 00:09:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:12:01 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / 4.000 Saat Yapay Zekâ Kullandım: İnsanların %99'u Hâlâ Yanlış Kullanıyor</title>
+      <link>https://www.youtube.com/watch?v=EDnwLUeXziM</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=EDnwLUeXziM</guid>
+      <pubDate>Sat, 28 Nov 2026 21:09:52 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/EDnwLUeXziM/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-11-28T21:09:52+00:00</p>
+<p>Chat arayüzü (1. seviye): Yapay zekayı yalnızca sohbet penceresinde mail, teklif, sunum yazdırmak veya soru sormak için kullanmak kapasitenin yaklaşık %1'idir [00:00], [00:08]. Bu seviyede çıktıyı kontrol etmek, revize vermek ve kopyala-yapıştır yapmak için başında fiziksel olarak oturmak gerekir [01:34].</p>
+<p>Kod / çalışma alanı ve yerel klasör (2. seviye): Konuşmacı bunu Claude üzerinden anlatır [00:51]. Kod bilgisi gerekmez; bilgisayarda "ofis ortamı" gibi bir klasör tanımlanıp araca bağlandığında yapay zeka yerelde tarayıcı, dosya ve diğer araçlarla çalışarak iş teslim edebilen bir çalışana dönüşür [02:29], [02:58], [05:11].</p>
+<p>Uzmanlık ve ölçeklendirme: Bu yaklaşım iki fayda sağlar: uzmanlık gerektiren bilmediğiniz işleri yaptırmak ve ekip/çalışan sayısını artırmadan 5x, 10x veya 20x çıktı alabilecek bir iş akışı/agent düzeni kurmak [03:23], [04:14].</p>
+<p>Skills ve süreç dokümantasyonu (3. seviye): Kendi iş akışınızı veya kurallarınızı (örneğin video üretirken senaryo, görsel ve ses adımlarındaki kontrol kurallarını) dokümante edip skills olarak kaydettiğinizde, süreç tekrarlanabilir hale gelir ve hazır ya da paylaşılan skill'lerden de yararlanılabilir [06:59], [08:35], [09:19].</p>
+<p>Agent iş akışları: Tek bir istemle birden fazla agent'ın (örneğin patron, senaryocu, denetleyici, görsel üretici, video yapıcı rolleriyle) birlikte çalışarak uçtan uca çıktı üretmesi sağlanabilir [10:12].</p>
+<p>Model seçimi ve effort ayarı: Yüksek kapasiteli modeller (örneğin Opus 5.5) yaratıcı ve analiz gerektiren işlerde, daha hafif modeller (örneğin Haiku / "HighQ" olarak telaffuz edilen model) ise kurallı denetleme gibi işlerde kredi tasarrufu için birlikte kullanılabilir; effort ayarında medium veya high seviyeler pratik olarak yeterlidir [12:07], [12:51].</p>
+<p>Context yönetimi: Sohbet uzadıkça dolan context penceresi modelin sohbeti taramasını zorlaştırır ve kaliteyi düşürebilir; iş bittikten sonra yeni bir sekme/chat açmak ve kuralları skill'lerde tutmak önerilir [13:16].</p>
+<p>Remote control ve uzaktan tetikleme: Uzun süren işlerde bilgisayar başında beklemeden telefondan müdahale etmek için remote control açılabilir; hatta Telegram gibi kanallardan mesajla süreç başlatıp tamamlandığında teslim alınabilir [14:23], [15:48].</p>
+<p>Genel bakış: Konuşmacı yapay zekayı 1990'lardaki internet ve sanayi devrimindeki makinelere benzetir; öğrenciden işletme sahibine kadar herkesin tekrarlanabilir işleri devretme potansiyelini değerlendirmesi gerektiğini vurgular ve kendi kurduğu sistemlerin detaylarını sonraki videolara bırakır [16:23], [18:33].</p>
+<p>http://www.youtube.com/watch?v=EDnwLUeXziM</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / En İyi Trading Stratejisi Nedir? | ICT vs Orderflow Gerçeği</title>
       <link>https://www.youtube.com/watch?v=vhaPSbEFQqk</link>
