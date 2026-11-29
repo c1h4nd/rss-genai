@@ -4,7 +4,56 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Sun, 29 Nov 2026 11:42:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:45:01 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / Do THIS Every Morning to Burn Visceral Fat &amp; Clear Brain Fog</title>
+      <link>https://www.youtube.com/watch?v=sluOCy_nXHU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=sluOCy_nXHU</guid>
+      <pubDate>Sun, 29 Nov 2026 08:40:21 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/sluOCy_nXHU/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-11-29T08:40:21+00:00</p>
+<p>Intermittent fasting ve caloric deficit: Konuşmacıya göre intermittent fasting, kalori saymakla uğraşmadan caloric deficit oluşturmanın pratik bir yolu. Öğün atlarken yediği öğünlerde yeterli nutrients ve protein almaya dikkat ettiğini söylüyor.</p>
+<p>Metabolic switch ve ketosis: Uyku ve açlık sırasında yaklaşık 10–12 saat içinde karaciğerdeki glycogen tükenince "metabolic switch" gerçekleşiyor; vücut glucose ve carbohydrates yerine fatty acids kullanmaya, adipose tissue ve visceral fat depolarını mobilize etmeye ve ketones üretmeye (ketosis) başlıyor. Glycogen tükenme süresi, tüketilen carbohydrates/refined sugar miktarına ve physical activity düzeyine göre değişebiliyor.</p>
+<p>Sabah açlığı, brain fog ve odaklanma: Konuşmacı genellikle günde yaklaşık 16 saat fasted kalıp yemeklerini 8 saatlik pencerede yiyor. Ketones beyne kolay kullanılabilir enerji sağlarken, evrimsel olarak yiyecek arama/hayatta kalma bağlamında uyanıklık sinyali veriyor; ayrıca GABA düzeyini artırarak arka plandaki kaygıyı (anxiety) düşürmeye, daha sakin hissetmeye ve sabahları daha net odaklanıp iş yapmaya yardımcı olduğunu belirtiyor.</p>
+<p>Onarım süreci (repair state) ve yaşlanma: Fed state anabolic growth için gerekli olsa da growth ile birlikte oluşan hasarın onarılması için fasted state ve repair sürecine zaman tanımak gerektiğini vurguluyor; uyanır uyanmaz yemek yemenin bu onarım süresini kısalttığını ifade ediyor.</p>
+<p>Fasted aerobic endurance exercise ve mitochondrial adaptations: Running, biking, swimming gibi aerobic endurance çalışmalarını (örneğin 3 millik koşular gibi daha kısa/orta seanslarda; 10 mil gibi uzun koşularda yakıt gerektiğini belirterek) fasted yapmanın yağ yakımı ve oksidasyonunu artırdığını, anti-inflammatory ve antioxidant yolakları aktive ettiğini ve mitochondrial adaptations (yeni ve sağlıklı mitochondria üretimi) açısından daha güçlü yanıtlar oluşturabildiğini anlatıyor.</p>
+<p>Kadınlar, hormonlar ve perimenopause deneyimi: Fasted antrenmanda vücudu dinlemek gerektiğini; kendisinin bazen antrenman öncesi yemek yediğini veya tam öğün yerine almond milk ile protein shake gibi hafif bir seçenek tercih edebildiğini söylüyor. Aşırı caloric deficit, yetersiz toparlanma/yakıt alımı ve çok yüksek hacimli egzersizin kadınlarda follicle stimulating hormone ve luteinizing hormone dengesini bozarak amenorrhea ve yumurtlamanın durmasına yol açabileceğini, bunu kendisinin de 20'li yaşlarının başında maraton koşarken yetersiz beslendiği dönemde yaşadığını paylaşıyor. Ayrıca 47 yaşında perimenopause döneminde karın bölgesindeki yağlanmayı önlemek için daha fazla çaba ve daha agresif bir yaklaşım gerektiğini belirtiyor.</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / The Complete Trading Math Roadmap</title>
+      <link>https://www.youtube.com/watch?v=4FJs4nd2uDA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=4FJs4nd2uDA</guid>
+      <pubDate>Sun, 29 Nov 2026 08:40:11 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/4FJs4nd2uDA/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-11-29T08:40:11+00:00</p>
+<p>Genel Çerçeve ve Amaç: Konuşmacı, trading'de veriden edge bulmak, backtesting yapmak, algorithm geliştirmek veya systematic bir yaklaşım izlemek için dört temel matematik alanını sıralıyor [00:00]. PhD gerekmediğini ancak kavramların doğru sırada öğrenilmesi gerektiğini vurguluyor; Jim Simons ve Renaissance Technologies'i (30 yılda yıllık ortalama %66 getiri örneğiyle) temel yapı taşlarının nereye varabileceğine örnek gösteriyor ve kendi 6 yıllık trading tecrübesi ile multi-6 figure yöneten 10 algorithm'ına dayanan bir roadmap sunuyor [00:18].</p>
+<ol>
+<li>Alan — Statistics and Probability (Signal vs. Noise): Her fiyat hareketinin sinyal ve rastgelelikten oluştuğunu, istatistiğin bunları ayırmaya yaradığını anlatıyor [01:08].</li>
+</ol>
+<p>Sample size ve Law of large numbers: 10 trade'lik 10'da 10 kazanan bir backtest'in yetersiz olduğunu; gerçek beklentiler için yıllara yayılan veri, yüzlerce/binlerce trade ve optimize edilmemiş out of sample veri gerektiğini belirtiyor [01:20].</p>
+<p>Central tendency ve Expected value: Outlier'ların çok olduğu trading'de (örneğin 9 küçük zarar ve 1 black swan) median'ın mean'e göre daha tipik bir sonuç verdiğini, mode'un nadiren kullanıldığını (örneğin yuvarlak sayılardaki fiyat kümelenmelerinde) ve expected value'nun temel formülünü ele alıyor [01:46].</p>
+<p>Variance, standard deviation ve correlation: Standard deviation'ın volatility ile ilişkisini, position sizing ve risk metriklerinin temelini açıklıyor [02:41]. Covariance ve correlation (-1 ile +1 arası) üzerinden yüksek korelasyonlu (örneğin 0.9) momentum stratejilerinin gerçek diversification sağlamayıp sadece boyutu büyüttüğünü, 0.2 gibi değerlerin ise gerçek çeşitlendirmeye daha yakın olduğunu örnekliyor [02:55].</p>
+<p>Probability distributions, Central limit theorem, Conditional probability, Bayes' theorem, MLE ve Regression: Gerçek getirilerin heavy-tailed olduğunu ve normal dağılım varsayımının çöküşleri küçümseyebileceğini; binomial ve uniform dağılımları; central limit theorem ile ortalama/portföy getirilerinin daha normalleşebileceğini anlatıyor [03:43]. Conditional probability ile VIX seviyelerine (örneğin VIX 30 üstü veya 15 altı) göre rejim filtrelemeyi, Bayes' theorem ile yeni bilgiyle (örneğin kazanç açıklamasıyla) olasılık güncellemeyi, maximum likelihood estimation (MLE) ile kayıp fonksiyonlarının mantığını ve linear ile logistic regression'ı özetliyor [04:31]. Ayrıca backtesting boot camp'inden bahsediyor [05:42].</p>
+<ol>
+<li>Alan — Linear Algebra (Portföyler ve Çoklu Stratejiler): Birden fazla pozisyon veya strateji yönetildiğinde devreye girdiğini belirtiyor [05:55].</li>
+</ol>
+<p>Scalars, vectors ve matrices: Tek gün/tek hisse getirisini scalar, 10 hissenin getirisi veya portföy ağırlıklarını vector, risk hesaplamalarını ise matrix ile ilişkilendiriyor [06:06].</p>
+<p>Matrix operations: Addition (sinyal/getiri birleştirme), multiplication (ağırlık uygulama) ve transpose (satır-sütun çevirme) işlemlerini, örneğin ağırlık vektörü ile getiri vektörü çarpımını anlatıyor [06:26].</p>
+<p>Eigenvalues, eigenvectors ve PCA/SVD: Portföyü hangi faktörlerin sürüklediğini ve gerçek diversification'ı görmek için eigenvalues/eigenvectors'u; SVD ve PCA (örneğin 50 gürültülü göstergeden varyansın %90'ını açıklayan 5 bağımsız faktör çıkarmak) yaklaşımlarını açıklıyor [06:46].</p>
+<ol>
+<li>Alan — Time Series Analysis (Piyasa Hafızası ve Rejimler): Fiyatların ve volatilitenin zamana bağlı yapısını inceliyor [07:26].</li>
+</ol>
+<p>Stationarity: İstatistiksel özelliklerin zamanla sabit kalması anlamına gelse de piyasaların volatilite değişimleri, kayan korelasyonlar ve değişen piyasa yapısı nedeniyle stationary olmadığını ve rejim değişimlerinin strategy decay'e yol açabildiğini vurguluyor [07:38].</p>
+<p>Autocorrelation, ARIMA ve GARCH: Autocorrelation ile pozitif değerlerin momentum'a, negatif değerlerin mean reversion'a, sıfırın random walk'a işaret ettiğini belirtiyor [07:56]. ARIMA'yı (AR, I, MA) ve volatilite kümelenmelerini modelleyen GARCH'ı (sakin dönemden sonra sakinlik, büyük hareketten sonra yüksek volatilite beklentisi ve volatiliteye göre position sizing) anlatıyor [08:06].</p>
+<p>Cointegration: İki hisse tek başına non-stationary / trendli olsa da (örneğin biri 50'den 150'ye, diğeri 45'ten 135'e giderken aradaki 5 dolarlık farkın kalması) aralarındaki farkın stationary olmasını ve bunun pairs trading'in temeli olduğunu örneklendiriyor [08:38].</p>
+<ol>
+<li>Alan — Risk Management Math: Yanlış boyutlandırmanın edge'i anlamsız kılabileceğini ve patlamayı önlemenin kritik olduğunu söylüyor [09:09].</li>
+</ol>
+<p>Value at Risk (VaR): Belirli güven düzeyinde beklenen maksimum kaybı (örneğin %95 VaR'ın 5.000 dolar olması durumunda %95 ihtimalle kaybın 5.000 doları geçmeyeceğini, %5 ihtimalle daha fazla kayıp yaşanabileceğini) açıklıyor [09:16].</p>
+<p>Sharpe ratio ve Maximum drawdown: Getiriden risksiz oran düşülüp volatiliteye bölünmesiyle bulunan Sharpe ratio'yu ve zirveden dibe en büyük düşüş olan maximum drawdown'ı (canlı trading'de bunun da aşılabileceği ve psikolojik dayanıklılık gerektiği) ele alıyor [09:31].</p>
+<p>Monte Carlo simulations: Tek bir backtest trade sırasının şansa bağlı olabileceğini; trade sıralarını karıştırıp binlerce simülasyon çalıştırarak olası sonuç aralığını ve henüz yaşanmamış olası en kötü drawdown'ı görmeye yaradığını anlatıyor [10:00].</p>
+<p>Kitap Önerileri ve Başlangıç İçin Minimum Adımlar: Ernest Chan'ın Quantitative Trading ve Algorithmic Trading kitaplarını, Robert Carver'ın Systematic Trading kitabını, Hamilton'ın Time Series Analysis kitabını, Analysis of Financial Time Series kitabını, Mathematics of Money Management kitabını ve Timothy Masters'ın Testing and Tuning Market Trading Systems kitabını öneriyor [10:36]. Başlangıç için her şeyi bilmeye gerek olmadığını; backtesting'e başlamak için minimum olarak mean, median, standard deviation, correlation, temel probability theory, Sharpe ratio ve maximum drawdown'ın yeterli olduğunu söylüyor [11:48].</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / How is ADHD Diagnosed? A Guide to ADHD Testing and Evaluations | Dr. Jared DeFife</title>
       <link>https://www.youtube.com/watch?v=sLZEIpBTUNk</link>
