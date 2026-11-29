@@ -4,7 +4,23 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Sun, 29 Nov 2026 00:27:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:30:02 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / He turned $400 into $200M, so I stole his Strategy</title>
+      <link>https://www.youtube.com/watch?v=H_w4c63UF2c</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=H_w4c63UF2c</guid>
+      <pubDate>Sat, 28 Nov 2026 21:13:17 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/H_w4c63UF2c/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-11-28T21:13:17+00:00</p>
+<p>1983 Turtle Trading deneyi: Richard Dennis ve William Eckhart, iyi trader'ların doğuştan mı geldiğini yoksa eğitilerek mi yetiştiğini kanıtlamak için Wall Street Journal'a ilan verip deneyimsiz adaylar arasından (muhasebeci, kart oyuncusu, oyun tasarımcısı gibi farklı geçmişlere sahip) 20'den fazla kişiyi seçti. Ocak 1984'te başlayan ve yaklaşık 4,5 yıl süren bu "Turtles" deneyinde katılımcılara iki haftalık eğitimden sonra Dennis'in kendi sermayesiyle işlem yaptırıldı.</p>
+<p>Performans verileri ve kuralların kamuya açılması: 5 Eylül 1989'da Wall Street Journal, 14 turtle için ortalama yıllık bileşik getiriyi %80 olarak raporladı; Barclay Trading Group verilerine ve sonraki anlatımlara göre grup 100 milyon doların üzerinde kâr elde etti (ancak drawdown'ların yüksek olduğu ve düşük işlem maliyetlerinin avantaj sağladığı belirtiliyor). Kurallar 2003 yılında eski turtle'lardan Curtis Faith tarafından bir eski turtle'ın yüksek fiyatlı seminerlerine ve 999 dolarlık kural satışına tepki olarak ücretsiz PDF halinde yayımlandı; 2007'de Way of the Turtle kitabı çıktı ve konunun en çok satan kitabı ise turtle olmayan Michael Covel'in pazarlama başarısıyla öne çıkan kitabı oldu.</p>
+<p>Temel breakout ve çıkış kuralları: Strateji, trendlerin ne zaman başlayacağını tahmin etmeye çalışmak yerine son 20 günün en yüksek fiyatının (20-day high) üzerine çıkan her kırılımda alım yapmaya dayanır; çok sayıda küçük zararı kabul edip az sayıdaki büyük trendden kâr üretir. İşlemden çıkışta ise iki stop-loss'tan hangisi önce gelirse o uygulanır: girişten itibaren sabit kalan ve son 20 günlük ATR üzerinden hesaplanan 2 ATR altı stop-loss ile her gün güncellenen ve son 10 günün en düşük fiyatını (10-day low) izleyen trailing stop.</p>
+<p>Günümüz piyasalarına uyarlanan 3 değişiklik: Konuşmacı orijinal stratejiyi 11 yıllık backtest için üç noktada değiştirdi; 1980'lerdeki tahvil, forex ve emtia ağırlığı yerine S&amp;P 500, NASDAQ, gold, silver ve Bitcoin seçildi, uzun vadeli yukarı yönlü eğilim nedeniyle long-only çalışıldı ve karmaşık pyramiding ile prop firm kurallarına takılmamak yerine high water mark üzerinden işlem başına %2 risk yönetimi kullanıldı.</p>
+<p>Overnight backtest sonuçları: Bu uyarlamayla yapılan testte 100.000 dolar 1.332.967 dolara ulaştı; yıllıklandırılmış getiri %27,3, maksimum drawdown %37,6, profit factor 1,88 ve Sharpe ratio 1,04 olarak ölçüldü. 11 yılın yalnızca 2 yılında (2018 ve 2022) negatif getiri görüldü; Bitcoin 3,01 profit factor (66 işlem) ile öne çıkarken tüm varlıklar kârlıydı.</p>
+<p>Day trading versiyonuna geçiş: Yaklaşık yarım milyon dolarlık swap fee, spread genişlemesi ve prop firm gecelik/hafta sonu kısıtlamalarını aşmak için strateji gün içi (day trading) kurguya çevrildi; New York saatine göre her gün 16:30'da pozisyon kapatılıp 18:00'de stop-loss'un üzerindeyse yeniden açıldı. Bu versiyonda yıllıklandırılmış getiri %31,2'ye, profit factor 2,11'e ve Sharpe ratio 1,31'e yükselirken maksimum drawdown %37,9 seviyesinde kaldı.</p>
+<p>TradingView indikatörü ve portföy yaklaşımı: Konuşmacı 1 dakikalıktan 30 dakikaya kadar intraday grafiklerde çalışan ve açık kaynaklı "turtle breakout" adlı ücretsiz TradingView indikatörünü tanıttı; yeşil çizgi 20 günlük en yükseği, turuncu çizgi 10 günlük trailing stop'u, kırmızı çizgi aktif yakın stop'u, mavi gölgelendirme ise işlemde kalınan süreyi gösterir ve seviyeler New York saatine göre 17:00'de günde bir kez güncellenir. Tek bir varlıkta yıllık işlem sayısı az olduğu için bileşik getiri asıl olarak 5 varlıklı portföyde anlam kazanır; bu nedenle TradingView'deki tek varlıklı strategy tester yerine portföy bazlı değerlendirme vurgulanır ve stratejinin uyarlanmış haliyle bugün de çalışabildiği, ancak Richard Dennis'in 1989'daki "You could publish trading rules in the newspaper and no one would follow them" sözünde olduğu gibi kurallara sadık kalmanın ve gerçekçi beklentilerin kritik olduğu belirtilir.</p>
+<p>http://www.youtube.com/watch?v=H_w4c63UF2c</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / DEHB'liler (ADHD'ler) İçin Manyak Üretkenlik ve Başarı Tavsiyeleri (Masterclass) POLIMAT Ol ve Üret!</title>
       <link>https://www.youtube.com/watch?v=Ob3SmJqp27s</link>
