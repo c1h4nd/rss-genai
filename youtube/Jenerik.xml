@@ -4,7 +4,22 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Tue, 01 Dec 2026 23:21:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 23:24:01 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / The Probability Secret Most Traders Never Learn | Tom Preston</title>
+      <link>https://www.youtube.com/watch?v=1le_UCh8LS4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=1le_UCh8LS4</guid>
+      <pubDate>Tue, 01 Dec 2026 20:08:36 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/1le_UCh8LS4/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-01T20:08:36+00:00</p>
+<p>Trade Small, Trade Often yaklaşımının arkasındaki teori: tastylive'ın benimsediği "trade small, trade often" yaklaşımı rastgele bir seçenek meraklısı alışkanlığı değildir; çok sayıda bireysel pozisyon açarak riski yayma ve istatistiksel bir temele dayanma fikrine dayanır [00:00]. Çok sayıda trading occurrence (işlem gerçekleşmesi) oluşturarak central limit theorem istatistiğinden faydalanmak amaçlanır [00:19].</p>
+<p>Central Limit Theorem (CLT) nedir ve nerelerde kullanılır: Central limit theorem yalnızca trading'e özgü bir kavram değildir; bilim, endüstri ve iş dünyası gibi birçok alanda kullanılır [00:43]. Teoriye göre alınan veri örneğinin türü ne olursa olsun (trading verisi, ball bearings boyutu veya bir köpeğin pounds cinsinden ağırlığı gibi fark etmez) ve orijinal veri dağılımı binomial ya da başka bir yapıda olsa dahi, sample size büyüdükçe veriler normally distributed (normal dağılımlı) görünmeye başlar [00:58].</p>
+<p>Coin flips örneğiyle sample size etkisi: 50/50 olasılıklı coin flips denemeleri binomial yapıdadır [01:33]. 10 deneme yapıldığında dağılım hâlâ binomial görünür; 100 denemede daha normal bir görünüme yaklaşır; 1.000 denemeye ulaşıldığında ise sample dağılımı oldukça normal bir hale gelir [01:44].</p>
+<p>Trading'de işlem sıklığı ve probability yakınsaması: İşlem sayısı artırıldığında, high probability trades içeren bir portföyün olasılığı, açılan işlemin hedef olasılığına doğru yakınsamaya başlar [01:58].</p>
+<p>10, 100 ve 1.000 occurrence görselleştirmesi: Grafiksel anlatımda n (occurrence sayısı) 10, 100 ve 1.000 olarak ele alınır ve histogram üzerine kırmızı çizgiyle normal distribution bindirilir [02:17]. Örneğin yılda 10 trade gibi düşük bir işlem sayısında sonuçlar arasında oldukça geniş bir dispersion (dağılım/saçılım) görülür [02:46]. Sayı 100'e çıktığında dağılım daha normal görünmeye başlar ve hedef olasılık etrafında daha fazla gözlem toplanır; 1.000'e ulaşıldığında ise oldukça belirgin bir normal distribution şekli ortaya çıkar [03:02].</p>
+<p>Portföy kurgusundaki temel girdiler: Hesap büyüklüğünden bağımsız olarak defined risk trades kullanarak capital usage minimize edilir, high probability of profit hedeflenir ve mümkünse positive time decay sağlanır [03:18].</p>
+<p>Day trading / scalping ayrımı ve outliers: Bu yaklaşım day trading ya da scalping değildir [03:36]. Bunun yerine bir gün bir hissede bullish trade, ertesi gün başka bir hissede bearish trade, sonraki günlerde de farklı hisselerde bullish ve bearish işlemler açmak gibi çeşitli pozisyonları artırmaktır [03:42]. Bu işlemler çoğaldıkça portföy sonucu bireysel işlemlerin hedef olasılığına yaklaşır; losing trades elbette yaşanır ancak bunlar nispeten nadir outliers olarak kalır [03:52].</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / Autistic Girlfriend, Dating &amp; Relationships Explained by Ducks | Autism Explained #autistic #adhd</title>
       <link>https://www.youtube.com/watch?v=BGBSFppyCyU</link>
