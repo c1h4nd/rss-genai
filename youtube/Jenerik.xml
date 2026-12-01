@@ -4,7 +4,198 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Mon, 30 Nov 2026 08:57:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:54:02 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / Badass Hobbies That Turn Boys Into Men (Life Changing Skills)</title>
+      <link>https://www.youtube.com/watch?v=mOLQvlj1Mvk</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=mOLQvlj1Mvk</guid>
+      <pubDate>Mon, 30 Nov 2026 17:18:46 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/mOLQvlj1Mvk/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-11-30T17:18:46+00:00</p>
+<p>Boxing [00:00]: Dünyayla savaşmak için değil, ilk pes eden benliğinle savaşmak içindir; rhythm, timing, power ve hepsinden önemlisi self-respect kazandırır [00:06].</p>
+<p>Calisthenics [00:06]: Kendi vücut ağırlığına hakim olma sanatıdır; pull-ups, dips ve handstands gibi hareketler için gym gerekmez, yalnızca kendi sınırlarının üzerine çıkma isteği yeterlidir [00:15].</p>
+<p>Photography [00:22]: Küçük detaylardaki güzelliği görmeyi öğrenen erkeklerin kendilerindeki güzelliği de görmesini sağlar; eye, patience ve hayata duyulan appreciation keskinleşir [00:28].</p>
+<p>Chess [00:28]: Beyni strategy, slow thinking ve deep thinking için yeniden şekillendiren bir hobidir; etraftaki her şey dikkati dağıtmaya çalışırken sakin kalmayı öğretir [00:36].</p>
+<p>Ara hatırlatma [00:36]: İçeride bir şeylerin değiştiğini hissediyorsanız, kanal sahibinden ziyade dönüşmekte olduğunuz kişiyi kaybetmemek için abone olma çağrısı yapılır [00:42].</p>
+<p>Weightlifting [00:48]: Aesthetics için değil discipline içindir; soğuk çeliği itmek, strength'in verilmediğini, kazanıldığını öğretir [00:55].</p>
+<p>Martial arts [00:55]: Jiu-jitsu, Muay Thai ve karate gibi disiplinleri kapsar; precision, humility ve hayat ilk darbeyi vurduğunda kendi ayaklarının üzerinde durabilmeyi öğretir [01:03].</p>
+<p>Reading [01:03]: Boş kaydırma ("boy scroll" transkript ifadesi) yerine okumayı koyar; tek bir kitabın, birinin anlamasının 40 yıl sürdüğü bir blueprint sunabileceğini vurgular [01:09].</p>
+<p>Running [01:09]: Bir şeylerden kaçmak için değil, ilk acı belirtisinde pes etmeyen versiyonuna doğru koşmak içindir [01:15].</p>
+<p>Woodworking / craft building [01:15]: Bir şey inşa edebilen ellerin kendini de yeniden inşa edebileceği belirtilir; kişiyi yere basan ("grounds you"), yavaşlatan ve odaklanmasını sağlayan bir hobidir [01:23].</p>
+<p>Learning a new skill every month [01:23]: Coding, editing, cooking ve graphic design gibi alanları örnek gösterir; sürekli öğrenen bir erkeğin asla replaceable hale gelmeyeceğini ifade eder [01:32].</p>
+<p>http://www.youtube.com/watch?v=mOLQvlj1Mvk</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / Claude Mühendisleri AI Agent Yapmayı Bıraktı! (Yerine Bunu Yapıyorlar)</title>
+      <link>https://www.youtube.com/watch?v=wpM7IdjKKYA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=wpM7IdjKKYA</guid>
+      <pubDate>Mon, 30 Nov 2026 17:18:06 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/wpM7IdjKKYA/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-11-30T17:18:06+00:00</p>
+<p>Tek Ajan + Skills Yaklaşımı: Konuşmacı (İsa Nurdoğdu), Claude'u geliştiren Anthropic mühendislerinin çoklu AI Agent orduları kurmak yerine tek bir genel ajan (örneğin Claude Code) ve bu ajana takılıp çıkarılabilen Skill sistemine geçtiğini aktarıyor. Bunu bilgisayar benzetmesiyle açıklıyor: model işlemci, ajan işletim sistemi, skill'ler ise üzerine kurulan uygulamalar gibi çalışıyor.</p>
+<p>3 Katmanlı Mimari ve skill.md: Anthropic'in mimarisi merkezdeki model, ikinci katmandaki agent harness (sistem kuralları, CLAUDE.md ve hafıza) ve üçüncü katmandaki skill'lerden oluşuyor. Skill klasöründeki skill.md dosyasının en üstündeki ad ve açıklama çantanın dışındaki etiket gibi çalışıyor; ajan yalnızca gerektiğinde içeriği ve varsa özel script'leri okuyor.</p>
+<p>Evrensellik ve skillmax: Bu format yalnızca Claude Code'a özel kalmayıp açık bir standart haline gelmiş; ChatGPT, Cursor, GitHub Copilot ve Codex dahil 70'ten fazla platform tarafından destekleniyor. Her iş için ayrı çalışma klasörü ve ayrı CLAUDE.md açmak yerine tek bir "ikinci beyin" klasöründe yüz binlerce dosyayı (örnekte 600.000 dosya) tek ajanla yönetme yaklaşımına skillmax deniyor.</p>
+<p>Seviye 0 ve Seviye 1 (Skill Creator): skill.md dosyasını sıfırdan elle yazmak (Seviye 0) yerine Anthropic'in hazır gelen resmi Skill Creator aracını kullanmak (Seviye 1) öneriliyor. Örneğin toplantı notlarından tek sayfalık teklif hazırlayan bir skill, önceki iyi teklif örnekleriyle birlikte oluşturulabiliyor; ancak bu seviye otomasyon ihtiyacını önceden bildiğinizi varsayıyor.</p>
+<p>Seviye 2 (Skillify): İşi önceden tarif etmek yerine Claude ile birlikte bir kez yapıp sohbet sürecindeki onay ve düzeltmeleri kalıcı skill'e dönüştürme yöntemi. Video animasyonları için tek komutluk bir skill kurmak veya geri bildirimlerle tasarım çizgisini oturtmak bu seviyeye örnek gösteriliyor.</p>
+<p>Seviye 3 (Ekran Kaydı ile Öğretme - Record a Skill): Uzun ve görsel/tıklamalı işlemlerde Claude masaüstü uygulamasında mesaj kutusundaki artı butonundan Record a Skill seçilerek ekran kaydediliyor. Kayıt sırasında sesli olarak hangi butona neden basıldığını anlatmak, MCP bağlantısı olmayan bir tedarikçi sitesindeki işlemler gibi tarayıcı otomasyonlarını ajanın öğrenip tekrarlamasını sağlıyor.</p>
+<p>Seviye 4 (Adım Listesi Dışındaki Skill Türleri): Her skill'in adım 1-2-3 listesi olması gerekmiyor. Öne çıkan üç tür; müşterinin geçmiş sipariş, yazışma ve LTV verilerine giden veri tabanı skill'i, renk/font/düzen/yazım kurallarını toplayan marka ve çıktı (artifact) skill'i, ve /wildcard ya da /grillme gibi kısa tanım ve tek satırlık/birkaç satırlık skill'ler.</p>
+<p>Seviye 5 (Hazır Skill'ler ve Güvenlik): Claude içindeki resmi skill'ler (Notion, Figma, Atlas vb.) ile açık topluluk listelerinden ve Vercel ekibinin kurulum sayısına göre sıraladığı Skills SH gibi kaynaklardan yararlanılabiliyor. Kurulum öncesi zararlı komut veya veri riski açısından ajana inceletmek ve kendi düzene göre uyarlamak gerektiği vurgulanıyor.</p>
+<p>Seviye 6 (Ham Modeli Test Etmek ve %80 Kısalan Prompt'lar): Claude Code'un yaratıcısı ve teknik lideri Boris Cherny'nin yaklaşımına göre, zamanla biriken katı ve detaylı kurallar yeni/daha akıllı modellerde çıktıyı kısıtlayabiliyor. Bazen skill, CLAUDE.md ve hook'ları devre dışı bırakıp ham modeli test etmek gerekiyor; konuşmacı, yeni modellerle birlikte Claude Code ekibinin kendi sistem prompt'larını %80 kısalttığını belirtiyor.</p>
+<p>Ajan Klasör Yapısından Skill Yapısına Geçiş: Konuşmacı, kendi kurulumlarında 2. ve 3. seviyeleri test edeceğini ifade ediyor. Tek bir klasör içindeki agents klasörüne alt ajan yığmak yerine ayrı skill klasörleri oluşturmanın ve mevcut alt ajanları skill'lere dönüştürmenin geçiş için pratik bir yol olduğunu söylüyor.</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / Yaşar Nuri Öztürk ile Ölümsüz Sohbetler: Yahudilerin Başarısının Sırrı Ne?</title>
+      <link>https://www.youtube.com/watch?v=qk43jgBM2v4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=qk43jgBM2v4</guid>
+      <pubDate>Mon, 30 Nov 2026 15:54:14 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/qk43jgBM2v4/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-11-30T15:54:14+00:00</p>
+<p>Anadolu'nun Kültür Mirası ve İslam Felsefesi: Konuşmacı, Türkiye'nin Yunus Emre, Mevlana, Fuzuli, Şeyh Galip, Mehmet Akif ve Nazım Hikmet gibi şairlerin ülkesi olduğunu hatırlatıyor; ilk İslam filozoflarından ve Batı aydınlanmasının önünü açan isimlerden biri olarak gösterdiği filozofun, felsefeye düşman olanın dininin de Allah'ının da olamayacağını söylediğini aktarıyor ve bu sözün Kur'an dayanağı bulunduğunu savunuyor.</p>
+<p>Dincilik Eleştirisi ve Muaviye Dini: Bugünkü "dinci" olarak nitelediği kesimin Kur'an'daki Allah anlayışına sahip olmadığını, dinlerinin Hz. Muhammed'in değil Muaviye'nin anlattığı din olduğunu öne sürüyor; bu anlayışı saraylarda oturma ve "talan havuzları" kurma idealiyle ilişkilendiriyor.</p>
+<p>Yahudilerin Başarısı, Istırap ve "Hüccet": Konuşmacıya göre insan "yanıp pişmeden" ve ıstırap çekmeden olgunlaşamaz; Yahudiler yaklaşık 4.000 yıl ıstırap çektikleri için bugün dünyadaki dehaların büyük bir kısmını yetiştiren ve Nobel ödüllerinden çok sayıda pay alan bir konuma ulaştı. Yaklaşık 20 milyonluk nüfusa karşılık 250 milyonluk Arap dünyasının bununla baş edememesini, Yahudilerde "hüccet" ve yaratıcı deha bulunmasına, diğer tarafta ise yalnızca para kudreti ve "külhanbeylik" olmasına bağlıyor.</p>
+<p>Osmanlı Eleştirisi ve Batı Karşısındaki Durum: Osmanlıyı "külhanbeylik medeniyeti" olarak nitelendirip "hüccet" üretmeden çöktüğünü savunuyor; Avrupa'nın "hüccet"le öne geçtiğini, şeyhülislamlık makamının ise yanlış eylemleri "cihat" diye meşrulaştırarak ümmeti felakete sürüklediğini iddia ediyor.</p>
+<p>Kur'an'da Firavun ve Çağdaş Hegemonya: Firavunun Kur'an'da 74 yerde geçtiğini ve yalnızca Ramses hanedanı gibi özel bir isim değil, her devirdeki zalimleri kapsayan bir cins isim olduğunu belirtiyor; çağdaş firavunları tanımanın kılavuzunun burada yer aldığını ve Türkiye'de "firavun hegemonya"sının bulunduğunu öne sürüyor.</p>
+<p>The Moscow Times Haberi ve Putin İddiaları: 40 küsur yıllık gazetecilik tecrübesine atıf yaparak The Moscow Times'ın 3 Ağustos tarihli haberini aktarıyor; haberde Rusya Devlet Başkanı Vladimir Putin'in Türkiye'nin Moskova Büyükelçisi Ümit Yardım'a Türkiye cumhurbaşkanını hedef alan sert ifadeler kullandığını, IŞİD ve benzeri örgütlerin beslenmesinden cumhurbaşkanını sorumlu tuttuğunu ve Suriye'de büyük bir "Stalingrad" oluşturmaktan söz ettiğini anlatıyor.</p>
+<p>Uluslararası Yargı ve İç Siyaset Eleştirisi: Hukukçu kimliğiyle bu gelişmeleri değerlendirerek Türkiye cumhurbaşkanının er geç uluslararası mahkemelerde terörün destekçisi ve besleyicisi olarak yargılanacağını öne sürüyor; Türkiye parlamentosunda da (örneğin HDP genel başkanı tarafından) Suriye'deki silahlı gruplara lojistik ve geçiş desteği verildiği iddialarının dile getirildiğini söylüyor. Seçim sonrası hükümetin değişmediğini, üst düzey atamalar yapıldığını, anayasanın sürekli ihlal edildiğini ve "talan dosyaları" ile suç dosyalarının açılması gerektiğini savunuyor.</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / Tam Zamanlı Çalışırken Nasıl 2 Girişim Sattı? | Fatih Kadir Akın</title>
+      <link>https://www.youtube.com/watch?v=9gLTYEjR3s8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=9gLTYEjR3s8</guid>
+      <pubDate>Mon, 30 Nov 2026 15:53:50 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/9gLTYEjR3s8/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-11-30T15:53:50+00:00</p>
+<p>"Garantici girişimcilik" ve risk algısı: Fatih Kadir Akın, tam zamanlı maaşlı işini bırakmadan boş zamanlarında yan projeler geliştirmeyi tercih ediyor. Girişimcilikten korkmasının nedenleri arasında büyüyünce çalışanların geçim sorumluluğunu taşımak, yatırımcı baskısı altında kalmak, müşteri ilişkilerinde maaşlı işteki gibi kolayca kapıyı çarpıp çıkamamak ve insanları motive etmenin/empati kurmanın getirdiği zorluklar yer alıyor.</p>
+<p>StickerNet'in doğuşu ve operasyon zorlukları: 2016'da topluluk meetup'ları için az sayıda custom cut sticker bulamaması üzerine evde hobi plotter makinesi ve WordPress WooCommerce altyapısıyla başlıyor; Webrazzi haberinin ardından gelen yoğun siparişleri aile desteğiyle hazırlıyor. Topkapı matbaacılar sitesindeki jargon farkları ("sticker" yerine "folyo"), kağıt AR-GE'si, hobi makinesinin yetersiz kalıp Graphtec gibi daha büyük makinelere geçiş ve Xerox, Oki, Epson yazıcıların bakım/DPI sorunlarıyla uğraşıyor.</p>
+<p>Yazıcı-toner krizi ve Sticker Mule'a ilk exit: Artan kağıt ve toner maliyetleri karşısında fiyatları fahiş artırmak istemeyince, toner yerine demo tonerli yeni yazıcı almak gibi garip bir çözüme yöneliyor; iş kârsızlaşıp sürünmeye başlayınca 2022 civarında siteyi kapatma kararı alıp bir tweet atıyor. Türkiye, Kıbrıs, Azerbaycan, Bulgaristan ve İngiltere'ye kadar açılan ve yaklaşık 15.000 üyesi/alışveriş yapanı bulunan StickerNet için Sticker Mule'dan mail geliyor; CFO ile gece 02:00'de yapılan görüşmede aklındaki en yüksek fiyatı pazarlıksız kabul ettirerek satışı gerçekleştiriyor ve alıcılar siteyi kapatıp domain yönlendirmesi istiyor.</p>
+<p>İkinci exit: Türkçe Wordle klonu ve Bundle: Twitter'da Wordle'ı gördükten sonra AI araçlarının olmadığı dönemde bir gecede sabaha kadar çalışarak sıkıştırılmış kaynak kodunu düzenleyip Türkçe Wordle klonunu yapıyor ve GitHub'da yayınlıyor. Türkçe klavye uyarlaması ve kelimeleri Scrabble çözücü ile Sözlük.gov.tr verisinden filtreleyip karıştırmasının ardından proje hızla yayılıyor; kısa süre içinde Bundle ile anlaşarak projeyi devrediyor ve taşınması için destek veriyor.</p>
+<p>DevRel rolü, Automattic (WordPress) ve Text Stream: Teknasyon'da 4 yıl boyunca hem dışarıdan geliştirici çekmek hem içerideki developer'ları tutmak için DevRel (Developer Relations) pozisyonunda çalışıyor. Ardından Automattic'in CEO'su Matt Mullenweg'in, iş arkadaşı Semih Kışlar'ın isteğiyle açık kaynak ve ücretsiz olarak geliştirdiği teleprompter uygulaması Text Stream'i görüp beğenmesi ve Batuhan'ın da yönlendirmesiyle Automattic'e giriyor; burada WordPress ekibinin ardından publishing/agent odaklı Space Fast tarafında agentik süreçler ve MCP üzerinde çalışıyor.</p>
+<p>Çalışma kültürü farkları ve ücretsiz açık kaynak yaklaşımı: Türkiye'deki iş ortamlarında geri bildirimlerin imalı verilmesi ve kişisel algılanmasına karşın ABD merkezli/global ekipteki daha açık iletişimi benimsiyor; webde WordPress payının %43 civarında azalan trendini tersine çevirme hedefinden bahsediyor. Kendi emeğinin karşılığının ücret olması gerektiğine inansa da ana geliri maaşlı işinden geldiği ve 15 yıldır açık kaynak kültürünü sevdiği için projelerini ücretsiz yayınladığını anlatıyor.</p>
+<p>Prompts.chat, GitHub Star seçilmesi ve günlük denge: Kasım 2022'de ChatGPT'nin ilk haftasında sohbetlerin kaybolması üzerine Apple Notes'ta biriktirdiği prompt'ları Awesome ChatGPT Prompts adıyla bir GitHub repo'suna ve prompts.chat domainine taşıyor; önce bir startup'ın tıklama başı reklamının bütçeyi aşmasıyla sabit aylık sponsorluk gelirine geçiyor, ardından 30-40 bin ve ilerleyen dönemde 100 bin civarı star'a ulaşıyor. GitHub'dan Kevin Crosby ve GitHub Copilot ekibiyle yaptığı toplantıda Cursor üzerinden anında entegrasyon yapmasının ardından GitHub Star (dünyada 89 kişi civarında) seçiliyor; gelecek planlarında katı plan yerine Age of Empires'ta haritanın karanlık kısmını açarak ilerlemeye benzeyen bir yaklaşım benimsediğini, çocukları uyuduktan sonra gece çalışarak aile dengesini kurduğunu ve Twitter'da "hangi ara çalışıyorsun" eleştirilerine karşın yazıp geçme/sessize alma alışkanlığını anlatıyor.</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / $1 analog tool that beat every productivity app</title>
+      <link>https://www.youtube.com/watch?v=t_2YqqK2G3Q</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=t_2YqqK2G3Q</guid>
+      <pubDate>Mon, 30 Nov 2026 15:53:32 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/t_2YqqK2G3Q/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-11-30T15:53:32+00:00</p>
+<p>Giriş ve temel bakış açısı: Çoğu kişinin sticky notes'ları sadece kısa not alıp buruşturup atmak için kullandığını, oysa ekran ve abonelik gerektirmeyen ucuz ve pratik bir analog araç olduklarını anlatıyor [00:00].</p>
+<p>Sticky note'ları doğru soyma yöntemi: Aşağıdan yukarı yavaşça çekildiğinde kıvrılıp iyi yapışmadığını; kendinize doğru, ayrılmak istediği yönde çekerek kıvrılmadan düz bir şekilde yapıştırabileceğinizi gösteriyor [00:25].</p>
+<p>Odaklanma ve ekransız çalışma yöntemleri:</p>
+<p>Sık kullanılan programların (örneğin Caput) kısayollarını yazıp trackpad yanına yapıştırarak kısayolları daha hızlı öğrenmeyi ve trackpad'e daha az uzanmayı öneriyor [00:43].</p>
+<p>Sabahları laptop kapağına veya monitöre günün ana işleri için tam olarak üç sticky note yapıştırıp bunlar bitmeden yeni görev eklememeyi; iş bittikçe notu buruşturup atarak sonsuz listelerden kaçınmayı anlatıyor [00:54].</p>
+<p>Duvara aylık takvim kurup hafta sonlarını bir renkle, hafta içi günlerini başka bir renkle ayırmayı, önemli tarihleri önceden yazıp geçen günleri çizmeyi ve tarayıcı sekmelerine gerek kalmadan yoğunluğu tek bakışta görmeyi öneriyor [01:08].</p>
+<p>"To-do", "in progress" ve "done" şeklinde üç sütun oluşturup görev ilerledikçe notları elle taşımayı; zihindeki karmaşayı hızlıca toparlamak için aynı mantığı "Asenware matrix" için de uygulamayı gösteriyor [01:26].</p>
+<p>Kitap okuma ve çalışma taktikleri:</p>
+<p>Sayfanın arkasına dar bir not yapıştırıp kenarını okuduğunuz satırın üzerine katlayarak, kitabı kirletmeden satırı işaretlemeyi öneriyor [01:47].</p>
+<p>İnce bir sticky note şeridini ataştan geçirip katlayarak ve uçlarını keserek küçük bir bayrak oluşturmayı ve okudukça ilerleyen bir ayraç olarak kullanmayı gösteriyor [01:54].</p>
+<p>Dil öğrenirken (örneğin İspanyolca) kapı, masa, sandalye gibi günlük nesnelerin üzerine not yapıştırıp ekstra çaba harcamadan kelimelerin sürekli göz önünde olmasını sağlıyor [02:09].</p>
+<p>Normal bir notun yapışkan kenarını katlayıp mevcut sayfanın arkasına yapıştırmayı ve düşünceleri iç kısmına yazarak kitaba zarar vermeden fikirleri saklamayı anlatıyor [02:24].</p>
+<p>Günlük ve masa düzeni ipuçları:</p>
+<p>Unutulmaması gereken küçük bir şey olduğunda notu kenarından tutarak masada küçük bir çadır gibi dik duracak şekilde yerleştirmeyi öneriyor [02:38].</p>
+<p>Pedin en üst yaprağını içe doğru kıvırıp içine kalem geçirerek kalemin yuvarlanıp kaybolmasını engellemeyi gösteriyor [02:47].</p>
+<p>Notu köşe şeklinde katlayıp bir kağıt destesinin üzerine geçirerek zımba veya ataş olmadan kağıtları bir arada tutmayı anlatıyor [02:56].</p>
+<p>Masanın ve arkasının kablo karmaşasında hangi kablonun hangi cihaza ait olduğunu karıştırmamak için kabloların etrafına sticky note sarmayı öneriyor [03:05].</p>
+<p>Kapanış: Bu basit kağıtların abonelik istemediğini, bildirimlerle rahatsız etmediğini ve zihni boşaltmaya yardımcı olduğunu vurgulayarak videoyu bitiriyor [03:15].</p>
+<p>http://www.youtube.com/watch?v=t_2YqqK2G3Q</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / OYUN TEORİSİ: Hayatın Ta Kendisi</title>
+      <link>https://www.youtube.com/watch?v=tqgZ-1X1r1w</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=tqgZ-1X1r1w</guid>
+      <pubDate>Mon, 30 Nov 2026 15:52:43 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/tqgZ-1X1r1w/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-11-30T15:52:43+00:00</p>
+<p>Giriş ve günlük kararlar: Videoya, geçmiş kararları ve konuşmaları zihinde tekrar tekrar analiz edenlerin yaşadığı hesaplamalar üzerinden giriliyor; oyun teorisinin insanın sosyal ve ekonomik etkileşimlerde aldığı kararları inceleyen bilimsel bir teori olduğu ve hayatın her anını kapsadığı vurgulanıyor.</p>
+<p>Tarihsel kökenler (Deryum Muharebesi ve 1944): MÖ 424'teki Deryum Muharebesi'nde ön saftaki bir Boeotia askerinin kaçma mantığını tüm askerlerin uygulaması durumunda yaşanacak sonuç üzerinden erken bir örnek veriliyor. Ardından 1944'te John von Neumann'ın Theory of Games and Economic Behavior (Oyun Teorisi ve Ekonomik Davranışlar) kitabıyla sıfır toplamlı oyunlar (zero-sum games) üzerine geliştirdiği çerçeveden ve teorinin 1994 ekonomi Nobel ödüllü John Nash ile yaygınlaşmasından söz ediliyor.</p>
+<p>Oyunun temel unsurları: Videoda oyun teorisindeki bir "oyun"un; en az iki kişi, taraflar arası etkileşim, ödül, tarafların mantıklı/akılcı davranması ve kişisel çıkarlarını gözetmesi gibi unsurlara dayandığı anlatılıyor; arkadaşlık, alışveriş ve evlilik gibi alanlara da uygulanabileceği belirtiliyor.</p>
+<p>Mahkûm ikilemi (Prisoner's Dilemma), baskın strateji ve Nash dengesi: İki tutuklunun birbirinden habersiz ifade verdiği senaryo üzerinden, karşı tarafın kararından bağımsız olarak en mantıklı görünen seçeneğin baskın strateji (dominant strategy) ve Nash dengesi (Nash equilibrium) kavramlarıyla ilişkisi açıklanıyor. İhanetin çoğu zaman kişisel çıkar nedeniyle öne çıktığı, ancak Apple-Samsung ya da ABD-Rusya gibi rekabetlerde ve piyasalarda işbirliği ve ortak çıkar gözetiminin uzun vadede denge sağladığı ifade ediliyor.</p>
+<p>Biyoloji, evrim ve insan davranışlarındaki sapmalar: Oyun teorisinin biyolojideki fedakârlık davranışlarına uyarlanabildiği, yırtıcı gördüğünde ses çıkararak diğer kuşları uyaran kuş örneği üzerinden anlatılıyor; insan türünün de evrimsel süreçte uyumu yakalayabildiği ancak günümüzde bu oyunu yanlış oynayabildiği söyleniyor. İdeal denge varsayımının insan ilişkilerinde tahmin edilemezlik nedeniyle bozulabildiği, çöpleri yere atma örneğiyle gösteriliyor.</p>
+<p>Günlük hayatta uygulama ve kapanış: Zorlu durumlarda veya tartışmalarda karşımızdakilerin akılcı davranıp davranmadığını, kendi çıkarlarını mı gözettiğini ve kuralları anlayıp anlamadığını değerlendirmenin gerektiği; makro düşünmenin ve uzun vadede uyuma göre oynamanın önem taşıdığı belirtilerek video tamamlanıyor.</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / Kehanet nasıl işler 3. Bölüm: Finans astrolojisi</title>
+      <link>https://www.youtube.com/watch?v=25cpiEERKR4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=25cpiEERKR4</guid>
+      <pubDate>Mon, 30 Nov 2026 15:52:26 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/25cpiEERKR4/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-11-30T15:52:26+00:00</p>
+<p>Serinin konusu ve finansal astrolojinin temeli: Konuşmacı, "kehanet nasıl çalışır/işler" serisinin bu bölümünde finansal astrolojiye geçmeden önce küresel finans piyasalarının (bankacılık, hisse senetleri, kripto paralar, forex vb.) çalışma mantığına dair temel ipuçları paylaşıyor.</p>
+<p>Temel analiz ve teknik analiz ayrımı: Normal ve mantıklı bakışta bir şirketin bina, fabrika, arazi, nakit, anlaşma veya AR-GE gibi somut değerlerinin hisse fiyatını etkilemesi beklenir. Ancak konuşmacıya göre hisse bir kez borsaya, özellikle vadeli işlemler ve opsiyon piyasasına girdiğinde temel analiz önemini yitiriyor; bunun yerine grafiklerin matematik ve geometrik kurallarına dayanan teknik analiz (destek, direnç vb.) öne çıkıyor.</p>
+<p>Piyasalarda manipülasyonun norm olması ve altın/gümüş örneği: Faiz dışındaki finans piyasalarının (hisse, kripto, forex, fonlar) manipülatif olduğu ve manipülasyonun piyasada olağan bir durum olduğu belirtiliyor. Örnek olarak 2025 sonu – 2026 kışı civarında medyada uzmanların altın ve gümüşün çok yükseleceği (hatta 10.000 dolarları bulabileceği) yönündeki söylemlerine karşın 2026'da ABD–İran savaşı gibi savaş beklentisine rağmen altının çakıldığı ve gümüşün de benzer şekilde etkilendiği anlatılıyor.</p>
+<p>Para hacmi ve parite takibi: Teknik tarafta piyasadaki serbest para hacminin (örneğin TL için M1, M2, M3 gibi değerlerin) ve farklı paritelerin izlenmesi gerektiği vurgulanıyor. Piyasa dışında bekleyen boşta para/büyük sermaye varsa düşüş, para faizden çekilip piyasaya giriyorsa yükseliş işareti olabileceği; ayrıca sosyal medyada pek değinilmeyen bitcoin altın paritesi gibi göstergelerin de takip edilebileceği ifade ediliyor.</p>
+<p>Medya, "bahane" haberler ve yatırımcıların kayıpları: Konuşmacıya göre manipülasyon sürecinde medya da devreye giriyor; düşecek/çakılacak bir hisse veya kripto için önce yükseliş haberleri ve uzman görüşleriyle alım iştahı yaratılıyor, herkes yükselişe ikna olduktan sonra düşüş geliyor ve çoğu zaman tek başına değil başka piyasa unsurlarıyla birlikte yaşanıyor. İniş çıkışlara medyada mutlaka bir bahane (suikast, sıcak çatışma, afet, siyasi çıkış, malzeme/silikon eksikliği vb.) uydurulduğu ve bu haberlerin saatlerinin dahi hesaplandığı öne sürülüyor; yatırımcıların %95'inin kaybettiği söyleniyor.</p>
+<p>İnsan hayatındaki dalgalanmalar ve astrolojik zamanlama: İnsan hayatının da hisse grafiği gibi kuzey ve güney ay düğümleri ile Satürn transitleri (yaklaşık 7–8 yıllık aralıklar) ekseninde dalgalandığı, ay döngüleriyle aralığın 2–3 güne kadar daraltılabileceği, önceliğin ay düğümleri ve Satürn'de olup ana çerçeveyi Jüpiter ve Mars'ın belirlediği anlatılıyor.</p>
+<p>Harita çalışmaları ve asıl sır (yatırımcının kendi haritası): Finansal astrolojide şirket, kurum, siyasi parti veya hissenin başlangıç tarihinin (gün, ay, yıl, saat, şehir; saat yoksa noter/ticaret sicili gibi mantıksal akıl yürütme veya rektifikasyonla hipotez kurarak) ve transitlerinin incelendiği belirtiliyor. Ancak konuşmacıya göre asıl merkezde yatırımcının kendi haritası yer alıyor: tıpkı Titanik batarken kurtulan ve kaybedenlerin haritalarının farklı olması gibi, aynı varlığı alan iki kişiden birinin kazanıp diğerinin kaybetmesinin nedeninin kişinin kendi haritasındaki ay düğümleri, Satürn döngüleri ve yaşam amacı/para potansiyeli olduğu söyleniyor.</p>
+<p>Bütüncül yaklaşım ve kurum ödemeleri: Sağlıklı bir finansal astroloji için teknik analiz, para hacmi/pariteler, varlık/kurum haritası ve yatırımcı haritasının birlikte (örneğin yatırımcı haritası üzerine şirket haritası yerleştirilip açılara bakılarak) değerlendirilmesi gerektiği, ayrıca emekli maaşı ödemeleri gibi dönemlerde kurumların nakit yaratmak için hisselerini bozdurması gibi pratik mekanizmaların da bilinmesi gerektiği belirtiliyor; sadece gezegen retrolarına bakarak finansal astroloji yapılamayacağı vurgulanıyor.</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / 11 Signs You DON'T Have ADHD or Autism!</title>
+      <link>https://www.youtube.com/watch?v=5uSza5AzWpc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=5uSza5AzWpc</guid>
+      <pubDate>Mon, 30 Nov 2026 10:01:26 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/5uSza5AzWpc/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-11-30T10:01:26+00:00</p>
+<p>Eleştiriyi veya reddi kişisel saldırı ya da yıkıcı acı olarak yaşamamak: Videonun başında bir rol yapma sahnesiyle eleştirinin hiç acı vermeden üzerinden akıp geçmesi örneklendiriliyor. RSD (Rejection Sensitive Dysphoria) yaşayan birinin basit bir mesajın "görüldü"de kalması, başparmak emojisi ya da son dakika iptalinde bile yoğun utanç, reddedilme senaryoları ve ezici bir acı hissedebileceği; eleştirinin bu denli tüketici olmaması durumunun aksine bir işaret sayılabileceği anlatılıyor.</p>
+<p>Korku veya "fight or flight" (savaş ya da kaç) tepkisi vermeden sınır koyabilmek ve "hayır" diyebilmek: Masadan ayakları indirmesini istemek ya da küçük bir kafede dar masadaki eşyaların alanını bozmasına rağmen nazikçe yer istemek gibi basit sınırların bile titremeye, adrenalin patlamasına ve tehdit altında hissetmeye yol açabildiği vurgulanıyor. Çocuklukta kendini ortaya koymanın tehlikeli öğrenilmiş bir deneyim haline gelmesinin yetişkinlikte "people pleaser" (insanları memnun etmeye çalışan) bir yapı yaratabildiği, sınır koyarken bu tepkilerin yaşanmamasının ise farklı bir işleyişe işaret edebileceği belirtiliyor.</p>
+<p>Konuşurken göz temasını rahatsızlık veya gerginlik duymadan sürdürebilmek: Göz temasının korkutucu, son derece garip ve yorucu bulunabilmesi; hangi göze bakılacağı, nasıl görünüldüğü ve karşılık ya da yargı ihtimali üzerine aşırı kafa yorulması anlatılıyor. Ayrıca çevredeki olası tehditleri ya da detayları taramaya yatkın bir dikkatin gözleri tek bir noktada sabit tutmayı zorlaştırabildiği, göz temasının rahatlıkla kurulabilmesinin ise ayırt edici bir nokta olabileceği ifade ediliyor.</p>
+<p>Sosyalleşmenin otomatik akması ve "performans" gibi hissettirmemesi: Sohbetin doğal ve içgüdüsel ilerlememesi; sıra ne zaman gelecek, garip mi göründüm, şakaya ya da sarkazma nasıl tepki vermeli, eller nereye koyulmalı gibi soruların zihinde sürekli dönmesi ele alınıyor. Gerilim anında ellerin koruma amaçlı içeri çekilmesi gibi bilinçdışı tepkilere karşın duruşun bilinçli olarak ayarlanması anlatılırken, iletişimin içgüdüsel akabilmesinin farklı bir işaret olabileceği söyleniyor.</p>
+<p>Sosyalleşme sonrasında günlerce toparlanma veya dinlenme ihtiyacı duymamak: Etkinlik veya buluşma sırasında fiziksel olarak orada bulunmanın yanında zihinsel izleme, kendini analiz etme, ortamı işleme ve ilgi duyulmayan konulara bile eşlik etme çabasının sosyal bataryayı tüketebildiği belirtiliyor. Ertesi gün ekstra bir "recharging" (şarj olma/dinlenme) sürecine gerek kalmadan enerjik hissedebilmenin farklı bir gösterge olabileceği aktarılıyor.</p>
+<p>Planlardaki küçük değişikliklerin "domino etkisi" yaratarak tüm günü altüst etmemesi: Dönüş treninin 20 dakika gecikmesinin bile koltuk seçimi, park süresi, köpek gezdirme saati, yemek düzeni ve ertesi günkü erken toplantıya kadar zincirleme bir felaket senaryosunu tetikleyebildiği anlatılıyor. Önceden ince ince kurgulanan planın küçük bir aksaklıkla bozulmasının yarattığı kontrol kaybı ve strese karşın, küçük plan sapmalarının rahatlıkla karşılanabilmesinin altıncı işaret olarak öne çıkarılıyor.</p>
+<p>Geçmişte hiç "weird" (garip) veya farklı hissettirilmemiş olmak: Okulda, evde ya da akranlar arasında "çok hassas", "garip" veya "farklı" gibi etiketlerle karşılaşmamış olmak; örneğin okul yıllarında oyun yerine kütüphanede borsa haberlerine odaklanmak gibi "hyperfocus" (aşırı odaklanma) anları yüzünden utanç ya da dışlanma yaşamamış olmak bu başlıkta ele alınıyor.</p>
+<p>Dikkati günün akışına ve ihtiyaçlara göre esnek biçimde değiştirebilmek: İstenmese bile sınava çalışmaya geçebilmek ya da e-posta, yemek, iş, film ve uyku arasında kolayca geçiş yapabilmek anlatılıyor. Tek bir şeye "tunnel vision" (tünel görüşü) gibi kilitlenip diğer temel ihtiyaçları ertelemek yerine dikkati farklı görevlere dağıtabilmenin sekizinci işaret olduğu belirtiliyor.</p>
+<p>Odak ve merakın tek bir "special interest" (özel ilgi alanı) ya da "monotropism" etrafında toplanmaması: İlginin tek bir konuya (örneğin The Simpsons ya da uzay ve gerçek veriler) yoğunlaşıp o konuda şaka bile yapılamayacak kadar derinleşmesi yerine, bilginin ve merakın pek çok farklı alana yayılmış olması dokuzuncu işaret olarak sunuluyor.</p>
+<p>Sakinleşmek veya kendini düzenlemek için "stim" (tekrarlayıcı hareket) yapma ihtiyacı duymamak: Tırnak yemek, ayak sallamak, parmak çıtlatmak, kalem tıklatmak, sallanmak veya boyun/omuz ovalamak gibi kendini yatıştırma ve regülasyon hareketlerine ihtiyaç duyulmaması onuncu nokta olarak paylaşılıyor.</p>
+<p>Hayatın farklı alanlarında gerçek benliğiyle kabul görmüş hissetmek ve "masking" (maskeleme) paradoksu: Sohbetleri önceden prova etmeden, sesi, jestleri veya yüz ifadelerini başkalarına uydurmak için değiştirmeden kabul edilmiş hissetmenin on birinci işaret olduğu belirtiliyor. Ancak tüm bu 11 maddeye uymayan ya da uyan kişilerin "masking" konusunda çok usta olabileceği; çocukluktan itibaren aidiyet ve güvende hissetme amacıyla geliştirilen bu otomatik performansın, kişinin aslında ADHD veya otistik olabileceğini gizleyebileceği "masking paradoksu" olarak vurgulanıyor.</p>
+<p>Sponsor bölümleri ve kapanıştaki mektup: Videoda 10:03 civarında AG1 ve 19:35 civarında Tiimo reklamları yer alıyor; sonda ise eski bir konuğun 37 yaşında kendi çocukluğuna yazdığı, kendini gizleme ve yeniden kendi benliğine dönme sürecini anlatan duygusal bir mektup okunuyor.</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / Hangi Kask Daha Çok Satıyor?</title>
+      <link>https://www.youtube.com/watch?v=Xzm-Joq6OIw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Xzm-Joq6OIw</guid>
+      <pubDate>Mon, 30 Nov 2026 09:48:43 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/Xzm-Joq6OIw/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-11-30T09:48:43+00:00</p>
+<p>Videonun başında konuşmacı Ekim 2026 itibarıyla Arai RX-7V (45.000 TL'den başlayan fiyatlar), HJC (500'den başlayıp 45.000-50.000 TL'ye çıkan fiyatlar), kendi özelleştirdiği Scorpion (6.500-35.000 TL), X-lite / Xoy olarak telaffuz edilen marka (yaklaşık 20.000-50.000 TL) ve LS2 (4.500-6.000 TL'lerden başlayıp 25.000 TL'ye çıkan fiyatlar) üzerinden kask fiyatlarını ve kendi HJC kask sayısını örnek vererek dünyada en çok satan markaları araştırmaya karar verdiğini anlatıyor [00:00].</p>
+<p>Kask markalarının satış adetlerini resmi olarak açıklamadığını ve motosiklet satışlarındaki gibi merkezi bir satış istatistiği bulunmadığını belirtiyor; firmaların bazen kârlılık bazen satış adedi üzerinden iddialar ortaya attığını ancak net rakamların gizli olduğunu söylüyor [01:46].</p>
+<p>Bu nedenle sıralamayı üretim kapasitesi/adetleri, üretim yapılan ülkelerdeki sicil kayıtları ve rakiplere karşı hazırlanmış bazı iç raporlama dosyaları üzerinden kurguladığını; verileri bulma, analiz etme ve raporlama aşamasında ChatGPT'den destek aldığını ifade ediyor [02:25].</p>
+<p>Hiçbir firmanın satamayacağı kaskı depolamak için üretmeyeceği varsayımıyla üretim adetlerini satış/pazar hacmi göstergesi olarak ele aldığını ve listede 5 Çinli, 1 Hintli, 1 Japon, 1 Güney Koreli, 1 Endonezyalı ve 1 ABD'li markanın yer aldığını aktarıyor [03:52].</p>
+<ol>
+<li>
+<p>sıra – Shoei (videoda "Xoi" olarak geçiyor): Japonya merkezli marka; başka firmalara OEM üretim yapmadığını, yalnızca kendi markasıyla üretim yaptığını ve yıllık 721.000 adetlik üretim kapasitesine sahip olduğunu belirtiyor [03:25].</p>
+</li>
+<li>
+<p>sıra – Bell: ABD merkezli markanın yıllık 1.201.000 adet kask ürettiğini, üst seviye modellerin ABD'de üretilirken bazı kaskların Çin'de ortaklık/üretim yoluyla yaptırıldığını ve Harley-Davidson'a OEM kask ürettiğini söylüyor [04:08].</p>
+</li>
+<li>
+<p>sıra – HJC: Güney Kore merkezli markanın (ABD ofisi bulunsa da üretim tesisinin Güney Kore'de olduğunu vurgulayarak) yıllık 1.505.000 adet üretime ulaştığını ve bunun içinde Harley-Davidson için yaklaşık 100.000-120.000 adet OEM üretim bulunduğunu aktarıyor [04:48].</p>
+</li>
+<li>
+<p>sıra – PT Tarakusuma: Endonezya merkezli bu firmanın KYT, INK, MDS, BMC ve HIU gibi markalar ürettiğini ve yıllık yaklaşık 2,5 milyon adet üretim kapasitesiyle listede yer aldığını belirtiyor [05:32].</p>
+</li>
+<li>
+<p>sıra – Nanhai Shinan Helmet: Çin merkezli bu OEM üreticisinin yıllık 2.698.000 (yaklaşık 2.700.000) adet üretim yaptığını, bilindik perakende isimlerinden ziyade farklı markalar veya özel siparişler adına üretim gerçekleştirdiğini anlatıyor [06:28].</p>
+</li>
+<li>
+<p>sıra – JDS / CDS: Çinli firmanın kendi markasının yanı sıra OEM üretim de yaptığını ve yıllık yaklaşık 3.100.000 adet üretim kapasitesine ulaştığını söylüyor [07:17].</p>
+</li>
+<li>
+<p>sıra – Yohe: Çinli markanın yıllık 3.669.000 adet üretim yaptığını, kendi markasının yanı sıra Simpson, O'Neal, Sedici, Daytona ve Joe Rocket gibi markalara üretim sağladığını belirtiyor [07:47].</p>
+</li>
+<li>
+<p>sıra – Yema: Çinli üreticinin yıllık 4.122.000 adet kask ürettiğini ve Acerbis, Shiro ile Gear gibi markalara üretim yaptığını aktarıyor [08:27].</p>
+</li>
+<li>
+<p>sıra – LS2: Çin merkezli markanın kendi bünyesindeki MHR markasının yanı sıra Bell, Harley-Davidson, Ducati ve Husqvarna gibi markalara OEM üretim yaparak yıllık toplam 4.131.000 adet üretime ulaştığını söylüyor [09:02].</p>
+</li>
+<li>
+<p>sıra – Studds (videoda "Stats" olarak geçiyor): Türkiye'de SMK olarak bilinen markayı üreten Hindistan merkezli firmanın yıllık 7.026.000 adetlik üretimi ve Daytona ile O'Neal gibi markalara yaptığı 200.000-300.000 adetlik üretimlerle zirvede yer aldığını vurguluyor [09:50].</p>
+</li>
+</ol>
+<p>Kapanış değerlendirmesinde Arai'nin yıllık 300.000-400.000 adet üretiminin birim fiyatı yüksek kasklar nedeniyle ciro/pazar değeri açısından milyonluk düşük fiyatlı üretimlerle kıyaslanabileceğini, HJC ve Shoei'nin küresel marka bilinirliği ve yarış etkisinin öne çıktığını, Scorpion'a dair ise hiç veri bulamadığını; Türkiye özelinde de resmi satış verisi olmadığı için izleyicilerden hangi markayı neden tercih ettiklerini yorumda paylaşmalarını istiyor [11:07].</p>
+<p>http://www.youtube.com/watch?v=Xzm-Joq6OIw</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / this strange habit SKYROCKETS your charisma.</title>
       <link>https://www.youtube.com/watch?v=35JTDzEtBHQ</link>
