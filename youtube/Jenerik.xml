@@ -4,7 +4,22 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Sun, 06 Dec 2026 00:48:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:51:01 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / Edward Snowden: AI Could Expose Every Bitcoin Transaction</title>
+      <link>https://www.youtube.com/watch?v=MYdqPmslOro</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=MYdqPmslOro</guid>
+      <pubDate>Sat, 05 Dec 2026 21:47:23 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/MYdqPmslOro/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-05T21:47:23+00:00</p>
+<p>Bitcoin 2024 Uyarı ve Temel Tehlike: Temmuz 2024'te Nashville'deki Bitcoin konferansında Edward Snowden, Bitcoin için asıl riskin ağın çökmesi veya hükümetlerin ağı kapatması olmadığını; kalıcı ve açık blockchain kayıtlarının yapay zeka ve gelişmiş analiz araçlarıyla birleşerek geçmişteki işlemlerin bile yıllar sonra kimliklerle ilişkilendirilmesini kolaylaştırması olduğunu vurgular [00:29].</p>
+<p>Pseudonymous Yapı ve Off-Chain Bağlantılar: Bitcoin'in public ledger yapısı sayesinde işlemler doğrulanabilir ancak adresler tek başına gerçek isimleri göstermez; bu nedenle ağ anonymous değil pseudonymous çalışır [01:25]. Kullanıcılar regulated exchange üzerinden kimlik doğrulamasıyla alım yapıp kişisel cüzdana çekim yaptığında veya sonradan kimlik-adres bağı kurulduğunda, geçmiş kayıtlar çok daha açıklayıcı hale gelir [01:53].</p>
+<p>Metadata ve Yaşam Örüntülerinin Çıkarılması: Snowden'ın eski NSA deneyimine dayanarak aktardığı metadata mantığı (içerik yerine kimin, ne zaman, ne sıklıkta kimle iletişim kurduğu) finansal verilerde de geçerlidir [03:17]. Bağışlar, tekrarlayan transferler ve işlem ağları bir arada incelendiğinde bir kişinin okudukları, alışverişleri ve siyasi destekleri gibi konularda çıkarımlar yapılabilir [02:55].</p>
+<p>Blockchain Analytics ve Machine Learning Ölçeği: Eskiden insan analistlerin manuel incelemek zorunda kaldığı büyük veri setleri, machine learning ve blockchain analytics araçlarıyla çok daha hızlı taranabiliyor [04:39]. Chainalysis örneğinde olduğu gibi transaction graphs, address clustering ve entity attribution yöntemleri çalıntı fon takibi veya risk analizi gibi meşru amaçlar sunsa da kimlik ilişkilendirme alanını genişletip devletler veya kurumlar için kitlesel gözetim potansiyeli doğurur [06:35].</p>
+<p>Anomali Tespiti ve Finansal Kararlara Etkisi: Algoritmalar normal işlem örüntülerinden sapan veya düşük olasılıklı ("5% probability", "3% probability") işlemleri işaretleyip analistlerin önüne düşürebilir [07:35]. Risk yazılımlarının olasılıksal tahminleri finansal kurumların kararlarına girdiğinde, masum işlemler gecikebilir veya hesap kısıtlamaları gibi ciddi sonuçlar doğabilir [08:18].</p>
+<p>Kalıcılık, Karşı Taraf Etkisi ve Analizin Sınırları: Şifre değiştirmek veya hesabı silmek mümkün olsa da onaylanmış blockchain kayıtları kalıcıdır ve sonradan ortaya çıkan kanıtlarla eski işlemler yeniden incelenebilir (delayed identification) [09:26]. Ayrıca kendi gizliliğini koruduğunu düşünen bir kullanıcı bile counterparty (karşı taraf) veya işletmeler doxed olduğunda ağdaki görünürlük alanının daralmasına katkı sağlar [10:33].</p>
+<p>Şeffaflık ile Gizlilik Arasındaki Gerilim: Snowden, Bitcoin'in merkezi otorite olmadan değer aktarma ve bağımsız doğrulama sağlama özelliğini reddetmez ancak transparency ile privacy'nin aynı şey olmadığını belirtir [11:14]. İstatistiksel korelasyon veya address clustering varsayımlarının niyeti ya da kimliği kesin kanıtlamadığı vurgulanırken, büyük veri setlerinin sızma/kötüye kullanım riskine karşı önlemler alınması gerektiği ifade edilir [10:05].</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / Başkalarının Kariyer Sermayesi Olmayın | İlham Süheyl Aygül &amp; Özgüven Saymaz</title>
       <link>https://www.youtube.com/watch?v=6xVAFSTPdNo</link>
