@@ -7,13 +7,14 @@
     <language>tr</language>
     <lastBuildDate>Mon, 23 Nov 2026 10:48:00 +0300</lastBuildDate>
     <item>
-      <title>0001 – El Sayısı (Number of Hands)</title>
-      <guid isPermaLink="false">bric-library-0001</guid>
-      <pubDate>Mon, 23 Nov 2026 09:01:00 +0300</pubDate>
+      <title>0001–0011 · Temel kavramlar (11 dosya)</title>
+      <guid isPermaLink="false">bric-library-grup-0001-0011</guid>
+      <pubDate>Mon, 23 Nov 2026 09:11:00 +0300</pubDate>
       <category>temel</category>
-      <description><![CDATA[<p>52 kartlık desteden her oyuncuya 13 kart gelir. Bir oyuncuya gelebilecek farklı el sayısı yaklaşık 635 milyardır. Pratikte her el yenidir.</p>
-]]></description>
-      <content:encoded><![CDATA[<p><em>Etiket: temel · Durum: Onaylı · Bağımlılık: –</em></p>
+      <description><![CDATA[<ol><li><a href="#d0001">0001 – El Sayısı (Number of Hands)</a></li><li><a href="#d0002">0002 – Onör Puanları (High Card Points, HCP)</a></li><li><a href="#d0003">0003 – El Şekilleri ve Dağılım (Hand Shape, Distribution)</a></li><li><a href="#d0004">0004 – Dengeli El (Balanced Hand)</a></li><li><a href="#d0005">0005 – Uyum (Fit)</a></li><li><a href="#d0006">0006 – Uzunluk ve Kısalık Puanları (Length / Shortness Points)</a></li><li><a href="#d0007">0007 – HCP Düzeltmeleri (Upgrade / Downgrade)</a></li><li><a href="#d0008">0008 – Açma Kararı ve 20 Kuralı (Rule of 20)</a></li><li><a href="#d0009">0009 – Kontrat ve Manş Seviyeleri (Contract, Game)</a></li><li><a href="#d0010">0010 – Skorlama ve Zon (Scoring, Vulnerability)</a></li><li><a href="#d0011">0011 – Temel Grup Quizi (10 el)</a></li></ol>]]></description>
+      <content:encoded><![CDATA[<ol><li><a href="#d0001">0001 – El Sayısı (Number of Hands)</a></li><li><a href="#d0002">0002 – Onör Puanları (High Card Points, HCP)</a></li><li><a href="#d0003">0003 – El Şekilleri ve Dağılım (Hand Shape, Distribution)</a></li><li><a href="#d0004">0004 – Dengeli El (Balanced Hand)</a></li><li><a href="#d0005">0005 – Uyum (Fit)</a></li><li><a href="#d0006">0006 – Uzunluk ve Kısalık Puanları (Length / Shortness Points)</a></li><li><a href="#d0007">0007 – HCP Düzeltmeleri (Upgrade / Downgrade)</a></li><li><a href="#d0008">0008 – Açma Kararı ve 20 Kuralı (Rule of 20)</a></li><li><a href="#d0009">0009 – Kontrat ve Manş Seviyeleri (Contract, Game)</a></li><li><a href="#d0010">0010 – Skorlama ve Zon (Scoring, Vulnerability)</a></li><li><a href="#d0011">0011 – Temel Grup Quizi (10 el)</a></li></ol><hr />
+<h1 id="d0001">0001 – El Sayısı (Number of Hands)</h1>
+<p><em>Etiket: temel · Durum: Onaylı · Bağımlılık: –</em></p>
 <h2>Özet</h2>
 <p>52 kartlık desteden her oyuncuya 13 kart gelir. Bir oyuncuya gelebilecek farklı el sayısı yaklaşık 635 milyardır. Pratikte her el yenidir.</p>
 <h2>Kural</h2>
@@ -71,16 +72,9 @@ Bu eli birebir tekrar alma şansın, her dağıtımda 635 milyarda 1.</p>
 <li>Kartların geliş sırası önemsiz. Önemli olan sadece hangi 13 kartın elinde olduğu.</li>
 <li>Çok düşük. 10.000 elde ≈ %0,008.</li>
 </ol>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>0002 – Onör Puanları (High Card Points, HCP)</title>
-      <guid isPermaLink="false">bric-library-0002</guid>
-      <pubDate>Mon, 23 Nov 2026 09:02:00 +0300</pubDate>
-      <category>temel</category>
-      <description><![CDATA[<p>Elin gücünü ölçmenin standart yolu. Dört büyük karta, yani onörlere (Honors) puan verilir. Bu sayıma Milton Work sayımı (Milton Work point count) denir.</p>
-]]></description>
-      <content:encoded><![CDATA[<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0001</em></p>
+<hr />
+<h1 id="d0002">0002 – Onör Puanları (High Card Points, HCP)</h1>
+<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0001</em></p>
 <h2>Özet</h2>
 <p>Elin gücünü ölçmenin standart yolu. Dört büyük karta, yani onörlere (Honors) puan verilir. Bu sayıma Milton Work sayımı (Milton Work point count) denir.</p>
 <h2>Kural</h2>
@@ -165,16 +159,9 @@ Bu eli birebir tekrar alma şansın, her dağıtımda 635 milyarda 1.</p>
 <li>40 − 12 = 28.</li>
 <li>≈ %35, yani kabaca her üç elden biri.</li>
 </ol>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>0003 – El Şekilleri ve Dağılım (Hand Shape, Distribution)</title>
-      <guid isPermaLink="false">bric-library-0003</guid>
-      <pubDate>Mon, 23 Nov 2026 09:03:00 +0300</pubDate>
-      <category>temel</category>
-      <description><![CDATA[<p>Elin şekli (Shape), dört renkteki (Suit) kart sayılarıdır. HCP elin gücünü, şekil ise nasıl oynanacağını söyler. 39 farklı şekil vardır ama en sık dördü ellerin %61'idir.</p>
-]]></description>
-      <content:encoded><![CDATA[<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0001</em></p>
+<hr />
+<h1 id="d0003">0003 – El Şekilleri ve Dağılım (Hand Shape, Distribution)</h1>
+<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0001</em></p>
 <h2>Özet</h2>
 <p>Elin şekli (Shape), dört renkteki (Suit) kart sayılarıdır. HCP elin gücünü, şekil ise nasıl oynanacağını söyler. 39 farklı şekil vardır ama en sık dördü ellerin %61'idir.</p>
 <h2>Kural</h2>
@@ -255,16 +242,9 @@ Bu eli birebir tekrar alma şansın, her dağıtımda 635 milyarda 1.</p>
 <li>≈ %36, yani kabaca her üç elden birinde.</li>
 <li>5-4-3-1 (%12,9 &gt; %10,5). Tek bir renk düzeni olarak 4-3-3-3 daha olası. Ama 4-3-3-3 renklere 4 farklı şekilde dağılır, 5-4-3-1 ise 24 farklı şekilde.</li>
 </ol>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>0004 – Dengeli El (Balanced Hand)</title>
-      <guid isPermaLink="false">bric-library-0004</guid>
-      <pubDate>Mon, 23 Nov 2026 09:04:00 +0300</pubDate>
-      <category>temel</category>
-      <description><![CDATA[<p>Dengeli elde çikan ve singleton yoktur, en fazla bir doubleton vardır. Bu tanıma üç şekil uyar. Dengeli eller çoğunlukla sanzatu (No Trump, NT) ile anlatılır.</p>
-]]></description>
-      <content:encoded><![CDATA[<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0003</em></p>
+<hr />
+<h1 id="d0004">0004 – Dengeli El (Balanced Hand)</h1>
+<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0003</em></p>
 <h2>Özet</h2>
 <p>Dengeli elde çikan ve singleton yoktur, en fazla bir doubleton vardır. Bu tanıma üç şekil uyar. Dengeli eller çoğunlukla sanzatu (No Trump, NT) ile anlatılır.</p>
 <h2>Kural</h2>
@@ -325,16 +305,9 @@ Bu eli birebir tekrar alma şansın, her dağıtımda 635 milyarda 1.</p>
 <li>Singleton var.</li>
 <li>≈ %48, neredeyse her iki elden biri.</li>
 </ol>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>0005 – Uyum (Fit)</title>
-      <guid isPermaLink="false">bric-library-0005</guid>
-      <pubDate>Mon, 23 Nov 2026 09:05:00 +0300</pubDate>
-      <category>temel</category>
-      <description><![CDATA[<p>Fit, ortaklığın bir renkte toplam 8 veya daha fazla kartı olmasıdır. 8+ kartlık fit iyi bir koz rengidir. İhalenin ilk sorusu hep aynıdır: fitimiz var mı?</p>
-]]></description>
-      <content:encoded><![CDATA[<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0003</em></p>
+<hr />
+<h1 id="d0005">0005 – Uyum (Fit)</h1>
+<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0003</em></p>
 <h2>Özet</h2>
 <p>Fit, ortaklığın bir renkte toplam 8 veya daha fazla kartı olmasıdır. 8+ kartlık fit iyi bir koz rengidir. İhalenin ilk sorusu hep aynıdır: fitimiz var mı?</p>
 <h2>Kural</h2>
@@ -393,16 +366,9 @@ Ortak: ♠K62 ♥A853 ♦A7 ♣10874<br />
 <li>Hayır. 5 + 2 = 7 kart.</li>
 <li>≈ %54, yarıdan biraz fazla.</li>
 </ol>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>0006 – Uzunluk ve Kısalık Puanları (Length / Shortness Points)</title>
-      <guid isPermaLink="false">bric-library-0006</guid>
-      <pubDate>Mon, 23 Nov 2026 09:06:00 +0300</pubDate>
-      <category>temel</category>
-      <description><![CDATA[<p>HCP şekli görmez. Uzun renk ekstra löve üretir. Fit varsa kısa renk de kesme imkânı verir. Bu yüzden HCP'ye dağılım puanı eklenir. Sonuca toplam puan (Total points) denir.</p>
-]]></description>
-      <content:encoded><![CDATA[<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0002, 0003, 0005</em></p>
+<hr />
+<h1 id="d0006">0006 – Uzunluk ve Kısalık Puanları (Length / Shortness Points)</h1>
+<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0002, 0003, 0005</em></p>
 <h2>Özet</h2>
 <p>HCP şekli görmez. Uzun renk ekstra löve üretir. Fit varsa kısa renk de kesme imkânı verir. Bu yüzden HCP'ye dağılım puanı eklenir. Sonuca toplam puan (Total points) denir.</p>
 <h2>Kural</h2>
@@ -464,16 +430,9 @@ Ortak 1♠ açtı. Sen: ♠Q853 ♥A1064 ♦7 ♣K942 → 9 HCP + 3 (4 kozla sin
 </ol>
 </li>
 </ol>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>0007 – HCP Düzeltmeleri (Upgrade / Downgrade)</title>
-      <guid isPermaLink="false">bric-library-0007</guid>
-      <pubDate>Mon, 23 Nov 2026 09:07:00 +0300</pubDate>
-      <category>temel</category>
-      <description><![CDATA[<p>4-3-2-1 sayımı kaba bir ölçüdür (0002). Sınırdaki ellerde HCP'yi bir puan yukarı ya da aşağı yuvarlarız. Bunlara yükseltme (Upgrade) ve düşürme (Downgrade) denir.</p>
-]]></description>
-      <content:encoded><![CDATA[<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0002, 0003</em></p>
+<hr />
+<h1 id="d0007">0007 – HCP Düzeltmeleri (Upgrade / Downgrade)</h1>
+<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0002, 0003</em></p>
 <h2>Özet</h2>
 <p>4-3-2-1 sayımı kaba bir ölçüdür (0002). Sınırdaki ellerde HCP'yi bir puan yukarı ya da aşağı yuvarlarız. Bunlara yükseltme (Upgrade) ve düşürme (Downgrade) denir.</p>
 <h2>Kural</h2>
@@ -508,18 +467,9 @@ Ortak 1♠ açtı. Sen: ♠Q853 ♥A1064 ♦7 ♣K942 → 9 HCP + 3 (4 kozla sin
 <li>Singleton ♠K.</li>
 <li>Üç: 4-3-3-3 şekil, as yok, puanın 9'u Q ve J'lerden. 14 gibi değerlendirilebilir.</li>
 </ol>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>0008 – Açma Kararı ve 20 Kuralı (Rule of 20)</title>
-      <guid isPermaLink="false">bric-library-0008</guid>
-      <pubDate>Mon, 23 Nov 2026 09:08:00 +0300</pubDate>
-      <category>temel</category>
-      <description><![CDATA[<ol>
-<li>ve 2. sırada (Seat) 1 seviyede açmak için iki ölçü var: 12+ HCP ya da 20 kuralı. 20 kuralı şekli de hesaba katar. Library ana ölçü olarak 20 kuralını kullanır.</li>
-</ol>
-]]></description>
-      <content:encoded><![CDATA[<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0002, 0003, 0007</em></p>
+<hr />
+<h1 id="d0008">0008 – Açma Kararı ve 20 Kuralı (Rule of 20)</h1>
+<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0002, 0003, 0007</em></p>
 <h2>Özet</h2>
 <ol>
 <li>ve 2. sırada (Seat) 1 seviyede açmak için iki ölçü var: 12+ HCP ya da 20 kuralı. 20 kuralı şekli de hesaba katar. Library ana ölçü olarak 20 kuralını kullanır.</li>
@@ -580,16 +530,9 @@ Ortak 1♠ açtı. Sen: ♠Q853 ♥A1064 ♦7 ♣K942 → 9 HCP + 3 (4 kozla sin
 <li>Hayır. 11 + 4 + 4 = 19.</li>
 <li>4-3-3-3.</li>
 </ol>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>0009 – Kontrat ve Manş Seviyeleri (Contract, Game)</title>
-      <guid isPermaLink="false">bric-library-0009</guid>
-      <pubDate>Mon, 23 Nov 2026 09:09:00 +0300</pubDate>
-      <category>temel</category>
-      <description><![CDATA[<p>Kontrat (Contract), alınacağı söylenen löve sayısıdır: seviye + 6. Manş, 100 löve puanına (Trick score) ulaşan kontrattır. Bu yüzden manşlar 3NT, 4♥/4♠ ve 5♣/5♦'dir.</p>
-]]></description>
-      <content:encoded><![CDATA[<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0002, 0005</em></p>
+<hr />
+<h1 id="d0009">0009 – Kontrat ve Manş Seviyeleri (Contract, Game)</h1>
+<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0002, 0005</em></p>
 <h2>Özet</h2>
 <p>Kontrat (Contract), alınacağı söylenen löve sayısıdır: seviye + 6. Manş, 100 löve puanına (Trick score) ulaşan kontrattır. Bu yüzden manşlar 3NT, 4♥/4♠ ve 5♣/5♦'dir.</p>
 <h2>Kural</h2>
@@ -656,16 +599,9 @@ Ortak: ♠A92 ♥K63 ♦A852 ♣J104 (12 HCP)<br />
 <li>40 + 30 = 70. Kısmi kontrat.</li>
 <li>3NT 9 löve ister, 5♦ 11. Aradaki 2 löveyi bulmak zordur.</li>
 </ol>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>0010 – Skorlama ve Zon (Scoring, Vulnerability)</title>
-      <guid isPermaLink="false">bric-library-0010</guid>
-      <pubDate>Mon, 23 Nov 2026 09:10:00 +0300</pubDate>
-      <category>temel</category>
-      <description><![CDATA[<p>Kontratı yaparsan löve puanı ve prim (Bonus) alırsın. Batarsan rakip, eksik her löve için puan alır. Zon (Vulnerability) hem primleri hem cezaları büyütür.</p>
-]]></description>
-      <content:encoded><![CDATA[<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0009</em></p>
+<hr />
+<h1 id="d0010">0010 – Skorlama ve Zon (Scoring, Vulnerability)</h1>
+<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0009</em></p>
 <h2>Özet</h2>
 <p>Kontratı yaparsan löve puanı ve prim (Bonus) alırsın. Batarsan rakip, eksik her löve için puan alır. Zon (Vulnerability) hem primleri hem cezaları büyütür.</p>
 <h2>Kural</h2>
@@ -761,16 +697,9 @@ Ortak: ♠A92 ♥K63 ♦A852 ♣J104 (12 HCP)<br />
 <li>120 + 300 + 30 = 450.</li>
 <li>5♦ kontrlu 2 eksik: −300. Onların 4♠'si: −620. Fedakârlık 320 puan kârlı.</li>
 </ol>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>0011 – Temel Grup Quizi (10 el)</title>
-      <guid isPermaLink="false">bric-library-0011</guid>
-      <pubDate>Mon, 23 Nov 2026 09:11:00 +0300</pubDate>
-      <category>temel</category>
-      <description><![CDATA[<p>Temel grubun kapanış quizi. Her soru bir eli ve bir dosyayı yoklar. Eller ve bütün sayılar kodla üretildi ve kontrol edildi.</p>
-]]></description>
-      <content:encoded><![CDATA[<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0002–0010</em></p>
+<hr />
+<h1 id="d0011">0011 – Temel Grup Quizi (10 el)</h1>
+<p><em>Etiket: temel · Durum: Taslak · Bağımlılık: 0002–0010</em></p>
 <h2>Özet</h2>
 <p>Temel grubun kapanış quizi. Her soru bir eli ve bir dosyayı yoklar. Eller ve bütün sayılar kodla üretildi ve kontrol edildi.</p>
 <h2>Sorular</h2>
