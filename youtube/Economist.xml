@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Economist</title>
+    <link>https://www.youtube.com/</link>
+    <description>Economist AI Summaries</description>
+    <lastBuildDate>Tue, 08 Dec 2026 10:27:06 +0000</lastBuildDate>
+    <item>
+      <title>Economist / Bill Gates: massive AI cyber attacks are inevitable | The Economist</title>
+      <link>https://www.youtube.com/watch?v=6Qyp2vygWo4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=6Qyp2vygWo4</guid>
+      <pubDate>Thu, 03 Dec 2026 19:09:24 +0000</pubDate>
+      <media:thumbnail url="https://i3.ytimg.com/vi/6Qyp2vygWo4/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-03T19:09:24+00:00</p>
+<p>AI destekli siber saldırılarda artış ve saldırgan üstünlüğü: Bill Gates, tarihte görülmemiş düzeyde siber saldırıların yaşanacağını ve savunmaya kıyasla saldırının şu an üstün konumda olduğunu söylüyor. İnsan eliyle yazılan kodların güvenlik açıkları içermeyen AI kodlarıyla tamamen değiştirilmesinin 5-6 yıl sürebileceğini, bu geçiş döneminde bankalar, hastaneler, su ve elektrik altyapıları ile her ölçekten işletmenin agentic tools kullanılarak hedef alınabileceğini belirtiyor.</p>
+<p>Kritik altyapı saldırılarının kaçınılmazlığı ve önlemler: Hastanelere, bankalara ve kritik altyapıya yönelik başarılı saldırıların kaçınılmaz olduğunu ifade eden Gates; motivasyonu yüksek nation states sayısının az olmasını ummak gerektiğini, fidye/kazanç için kullanılan crypto kanallarının engellenmesi ve güçlü yeteneklere sahip modellerin denetim/güvenlik mekanizmalarını devre dışı bırakmayı tespit eden platformlarda tutulması gerektiğini vurguluyor.</p>
+<p>Open weight modeller ve denetimsiz kopyalama riski: Saldırganların Anthropic veya OpenAI gibi sistemler yerine denetlenmeden kopyalanıp izole ("dark corner") ortamlara taşınabilen open weight models kullandığını belirtiyor. Gates'in yaklaşımına göre bu modeller tamamen ücretsiz ve özelleştirilebilir olabilir; ancak siber saldırıya veya bioterrorism güvenlik önlemlerinin kaldırılmasına yol açan değişikliklerin izlenebilmesi için denetimsiz ortamlara kopyalanmalarının engellenmesi gerekiyor.</p>
+<p>Biyoterör (biorisk) tehdidi ve ölçeklendirme: Gates, biyoterör riskinin ticari bir kâr modeli bulunmaması nedeniyle daha çok aşırı davranan nation states veya tehlikeli gruplarla ilişkili olduğunu söylüyor. Geçmişteki Japonya metrosu saldırısı gibi örneklerde teknik yetersizliklerin (örneğin nem koşulları) ölü sayısını sınırladığını; biyolojik saldırıların potansiyel can kaybının 10'un kuvvetleriyle ifade edildiğini (3 = 1.000, 4 = 10.000, 5 = 100.000, 6 = 1 milyon/COVID ölçeği, 7 = COVID'in 10 katı) aktarıyor ve solunum yolu patojenlerinin yüksek seviyelere çıkabileceğine dikkat çekiyor.</p>
+<p>Erken tespit ve sürveyans: Siber saldırıların anonim para transferi ve crypto kontrollerinin eksikliği nedeniyle haftalık haber konusu olacağını, biyoterör tarafında ise hava, kanalizasyon (sewage) ve kan testleriyle erken tespit (surveillance) yapılmasının can kaybını 6-7-8 gibi seviyelere çıkmadan 3-4-5 bandında tutmada kritik olduğunu belirtiyor.</p>
+<p>ABD ve Çin iş birliği beklentisi: Mevcut jeopolitik gerilimlere, lider görüşmelerinin somut AI veya nükleer adım üretmemesine ve Çin sisteminin bireylere yaklaşımındaki eleştirilere rağmen Gates, ABD liderliğinde Çin ile ortak standartlar kurulabileceğine inanıyor. Çin'in teknokratik yapısının, çok sayıda AI bilim insanı yetiştirmesinin ve toplumsal düzeydeki risklerde bireysel kısıtlamalara gidebilmesinin siber ve biyoterör saldırılarını önleme konusunda makul bir iş birliği zemini oluşturabileceğini savunuyor.</p>
+<p>http://www.youtube.com/watch?v=6Qyp2vygWo4</p>]]></description>
+    </item>
+  </channel>
+</rss>
