@@ -4,7 +4,36 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Wed, 09 Dec 2026 23:18:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:21:01 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / Gemini 4 Neon Varken Neden Hâlâ Claude Kullanıyoruz?</title>
+      <link>https://www.youtube.com/watch?v=F_gcpZPe6I0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=F_gcpZPe6I0</guid>
+      <pubDate>Wed, 09 Dec 2026 20:17:10 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/F_gcpZPe6I0/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-09T20:17:10+00:00</p>
+<p>İki haftalık kullanım ve çalışma karakteri farkı: Konuşmacı İsa Nurdoğdu, 20$'lık Google AI Pro paketindeki Gemini 4 Neon'u ve 200$'lık Claude paketini (ayrıca Antigravity ortamında) iki hafta boyunca gerçek işlerinde karşılaştırdığını anlatıyor. Claude'u kurallara bağlı ve sürekli onay isteyen bir "kurumsal müdür" gibi tanımlarken, Gemini 4 Neon'u hedefi kavrayan, inisiyatif alan ve işi tek seferde tamamlayan bir "iş ortağı"na benzetiyor.</p>
+<p>Doğal Türkçe metinler, iş hızı ve mantık hatası örnekleri: Gemini 4 Neon'un fikir geliştirme, strateji, içerik analizi ve video metinlerinde doğal Türkçe ürettiğini, geri bildirimleri anlayıp yapay zeka şablonuna düşmeden akıcı ilerlediğini belirtiyor. Küçük yayın/düzenleme işlerinde onay beklemeden hızlı ilerlediğini ve bir CRM panelinde toplantıya katılmayan ("gelmedi") müşteri senaryosunda Claude'un kafa karıştırıcı bir karar sorusu sorduğunu, Gemini 4 Neon'un ise bağlamı daha doğal yönettiğini örnekliyor.</p>
+<p>Doğrudan video/ses anlama ve API/abonelik limitleri: Claude'un videoyu kare kare ayrıştırıp hareket/ses/tonu doğal algılamakta zorlanabildiğini, Gemini 4 Neon'un ise videoyu ve sesi doğrudan izleyip dinleyerek tempo düşüşü veya ekrandaki detayları anlayabildiğini aktarıyor. API tarafında Gemini 4 Neon'un Opus 5'e kıyasla yaklaşık %25 daha ucuz olduğunu ve ön bellekleme maliyetinde avantaj sağladığını; abonelikte ise ağır kodlama ajanları çalıştırılmadığı sürece 20$'lık paketin limitinin rahat yettiğini söylüyor.</p>
+<p>20$'lık paketteki ek araçlar ve bulut ekran kartı (Colab): 20$'lık Google paketinde Gemini 4 Neon'un yanında 5 TB Google Drive, YouTube Premium Lite, Gmail/Dokümanlar asistanı, gelişmiş NotebookLM, Google Flow kredisi ve aylık 10$ Google Cloud kredisi bulunduğunu vurguluyor. Özellikle ayda 200 birim Colab bulut ekran kartı kredisinin (standart ekran kartında yaklaşık 160 saat) MCP bağlantısıyla yapay zeka aracına eklenip kod yazmadan kullanılabildiğini; bununla bulutta açık kaynaklı Qwen modelini 24 GB bellek üzerinden çalıştırma, uzun ham video/ses dosyalarından altyazı/metin çıkarma ve Blender render işlerini hızlandırma gibi örnekler veriyor.</p>
+<p>Ağır kodlamada neden hâlâ Claude kullanıyor: Konuşmacı, büyük ve karmaşık yazılım projelerinde inatçı hataların köküne inme, mevcut çalışan kodu bozmama ve kurallara sıkı sıkıya bağlı kalma konusunda Claude'un (ve Claude Code refleksinin) hâlâ güçlü olduğunu belirtiyor. Bu nedenle uzun ve ağır yazılım işlerinde Claude'da kalmaya devam ettiğini; fikir, strateji, doğal Türkçe içerik, video analizi, hızlı düzenlemeler ve bulut ekran kartı gerektiren işlerde ise Gemini 4 Neon ve 20$'lık paketi öne çıkardığını ifade ediyor.</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / Yurt Dışında Kartla Ödeme Yaparken Bunu Seçmeyin!</title>
+      <link>https://www.youtube.com/watch?v=0IbF8he1CLI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=0IbF8he1CLI</guid>
+      <pubDate>Wed, 09 Dec 2026 20:15:25 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/0IbF8he1CLI/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-09T20:15:25+00:00</p>
+<p>TL mi, Euro/Döviz mi seçilmeli?: Kartınız ilgili yabancı para birimini destekliyorsa ve ekstrede ayrı/destekli bir döviz karşılığı varsa doğrudan o ülkenin para birimiyle ödeme yapmak kur çevriminden doğan kayıpları azaltır [01:20]. Kart desteklemiyorsa veya yerel para birimi rezerv/desteklenmeyen bir kur ise sistem araya üçüncü bir para birimi (örneğin dolar) sokup birden fazla dönüşüm yapabilir ve bu da bankaların ya da ödeme kuruluşlarının (örneğin PayPal gibi) kur makası nedeniyle tutarı artırabilir [02:48], [03:44].</p>
+<p>Saat farkı ve kur makası etkisi: Yurt dışında ödeme yaparken Türkiye saatine bakmak önemlidir; mesai saatleri dışında ve özellikle akşam saatlerinden (örneğin 17.30 civarından) sonra yapılan işlemlerde, bankaların risk fiyatlaması ve kapanış saatleri nedeniyle kur makası açılabilir ve işlem maliyeti %1,5 ile %3,5 bandında daha fazla çıkabilir [04:07], [05:25], [08:22]. Bazı bankalar ertesi gün kur düzeltmesi yaparken bazıları yapmayabilir [04:32].</p>
+<p>Yurtdışı işlem komisyonu mu, kur farkı mı?: Yurt dışında kart kullanımında ana maliyet kalemi çoğu zaman ayrı bir komisyondan ziyade kur farkıdır [05:38], [24:25]. Nakit taşımaya kıyasla kredi kartı hem pratiktir hem de nakit bozdurma/taşıma riskleri ve kur farkları düşünüldüğünde çoğu zaman daha avantajlıdır [05:44], [06:02].</p>
+<p>Kartların çalışmama nedenleri ve seyahat öncesi ayarlar: Kartın çalışmaması; uluslararası card network'lere (Mastercard, Visa, American Express gibi) dahil olmayan bölgeler/iş yerleri, serbest piyasa ile resmi kur arasındaki kopukluklar (örneğin Lübnan örneği) veya mobil bankacılıkta "yurt dışı alışverişe açık" gibi ayarların kapalı olmasından kaynaklanabilir [08:39], [09:21], [10:00]. Bu ayarların ve iletişim/internet kısıtlarının (örneğin Çin seyahatleri öncesi) yurt dışına çıkmadan önce kontrol edilmesi gerekir [10:42], [10:59].</p>
+<p>ATM'den nakit çekme ve yerel ödeme yöntemleri: Yurt dışında nakit ihtiyacında ATM'den kredi kartıyla para çekmek bazı durumlarda çözüm sunabilir [11:16], [13:20]. Ayrıca Çin gibi bazı ülkelerde uluslararası kartların kabul edilmemesi veya iade/iptal süreçlerindeki farklar nedeniyle yerel uygulamalar ve QR / NFC ödeme sistemleri (örneğin Alipay, WeChat Pay gibi) yaygın şekilde kullanılmaktadır [12:18], [13:55].</p>
+<p>Otellerde bloke / depozito uygulamaları: Oteller ve kiralama platformları olası hasar veya ödenmemiş kalemlere karşı karttan bloke/depozito alabilir [18:09], [18:52]. Yabancı misafirlerin risk algısı veya rezervasyon/resepsiyon (front office) koşulları depozito tutarını etkileyebilir [18:25], [20:17].</p>
+<p>Yabancı internet sitelerinden alışveriş: Yurt dışından yapılan online alışverişlerde işlemin nerede yapılmış sayılacağı, kişinin bulunduğu yerden ziyade üye iş yerinin bulunduğu yere/yapılanmaya göre belirlenir [21:00], [22:00].</p>
+<p>İtiraz hakları, chargeback ve 3 temel taktik: İzinsiz veya hatalı/mükerrer çekimlerde banka ve card network sorumluluğu devreye girer; kayıtlı işlem geçmişi sayesinde itiraz ve chargeback süreçleri yürütülebilir, gerekirse BDDK veya Merkez Bankası gibi mercilere başvurulabilir [16:00], [16:44], [25:15], [25:55]. Videoda öne çıkan 3 taktik özetle: Türkiye saatine dikkat etmek ve kartı açık tutmak, uygun kurlar/ekstre seçenekleriyle kur farkını azaltmak ve kartı güvenli şekilde kullanmaktan çekinmemektir [23:43].</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / £15 Radiator Upgrades That Heat Your Room Fast!</title>
       <link>https://www.youtube.com/watch?v=0Oa5UBiZ6W0</link>
