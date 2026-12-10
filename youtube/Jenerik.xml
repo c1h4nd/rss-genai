@@ -4,7 +4,29 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Thu, 10 Dec 2026 23:45:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:48:02 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / I Tried Out a Bunch of Tiny e-Readers</title>
+      <link>https://www.youtube.com/watch?v=879ZGwAgAyA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=879ZGwAgAyA</guid>
+      <pubDate>Thu, 10 Dec 2026 20:37:52 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/879ZGwAgAyA/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-10T20:37:52+00:00</p>
+<p>Giriş ve Kullanım Yaklaşımı: Retro Game Corps kanalından Russ, XTEINK X4 Pro videonun ardından gelen istekler üzerine dört küçük e-reader cihazını karşılaştırıyor [00:09]. Telefon dikkat dağıtıcılarından uzaklaşıp yalnızca kitap okumaya odaklanmayı amaçladığını; PDF, manga, Sudoku veya Wordle gibi ek işlevlerle ilgilenmediğini ve akıcı bir okuma deneyimi aradığını belirtiyor [01:18].</p>
+<p>Yazılım Seçenekleri ve CrossPoint CFW: Stok yazılımların çoğunlukla temel ve hatalı olduğunu, bu nedenle üç cihazda topluluk yapımı CrossPoint firmware kurduğunu anlatıyor [02:07]. CrossPoint'in kolay kurulumunu, hızlı sayfa çevirmesini, Wi-Fi üzerinden font indirme ve font downloader/builder araçlarını övüyor; XTEINK X4 Pro'da ise kendi stok yazılımı olan Licorice kullanmayı tercih ettiğini söylüyor [02:07].</p>
+<p>Ekran, Pil ve Donanım Özellikleri: Dört cihazın da e-ink ekran, front light ve ESP32 işlemci (2.4 GHz Wi-Fi ve Bluetooth ile) kullandığını ve ortalama 2-3 hafta pil ömrü sunduğunu aktarıyor [03:54].</p>
+<p>EEGOREAD A4: 3.98 inç ekran, 552x768 çözünürlük, 238 PPI, 2,000 mAh pil, 78 g ağırlık [04:01], [09:31].</p>
+<p>BOOX Picco: 3.97 inç daha uzun ekran, 480x800 çözünürlük, daha yüksek PPI, 920 mAh pil, ~58-59 g ağırlık [04:31], [09:36].</p>
+<p>XTEINK X4 Pro: 4.3 inç ekran, 480x800 çözünürlük, 219 PPI, ince gövde, orta seviye pil, ~71 g ağırlık [04:58], [09:42].</p>
+<p>Metalio E-Ink 4 Plus: 4.7 inç ekran, 684x1216 çözünürlük, 297 PPI, 2,000 mAh pil, ~107 g ağırlık, daha yüksek clock speed ve iki kat RAM, hoparlör ve Bluetooth audio desteği [05:22], [06:01], [09:44], [21:30].</p>
+<p>EEGOREAD A4 İncelemesi: Front light bulunan modelin yaklaşık $85, front light olmayan A4 Lite modelinin ise yaklaşık $65 olduğunu belirtiyor [06:24]. Yuvarlatılmış hatlarını, sessiz ve tıklamalı butonlarını, dokunmatik ekranını, MagSafe / iPhone arkasına mıknatısla tutunabilmesini ve tek elle rahat tutulmasını öne çıkarıyor; bu cihazda The One (John Marrs) kitabının yüklü olduğunu söylüyor [06:51], [10:08].</p>
+<p>BOOX Picco İncelemesi: Yaklaşık $110 fiyatlı cihazın metal kenar bandıyla modern ve "Appleesque" bir görünüme sahip olduğunu, programlanabilir flip switch ile gece/gündüz modu geçişi sunduğunu anlatıyor [10:33]. Ancak boyuna oranla dar yapısının, 90 derecelik keskin kenarlarının ve tuş konumlarının tutuş ve sayfa çevirmeyi biraz garip kıldığını, ayrıca MagSafe manyetizmasının bulunmadığını belirtiyor; cihazda The Last Murder at the End of the World (Stuart Turton) kitabını yüklü tutuyor [12:18], [13:32], [13:44].</p>
+<p>XTEINK X4 Pro İncelemesi: Yaklaşık $90 civarında satılan (indirimlerde $65-$80 bandına inebilen) ve front light sunan model olduğunu belirtiyor [14:21]. Sol/sağ sayfa tuşlarını, programlanabilir dokunmatik home butonunu, Licorice yazılımındaki kenar kaydırma (gesture) ile parlaklık/renk sıcaklığı ayarını ve 20:00-07:00 arası çalışan Night Shift özelliğini beğeniyor [14:55], [17:15], [17:38]. Pogo pin manyetik şarj aparatının zayıf mıknatısı nedeniyle uğraştırıcı olmasını (eşinin rahatlığı için Etsy'den 3D baskı dock aldığını), butonların biraz sesli olmasını ve koyu gövdenin leke/iz (smudge) tutmasını eksi yön olarak sayıyor; bu cihazda aktif olarak Children of Strife (Adrian Tchaikovsky) okuduğunu paylaşıyor [15:22], [16:02], [16:37], [19:02], [19:29].</p>
+<p>Metalio E-Ink 4 Plus İncelemesi: Çin'de farklı bir isim/markayla (Cloud Zho) anılabildiğini, front light'sız E-Ink 4 modelinin $100 altında olduğunu, Plus modelinin ise yaklaşık $125-$130 bandında bulunduğunu aktarıyor [20:03]. Küçük bir cep telefonuna benzeyen boyutunu, metal kenar ve cam ön/arka yüzeyi, yan/ön tuşlarını, haptic feedback özelliğini, hoparlörünü ve manga okumaya uygun geniş ekranını sayıyor; ancak CrossPoint sürümünün daha erken/beta aşamasında olması nedeniyle menü ve uykuya geçişte yavaş/takılmalı çalıştığını gözlemliyor ve The Book of Doors (Gareth Brown) kitabını yüklediğini belirtiyor [20:39], [21:02], [22:25], [23:24], [23:32], [24:05].</p>
+<p>Okunabilirlik (Legibility) Karşılaştırması: Front light yapısı nedeniyle cam ile e-ink katmanı arasında boşluk bulunduğunu ve açılı bakışta parlama/görüş kaybı yaşanabildiğini gösteriyor [24:28]. Keskinlik ve okunabilirlikte en iyi sıranın Metalio ile başladığını, ardından XTEINK ve BOOX Picco geldiğini, EEGOREAD ekranının ise açılı bakışta ve kontrastta en zayıf kaldığını ifade ediyor [24:51], [25:25], [25:40], [25:59].</p>
+<p>Sıralama ve Sonuç: Kendi cebine atıp unutabileceği "mini e-reader" kriterine göre 4. sıraya Metalio'yu (büyük, ağır, pahalı ve fazla özellikli), 3. sıraya BOOX Picco'yu (tutuşu garip ve pili küçük), 2. sıraya EEGOREAD A4'ü (rahat form ve MagSafe uyumu iyi ama açılı okunabilirliği zayıf) koyuyor; 1. sırayı ise eksilerine rağmen form ve Licorice yazılımı nedeniyle XTEINK X4 Pro'ya veriyor [26:43], [26:49], [27:31], [28:08], [28:44].</p>
+<p>http://www.youtube.com/watch?v=879ZGwAgAyA</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / How To Work Like A Top 1% CEO</title>
       <link>https://www.youtube.com/watch?v=x1whZtsKnBo</link>
