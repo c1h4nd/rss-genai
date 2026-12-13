@@ -4,7 +4,45 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Sun, 13 Dec 2026 01:36:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:39:03 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / ICT Made Easy: The Entire Framework, Fully Explained</title>
+      <link>https://www.youtube.com/watch?v=T837nD2xfE0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=T837nD2xfE0</guid>
+      <pubDate>Sat, 12 Dec 2026 22:26:03 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/T837nD2xfE0/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-12T22:26:03+00:00</p>
+<p>Giriş ve Yaklaşım [00:00]: Trader Mayne, 30 bölümlük bootcamp/whiteboard serisinin tüm temel kavramlarını tek bir sade ve tekrarlanabilir framework altında topladığını anlatıyor. Yaklaşık 3 yıl ve çok sayıda blown account sonrasında ICT içindeki karmaşık detayların çoğunun gereksiz olduğunu, az sayıda temel parçanın yettiğini vurguluyor.</p>
+<p>Trend ve Swing Noktaları [01:21]: Piyasanın üç durumda olabileceğini açıklıyor: uptrend (net higher highs ve higher lows), downtrend (net lower lows ve lower highs) veya sideways (belirgin bir trend yoksa; accumulation, distribution veya rangebound hareket olabilir). Trend içinde en ideal giriş yerlerinin uptrend'de higher low, downtrend'de lower high oluşumuna en yakın noktalar olduğunu belirtiyor.</p>
+<p>Market Structure [04:44]: Uptrend'de bullish market structure ve higher high ile gelen market structure break'in devamlılığı, downtrend'de ise bearish market structure ve lower low ile gelen kırılımın düşüşün devamını gösterdiğini anlatıyor. Swing high/low belirlemek için three candle swing system (3 mumluk yapı) kullandığını, kırılımın fitille değil mum kapanışıyla teyit edilmesi gerektiğini ve trendin bozulup tersine dönme ihtimalinin market structure shift olarak adlandırıldığını belirtiyor.</p>
+<p>Ranges [10:44]: Mevcut fiyat bacağındaki (price leg) anlamlı major swing low ile major swing high arasını işaretleyerek trading range oluşturduğunu anlatıyor. Fibonacci aracında 0, 0.5 ve 1 seviyelerini kullanarak orta noktayı (EQ veya %50 çizgisi) otomatik işaretlediğini ve her yeni market structure break ile yeni fiyat bacağına geçtiğini gösteriyor.</p>
+<p>Points of Interest / PD Arrays [15:30]: İnternette çok sayıda PD array bulunsa da yalnızca üç tanesini kullandığını ve bunların temelde supply ve demand mantığına dayandığını söylüyor:</p>
+<p>Order Blocks: Yapıyı kıran hareketten önceki ters yönlü mum(lar)/hareket; bullish order block uptrend'de demand/support, bearish order block downtrend'de supply/resistance görevi görür.</p>
+<p>Breaker Blocks: Beklenen yönde çalışmayıp kırılan (başarısız olan) order block'ların S/R flip gibi rol değiştirmesiyle oluşur; genellikle trend dönüşlerinde (reversal) görülür.</p>
+<p>Fair Value Gaps: 3 mumluk yapıda fiyatın tek yönlü hareket ettiği boşluktur; genellikle sığ geri çekilmelerde (shallow pullback) karşımıza çıkar.</p>
+<p>Liquidity ve Draw on Liquidity [32:28]: Karmaşık likidite tanımlarını iki ana başlığa indirgiyor: mevcut range dışındaki external range liquidity ve range içindeki internal range liquidity (özellikle POI'ler/order block, fair value gap ve breaker'lar). Fiyatın external ile internal arasında gidip geldiğini; son alınan likiditenin internal mı external mı olduğuna bakarak draw on liquidity ve yönelim/bias belirlenebileceğini anlatıyor.</p>
+<p>Premium &amp; Discount, OTE ve Sweet Spot [43:51]: Range'in %50 seviyesinin üzerini premium (pahalı/short odaklı), altını discount (ucuz/long odaklı) olarak tanımlıyor. Birden fazla POI üst üste geldiğinde trend yönüne uygun olarak discount veya premium içinde kalanın tercih edilebileceğini; Fibonacci'deki %61.8 – %78.6 bandının optimal trade entry ve ortasındaki %70.5 seviyesinin sweet spot olarak kullanıldığını açıklıyor.</p>
+<p>The Full Framework ve Two Time Frame Rule [53:22]: Yüksek zaman diliminde (high time frame) trend, market structure, range, POI ve liquidity haritası çıkarılıp geri çekilmede kilit bölgeye gelindiğinde, düşük zaman dilimine (low time frame) inilerek pullback'in bitip ana trendle yeniden senkronize olduğu anın arandığını anlatıyor. Örnek zaman dilimi eşleşmeleri olarak Monthly/Weekly veya 3-day, Weekly/Daily veya H12, Daily veya H12/H4 veya H1, H4/M15 ve H1/M5 veriyor.</p>
+<p>Entry Technique ve Bitcoin Örnekleri [01:00:58]: Yüksek zaman dilimindeki POI bölgesine inildiğinde düşük zaman dilimindeki geri çekilme trendinin tersine dönüp ana trende katılmasını yakalamak için kırılan order block'tan oluşan breaker yapısını (entry fractal) kullandığını, stop-loss'un dönüş öncesi son swing'in arkasına ve hedefin external range liquidity'ye konulduğunu anlatıyor. Weekly grafikte başlayıp Daily grafikte giriş yapılan yükseliş ve düşüş Bitcoin örnekleriyle sistemi adım adım gösteriyor.</p>
+<p>Artılar, Eksiler ve Pratik Önerileri [01:19:32]: Sistemin sade, mekanik ve farklı piyasalarda (kripto, hisse, emtia, FX) uygulanabilir olmasının artılarını; ancak gerçek piyasada sabır, grafik pratiği (reps), geçersiz kalan seviyeleri kabullenme ve istenirse üçüncü zaman dilimi gibi ek confluence'larla geliştirme gerektiğini belirtiyor.</p>
+<p>http://www.youtube.com/watch?v=T837nD2xfE0</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / 7 Military Rules That Don't Apply to Special Ops</title>
+      <link>https://www.youtube.com/watch?v=lPL1AdH5OZg</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=lPL1AdH5OZg</guid>
+      <pubDate>Sat, 12 Dec 2026 22:25:57 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/lPL1AdH5OZg/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-12T22:25:57+00:00</p>
+<p>Uniform standards: Special operations personnel frequently depart from conventional uniform rules—such as wearing ball caps instead of Kevlar helmets, mixing uniform items, or wearing civilian attire—because performance is judged by getting the job done [01:13]. The speaker recalls an Afghanistan medevac where Air Force PJs arrived in gym shorts and sneakers alongside flak jackets, Kevlar, and rifles, contrasting with strict conventional uniform enforcement like blousing boots [00:07].</p>
+<p>Beards: Unlike conventional units where facial hair is tightly restricted (such as sailors facing potential separation after 12 months on a no-shave chit), special operators often grow beards in regions like Afghanistan to project maturity and build trust with local elders [01:31]. They still shave when deploying to environments with a high risk of chemical agents where gas masks require a tight seal [01:59].</p>
+<p>Hair and blending in: When a mission requires blending into local populations, looking like a conventional soldier can be a liability, so rank, name tapes, and even real names can be omitted [02:41]. The speaker shares a convoy story heading toward Camp Leatherneck where an embedded psychological operations (PSYOP) soldier with long hair and a bushy beard listed only "Jeff" on the manifest [02:51].</p>
+<p>Gear and weapons: SOCOM has its own budget (referenced as around $13.9 billion in 2026 and proposed at $15.3 billion in 2027) rather than waiting on standard service procurement, allowing units to buy specialized weapons, calibers, suppressors, optics, thermals, night vision, and non-standard footwear or personal gear for speed, comfort, and efficiency [04:30].</p>
+<p>Rank culture: While chain of command, respect, and courtesy still exist, rigid rank formality is much looser and closer to an athletic team [06:02]. Operators commonly use first names rather than formal rank titles because unit cohesion and team camaraderie are prioritized in high-stakes environments [06:09].</p>
+<p>Physical training (PT): Instead of large-unit morning runs with glow belts, special operations training resembles collegiate (D1) or pro athletics—featuring turf, cages, compound lifts (such as hang cleans, power cleans, clean and jerk, squats, bench, lunges, and deadlifts), mobility/speed work, dedicated trainers or nutritionists, and heavy calorie burn from field training and rucking [06:58].</p>
+<p>Career path: Rather than moving every few years to avoid "homesteading" as in conventional units like the Marine Corps, special operators can often stay within the same community or team longer to master their craft, and when they do PCS or move between teams, their reputation within the tight-knit community often precedes them [08:05].</p>
+<p>http://www.youtube.com/watch?v=lPL1AdH5OZg</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / If You Still Wear a Regular Watch Instead of a Smartwatch, You Have These 4 Traits</title>
       <link>https://www.youtube.com/watch?v=ZshmLurxpvs</link>
