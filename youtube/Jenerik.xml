@@ -4,7 +4,31 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Sun, 13 Dec 2026 01:39:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:42:03 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / Trading WORLD CHAMPION Reveals the Orderflow Strategy That Won the Robbins Cup (Step-by-Step)</title>
+      <link>https://www.youtube.com/watch?v=PL7LKUsCgIQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=PL7LKUsCgIQ</guid>
+      <pubDate>Sat, 12 Dec 2026 22:26:37 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/PL7LKUsCgIQ/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-12T22:26:37+00:00</p>
+<p>Chris Creamer ve Robbins World Cup Başarısı: 26 yaşındaki day trader Chris Creamer, Temmuz ayında düzenlenen Robbins World Cup micro day trading yarışmasında tek ayda %100 getiri elde ederek şampiyon olduğunu ve bu röportajda stratejisini whiteboard üzerinde adım adım anlattığını paylaşıyor [00:00], [02:52].</p>
+<p>Temel Felsefe — Setup Yerine Execution ve Auction Market: Başlangıçta strategy hopping yaptığını ve setup/candlestick pattern aradığını, ancak asıl olayın piyasanın bir auction (açık artırma) olduğunu anlayıp diğer katılımcıların nerede forced participation (zorunlu katılım) veya trap participation (tuzağa düşme) yaşayacağını görmek olduğunu söylüyor [03:23], [05:25], [06:48]. Setup'ın işin yalnızca %5-%10'luk kısmı olduğunu, asıl odaklanılması gereken noktanın proper execution olduğunu vurguluyor [04:19], [04:42].</p>
+<p>Çalışma Saatleri ve Piyasa Odağı: ağırlıklı olarak intraday ve New York open'ın ilk 1,5 saatinde işlem yaptığını, zaman zaman Asia session'a da baktığını; order flow tarafında ise genelde MNQ (veya 5 dakikalık grafikler, ayrıca 1 saatlik, 15 dakikalık ve bazen 1 dakikalık grafikler) incelediğini belirtiyor [05:19], [28:08], [37:49].</p>
+<ol>
+<li>
+<p>Adım — Environment (1H / 4H Market Structure ve Gamma / GEX): Piyasa açılmadan önce 1 hour veya 4 hour grafiklerle higher time frame yapısına bakıp value up, value down veya sideways hareketi ve haftalık değer oluşumunu inceliyor [08:48]. Ardından options piyasasındaki dealer hedging davranışını anlamak için gamma exposure (GEX) rejimine bakıyor; positive gamma'nın volatility dampening (ve choppy ortam / failed breakouts) yarattığını, negative gamma'nın ise volatility amplifier etkisiyle hareketleri hızlandırabildiğini anlatıyor [09:18], [11:05], [11:42]. NQ için QQQ/NDX verilerine dayalı naive GEX kullandığını (örneğin Tanuki Trade üzerinden), call wall, put wall ve gamma flip zone seviyelerine baktığını söylüyor [09:31], [12:22], [14:00].</p>
+</li>
+<li>
+<p>Adım — Location (Value Area, Discount / Premium ve Fibonacci): Value up yapısında trende karşı premium'da satış yapmak veya tepe/dip kovalamak yerine, geri çekilmelerde value area dışındaki discount bölgesinde işlem aradığını ifade ediyor [14:32], [15:15], [15:49]. Discount bölgesini belirlemek için swing low'dan swing high'a Fibonacci retracement çizip 0.705, 0.788 ve 0.886 seviyelerinin oluşturduğu bölgeyi kullandığını; 0.886 seviyesinin altına inilip üstünlük geri alınamazsa trade fikrinin geçersiz (invalidated) sayıldığını açıklıyor [25:12], [26:53]. Ayrıca Asia/London hareketlerindeki low volume node veya verimsiz bölgelere dikkat çekiyor [16:16].</p>
+</li>
+<li>
+<p>Adım — Confirmation ve Order Flow (Absorption, Delta ve Bid-by-Ask Imbalance): Sadece kutu veya seviye çizmenin yeterli olmadığını, discount bölgesinde order flow (volume profile, delta profile ve bid-by-ask footprint mumları) ile effort vs. result incelediğini anlatıyor [17:20], [18:15], [35:43]. Aşağı fitilde / ekstremde agresif satıcı katılımı ve negative delta birikmesine rağmen fiyatın aşağı devam edemeyip absorption oluşmasını, ardından alıcıların dominance kazanmasını (örneğin satıcıların ikinci denemede de başarısız olup mumun bullish dönmesini ve footprint'te ask tarafında örneğin %400+ imbalance gibi agresif alım işaretlerini) bekliyor [19:13], [20:06], [29:44], [30:13].</p>
+</li>
+</ol>
+<p>Stop Loss, Hedefler, Trade Management ve Hacim Filtresi: Stop loss'u başarısız olan satıcıların/yapının diğer tarafına koyduğunu; hedeflerde swing point'leri (ve likidite kümelenmelerini) baz aldığını, value area içine dönüşte alıcı çabasına rağmen ilerleme yoksa break even'a çekebildiğini veya trailing stop ile hareketi yönettiğini söylüyor [20:37], [22:16], [31:59], [32:34]. Genelde 1.5R–2R civarı sonuçlar, yaklaşık %60–%65 win rate ve ~1.8 profit factor bandında kaldığını; 5 dakikalık MNQ mumunda hacim 20,000 contracts altına düştüğünde ise low participation nedeniyle işlem almadığını belirtiyor [32:38], [32:50], [38:05].</p>
+<p>C-Game Seansları, Risk Kuralları ve Kişisel Dönüm Noktası: Başarının sırrının A-game sayısını artırmaktan ziyade C-game seanslarını ve bad loss'ları (erken/tahmine dayalı girişler, kural esnetmeler) azaltmak olduğunu söylüyor [40:13], [43:14]. Kendi kırılma noktalarını (örneğin açılıştan 1,5 saat sonra kalitenin düşmesi veya arka arkaya kayıplar) veriyle tespit edip hard shut off time ve 2 loss sonrası durma gibi net aksiyon kuralları koyduğunu; geçmişte borca girip büyük kayıplar yaşadıktan sonra paraya odaklanmayı bırakıp tek micro kontratla yalnızca execution'a odaklanarak toparlandığını anlatıyor [44:28], [46:14], [47:11], [50:45], [51:39].</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / ICT Made Easy: The Entire Framework, Fully Explained</title>
       <link>https://www.youtube.com/watch?v=T837nD2xfE0</link>
