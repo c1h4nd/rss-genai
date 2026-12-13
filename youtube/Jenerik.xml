@@ -4,7 +4,49 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Sun, 13 Dec 2026 01:24:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:27:02 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / 10,000+ Hours Of Liquidity Trading In Under 2 Hours (From A $400K+ Payout Trader)</title>
+      <link>https://www.youtube.com/watch?v=Acp1E-VyhZw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Acp1E-VyhZw</guid>
+      <pubDate>Sat, 12 Dec 2026 22:23:05 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/Acp1E-VyhZw/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-12T22:23:05+00:00</p>
+<p>Konuk ve arka plan: PropFirmTrader kanalındaki bu bölümde, 2019'dan beri liquidity odaklı trade yaptığını ve 400.000 doların üzerinde payout aldığını söyleyen Usman Noah (Fransa'dan geldiğini ve İngilizce topluluğa ilk kez bu yayında açıldığını belirtiyor), stratejisini ve yaklaşımını anlatıyor.</p>
+<p>Liquidity tanımı ve temel mantık: Noah'a göre stratejinin merkezinde indikatörler veya formasyonlar değil, piyasadaki tetiklenmemiş emirlerin nerede olduğu ve ne zaman tetikleneceği yatıyor. Büyük kurumların/bankaların (örneğin HSBC) emirlerinin bir kısmını geride bırakıp hedge veya kâr/zarar dengelemesi için belirli bölgelere döndüğünü, bu yüzden fiyat hareketlerinin rastgele olmadığını savunuyor.</p>
+<p>Yaygın yaklaşımlardaki stop hunt sorunu: Structure (higher high, lower low, break of structure), support/resistance, trend line ve SMC/ICT order block gibi yaklaşımların tek başına kullanıldığında neden sıkça stop hunt'a uğrayabildiğini açıklıyor. Ona göre ortada alınmış bir liquidity yoksa veya erken alıcılar/satıcılar pozisyona erken girdiyse, fiyat önce o liquidity'yi alıp sonra asıl yönüne gidebiliyor.</p>
+<p>Zaman dilimi hiyerarşisi ("Where", "When", "Now"): Analiz ve icrayı katmanlara ayırıyor:</p>
+<p>Weekly ve Daily: Yönü ("where" — bullish mi bearish mi) belirlemek için ana iskelet; big liquidity ve büyük FVG'ler burada aranıyor.</p>
+<p>4-Hour ve 1-Hour: Zamanlamayı ("when") daraltmak ve en az 1 hour minimum FVG (veya BPR — Balanced Price Range) bulmak için kullanılıyor; TP seviyeleri de ağırlıklı olarak 1 hour, 4 hour ve daily FVG/liquidity bölgelerine göre belirleniyor.</p>
+<p>5-Minute ve 1-Minute (ve gerektiğinde 15-second): İcra ("now") aşaması. Yeni başlayanlara gürültü nedeniyle hemen 1-minute'a inmemelerini, önce 5-minute'ta ustalaşmalarını öneriyor.</p>
+<p>Liquidity türleri ve zamanlaması: Küçük (scalper: 5m/15m), orta (1h/4h) ve büyük (daily/weekly) liquidity ayrımı yapıyor; internal ve external legs üzerinde duruyor. London ve New York seanslarına odaklandığını, Asia seansını ayrı bir liquidity yapısı olarak gördüğünü ve 300 manuel backtest'e dayanarak fiyatın %80–%87 oranında Monday high/low seviyelerine geri döndüğünü belirttiği için Monday'leri genellikle aile/iş günü olarak ayırıp ağırlıklı olarak Tuesday'den itibaren işlem yaptığını anlatıyor.</p>
+<p>Adım adım giriş kurgusu (RSI divergence, displacement, engulfing ve FVG/order block):</p>
+<p>Önce 1-hour (veya üst zaman dilimi) FVG/seviye belirleniyor, ardından erken alıcıların veya erken satıcıların piyasaya girmesi ve liquidity'nin alınması bekleniyor.</p>
+<p>Liquidity alımı sırasında RSI üzerinde divergence arıyor ve bunu tetikleyici emirlerin devreye girdiğini gösteren bir sinyal olarak okuyor.</p>
+<p>Sonrasında hacim ve momentum patlaması içeren displacement (anlattığı 3 mumlu yapı) ile birlikte 5-minute veya 1-minute'da engulfing candle ya da rejection görüp yeni oluşan FVG'ye geri çekilmede giriş yapıyor.</p>
+<p>Risk yönetiminde FVG'yi Plan A, altındaki/üstündeki order block'u ise Plan B olarak tanımlıyor; hacimsiz veya zayıf tepkilerde break even ya da erken çıkış/küçük zararla çıkma esnekliğinden bahsediyor.</p>
+<p>TP yaklaşımı, canlı/replay trade örnekleri ve backtest: TP1, TP2 (genellikle kârın büyük kısmını aldığı 1-hour FVG) ve TP3 (4-hour/daily FVG veya liquidity) mantığını anlatıyor. Ardından grafikler üzerinde yüksek risk-reward'lı örnekleri ve replay/canlı trade süreçlerini inceliyor (örneğin iki kazanan işlemde yaklaşık iki saat içinde 6.000 dolar kapattığı bölümleri ve 5K civarı kazanç gösterdiği senaryoları aktarıyor) ve videonun sonunda sıfırdan bir backtest yaparak weekly/daily yön belirlemeden 5m/1m icraya kadar tüm süreci baştan sona uyguluyor.</p>
+<p>http://www.youtube.com/watch?v=Acp1E-VyhZw</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / Two Long Term Motorcycle Drifters Talk Of Their Lives On The Road</title>
+      <link>https://www.youtube.com/watch?v=ynT7iZCLLmI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=ynT7iZCLLmI</guid>
+      <pubDate>Sat, 12 Dec 2026 22:10:03 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/ynT7iZCLLmI/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-12T22:10:03+00:00</p>
+<p>Sohbetin tanıtımı ve Joe ile tanışma: Scooter Tramp Scotty, Joe Raider (Dirty Motorcycle Vagabond kanalı) ile yaptığı sohbeti kaydedip paylaştığını anlatıyor [00:01]. İkilinin Blacksburg, Virginia'da Joe'nun döşeme işinde çalıştığı dönemde tanıştığını, Joe'nun dünyayı gezme ve dil öğrenme hayallerinin son dört-beş yılda motosikletle yola çıkması ve farklı ülkelere gitmesiyle gerçeğe dönüştüğünü belirtiyor [00:24].</p>
+<p>Scotty'nin Rat Race'ten çıkışı ve sadeleşme: Scotty, üç yatak odalı bir ev, iki araç ve bir kamyonete sahipken hafta içi çalışıp hafta sonu ev işleriyle uğraşmanın yarattığı stresten bıktığını söylüyor [01:47]. Arkadaşının arazisindeki küçük bir treylera geçip eşyalarını azalttığını, 1.600 dolara eski bir Toyota mini truck aldığını, iş yükünü azaltıp iki-üç hafta çalışıp iki ay izin yapmaya başladığını ve motosiklet gezilerinin Rat Race'ten çıkmanın bir yan ürünü/avantajı olarak geldiğini anlatıyor [02:05].</p>
+<p>Tutkularını bulmak ve "following your heart": Boş vakti artınca neyi sevip neyi sevmediğini fark ettiğini ifade ediyor [03:21]. "Following your heart" kavramını, sevdiğin şeyleri fark edip onlara zaman ayırmak ve sevmediğin şeyleri hayatında en aza indirmek olarak tanımlıyor [03:32].</p>
+<p>Joe'nun 9-to-5 işten yola çıkışı: Joe, eskiden 9-to-5 işinde ve sıkça mesaiye kalarak çalışırken günde sadece yaklaşık bir saat boş zamanı kaldığını ve bunun ruhunu tüketmeye başladığını anlatıyor [04:33]. Giderlerini en aza indirip kira ve faturalardan kurtulduktan sonra yaklaşık 10 ülkeyi gezdiğini, İspanyolcasını geliştirdiğini, kitap okuduğunu ve o sırada Filipinler'in 186 lehçesinden biri olan bayah dilini çalışmaya başladığını paylaşıyor [04:18], [05:45].</p>
+<p>Doğada kamp yapmak ve geçmiş deneyimler: Ücretsiz şekilde doğada kamp kurabilmenin ve farklı yaşam biçimlerinin mümkün olduğunu gördüklerini belirtiyorlar [07:03]. Scotty, gençliğinde Easy Rider dergisi için "Scotty's Tails" adlı köşeyi yazdığını, gemilerle motosiklet taşıdığını, eski fotoğraflarının bir kısmının Arkansas'taki selde zarar gördüğünü, 64 yaşında artık daha sakin bir hayat istediğini ve bir kitap yazdığını anlatıyor [07:50].</p>
+<p>Hayatın kısalığı, hırs ve sadeleşmenin özgürlüğü: Scotty, hayatın kısa olduğunu ve büyük "empire"lar kurmanın ya da ünlenmenin kalıcı bir iz bırakmadığını, sadeleşmenin ise canı isterse daha az ya da daha çok şey yapma özgürlüğü verdiğini söylüyor [09:29]. Kendisinin daha sakin ve yavaş bir tempoyu tercih ettiğini, Joe'nun ise daha hareketli ve üretken bir yapıda olduğunu dile getiriyor [10:44].</p>
+<p>9-to-5 çalışanlar için perspektif ve zaman dilimleri: Scotty, çocukluğunda annesiyle bir komünde ve treylera bağlı yaşamdan gelen deneyimini, hot spring'de karşılaştığı Pacific Crest Trail'i eşiyle ve çocuklarıyla yürüyen çiftin hikayesini ve yolda tanıştığı farklı insanların hayatını anlatıyor [11:51]. Zamanı sekiz dilimlik bir pasta gibi gördüğünü; iş, faturalar ve ev işleri yedi dilimi kaplarken bunları azaltmanın eğlence, aile ve diğer ilgi alanlarına yer açtığını söylüyor [15:16].</p>
+<p>Korku ("little monkey" / bilinmeyen korkusu) ve ilk adım: 9-to-5 döngüsünde kalmanın en büyük nedeninin bilinmeyen korkusu olduğunu vurguluyor [16:00]. Kafasında mazeretler üreten sesi susturmak için gidiş tarihi koyduğunu, korkuya rağmen yola çıktığını, birkaç gün içinde rahatladığını ve bir şey tekrarlandıkça bilinir hale gelip korkunun azaldığını anlatıyor [16:33].</p>
+<p>Yola çıkış anıları ve "buy the ticket take the ride": Scotty, treylerine yerleştiğinde omuzlarından yük kalktığını ve Uriah Heep'in "Easy Living" şarkısını hatırladığını söylüyor [18:30]. Joe ise Florida ve Nashville dönemlerinden, 300 cc Ninja motosikletiyle Sturgis'e gitmelerinden ve eşyalarından kurtulduktan sonra hiç şüphe duymadığından bahsediyor; insanlara hayallerini ertelemeyip hemen harekete geçmelerini ve Hunter S. Thompson'ın "buy the ticket take the ride" sözünü hatırlatıyor [18:52].</p>
+<p>Mevcut durum, medya eleştirisi ve kapanış: İkilinin o sırada Jody'nin bisiklet/motosiklet dükkanında kaldığını, Joe'nun ofiste ve Scotty'nin showroom'da uyuduğunu belirtiyor [21:43]. Kapanışta 1983'te 40 olan haber şirketi sayısının altı "globalist billionaire" elinde toplandığını öne sürerek mainstream media yerine Odysee ve Rumble gibi alternatif platformları karşılaştırmalı incelemenin, insanların birbirine bilgi göndermesinin ve First Amendment kapsamındaki ifade/basın özgürlüğünün öneminden söz edip videoyu bitiriyor [23:05].</p>
+<p>http://www.youtube.com/watch?v=ynT7iZCLLmI</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / Nobody Can Handle Christian Bale's Unfiltered Personality</title>
       <link>https://www.youtube.com/watch?v=sIFGcwok8ZU</link>
