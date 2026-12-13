@@ -4,7 +4,32 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Sun, 13 Dec 2026 08:57:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:00:02 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / How Markets Actually Work: Who Really Moves Price (Retail vs Institutions vs Market Makers)</title>
+      <link>https://www.youtube.com/watch?v=U4wqjiT3aZU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=U4wqjiT3aZU</guid>
+      <pubDate>Sun, 13 Dec 2026 05:56:41 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/U4wqjiT3aZU/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-13T05:56:41+00:00</p>
+<p>Yeni trader'ların neden kaybettiği ve temelin önemi [00:00]: Çoğu yeni trader ilk yılında para kaybediyor çünkü strateji, indicator veya pattern öğrenmeden önce fiyat hareketinin mekaniğini anlamıyor. Temel oturmadan öğrenilen stratejiler tahmin üzerine kurulu kalıyor ve gerçek parayla karşılaşınca tutunamıyor.</p>
+<p>Trading'in en basit tanımı ve kontrat mantığı [01:19]: Trading özünde bir şeyi bir fiyattan alıp başka bir fiyattan satmaktır; yüksekten satarsan kâr, düşükten satarsan zarar edersin. Grafiklerde genellikle fiziksel malın kendisini (örneğin altın külçesi, nakit döviz veya tanker dolusu petrol) değil, gerçek varlığın fiyatını takip eden bir kontrat veya pozisyonu trade edersin ve fiyat saniye saniye değişir.</p>
+<p>Piyasanın bir dükkan değil canlı bir auction olması [03:03]: Dükkanda fiyat etikette yazar ve sen kabul edip etmediğine karar verirsin; finansal piyasada ise etiket yoktur. Fiyat, alıcı ve satıcının en son anlaştığı işlemdir; bir sonraki fiyat ise sıradaki hamleyi kimin yaptığına ve ne kadar acelesi olduğuna bağlıdır.</p>
+<p>"Daha fazla alıcı = fiyat yükselir" yanılgısı [03:55]: Her tamamlanan işlemde aynı anda birebir eşit miktarda bir alıcı ve bir satıcı bulunur; yani alıcı sayısı ile satıcı sayısı tamamlanan işlemlerde eşittir. Bu nedenle kişi sayısı veya kafa sayımı tek başına fiyatı hareket ettirmez.</p>
+<p>Fiyatı hareket ettiren şey: aggression ve aciliyet [04:34]: Fiyatı hareket ettiren şey hangi tarafın daha agresif ve acil olduğu, yani emrini hemen gerçekleştirmek için daha iyi bir fiyattan vazgeçmeye ne kadar istekli olduğudur. Alıcılar agresifleşip sunulan fiyatı alınca ve yetmeyince daha yüksekten ödeyince (lifting the offer) fiyat yükselir; satıcılar acil satmak isteyip teklifleri kabul edince ve alıcı bulamayınca daha düşükten verince (hitting the bid) fiyat düşer. Konser bileti örneğinde tek bir bilet ve tek bir alıcı/satıcı olmasına rağmen, alıcıların rekabetçi ve acil teklifleri fiyatı yukarı çeker; mum boyları ve hareket hızı bu aciliyetin izidir.</p>
+<p>Piyasadaki üç ana oyuncu [06:15]:</p>
+<p>Retail traders [06:36]: Kendi parasıyla broker uygulamaları üzerinden çoğunlukla küçük boyutlarda işlem yapan bireylerdir. Trilyon dolarlık piyasalar yanında etkileri küçüktür; grafik, indicator, kurs, forum veya duyumlara dayanırlar ve hareket oluşturan değil, hareket sonrası tepki veren (reactive) taraftırlar.</p>
+<p>Institutional traders [07:26]: Hedge fund'lar, investment bank'ler, pension fund'lar, insurance company'ler ve büyük proprietary trading firm'leri milyarları yönetir ve emirleri fiyatı oynatacak kadar büyüktür. Ancak büyük boyut aynı zamanda bir sorundur: örneğin 1 milyar dolarlık altını tek seferde almaya kalkarlarsa mevcut fiyattaki satıcıları tüketip fiyatı yukarı iter ve kötü fiyatlardan doldurulurlar; bu yüzden pozisyonlarını günler veya haftalar içinde parça parça ve gizlice toplarlar.</p>
+<p>Market makers ve spread [08:52]: Piyasaya liquidity sağlamak ve her an işlem yapmaya hazır olmak için vardırlar; alış ve satış kotasyonu verirler. Aradaki küçük farka spread denir ve çoğu zaman yön tahmin etmek yerine envanterlerini dengede tutup bu spread'i defalarca toplarlar; broker masası veya bağlı liquidity provider'larla işlem yaparken karşı tarafta kendi hedefleri olan oyuncular bulunur.</p>
+<p>Altın grafiği üzerinden dört fazlı piyasa döngüsü [09:55]:</p>
+<p>Accumulation [09:55]: Örneğin altın 4.000 civarındayken büyük bir kurum tek seferde büyük emir girip fiyatı kendine karşı şişirmemek için 3.995, 3.990 veya 4.005 gibi seviyelerden parça parça sessizce alım yapar; geri çekilmelerde korkup satan nervous retail trader'ların malını toplar.</p>
+<p>Markup [11:59]: Kurum o bölgedeki satıcıların çoğunu emdikten sonra arz daralır, yeni alıcılar daha yüksek fiyat ödemek zorunda kalır ve fiyat 4.020, 4.050, 4.080 diye yükselir; momentum, breakout trader'lar ve haber akışı trendi beslerken erken giren kurum kârının büyüdüğünü görür.</p>
+<p>Distribution [12:49]: Hedef bölgeye (örneğin 4.300) gelindiğinde kurum kârını realize etmek ister ama büyük satış emri fiyatı çökertir; bu yüzden yeni zirveleri görüp kaçırma korkusuyla (FOMO) agresif şekilde alan heyecanlı retail trader'lara pozisyonunu parça parça devreder.</p>
+<p>Markdown [13:11]: Kurum pozisyonunu boşaltıp fiyatı destekleyen büyük alıcı çekilince satışları karşılayacak büyük oyuncu kalmaz ve fiyat düşmeye başlar; tepeden alanlar önce umutla bekler, sonra panik satışlarıyla düşüş hızlanır ve dipte korku hakimken yeni bir accumulation ile döngü yeniden başlar.</p>
+<p>Grafikte fazları tanıma ve diğer kavramlarla ilişkisi [14:03]: Accumulation yatay bir range (aralık) gibi görünür, markup net high ve low'larla güçlü kırılım ve artan volume gösterir, distribution zirvede küçülen mumlar, uzayan wick'ler ve karmaşık volume ile ivme kaybı verir, markdown ise sert düşüş ve stop loss tetiklenmeleriyle kendini gösterir. Liquidity, order block, fair value gap, volume ve price action gibi pek çok kavram aslında piyasanın döngüde nerede olduğunu anlamaya yarar.</p>
+<p>Piyasanın rastgele olmadığı ve zihniyet değişimi [15:08]: Piyasa şans veya grafikteki sihirli şekiller nedeniyle değil, farklı sermaye, bilgi ve zaman ufkuna sahip katılımcıların kararları nedeniyle hareket eder; her mum ve volume sıçraması bu kararların izidir. Amaç gizli bir formül veya pahalı "sır" aramak değil, piyasayı bir bulmaca yerine rekabet olarak görüp liquidity veren taraf olmaktan çıkarak büyük oyuncuların hizasında konumlanmaktır.</p>
+<p>http://www.youtube.com/watch?v=U4wqjiT3aZU</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / Japon Saatçiliğinin Yükselişi: Nereden Başladı, Nereye Gidiyor?</title>
       <link>https://www.youtube.com/watch?v=x3EKJvxWua8</link>
