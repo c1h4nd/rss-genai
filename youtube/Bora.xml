@@ -4,7 +4,26 @@
     <title>Bora</title>
     <link>https://www.youtube.com/</link>
     <description>Bora AI Summaries</description>
-    <lastBuildDate>Sat, 19 Dec 2026 11:15:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:18:03 +0000</lastBuildDate>
+    <item>
+      <title>Bora / Yapay Zekanın En Büyük Müşterisi: Ajanlar</title>
+      <link>https://www.youtube.com/watch?v=hfLG3TKQMYU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=hfLG3TKQMYU</guid>
+      <pubDate>Sat, 19 Dec 2026 08:15:01 +0000</pubDate>
+      <media:thumbnail url="https://i1.ytimg.com/vi/hfLG3TKQMYU/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-19T08:15:01+00:00</p>
+<p>Yatırım tezlerini gözden geçirme ve a16z raporu [00:00]: Konuşmacı, a16z'nin (Andreessen Horowitz) 11 Aralık 2026'da yayımlanan Charts of the Week raporundaki dört ana temayı ele alıyor [00:07] [01:17]: AI agent'ların token talebini domine etmesi, small business'ların yapay zekadan mali fayda sağlaması, işe alımlarda aday seçiminin değişimi ve demografik yapı/nüfus dinamikleri [01:28].</p>
+<p>Token fiyatları vs. GPU kiraları [02:02]: Nisan 2026'dan itibaren token tüketimi 100 endeksinden 1040'a (yaklaşık 10 kat) çıkarken, token harcaması 303'e (3 kat) ulaşmış ve token başı fiyat %29'a gerilemiş [02:05]. Buna karşılık H200 ve B200 GPU kiraları 2x civarında artmış, H100 (168) ve RTX Pro 6000 (147) yükseliş göstermiş, yalnızca en eski A100 çiplerde gevşeme (84) görülmüş [02:30].</p>
+<p>Donanım ve model sağlayıcıları üzerindeki etki [03:17]: Artan GPU/altyapı talebi Nvidia, AMD ve Micron gibi donanım tarafına yararken, model üreticilerinde (örneğin OpenAI ve Anthropic) marj ve fiyatlama baskısı gündeme geliyor [03:40]. OpenRouter verilerinin Anthropic API'lerini ve doğrudan kurumsal satışları tam kapsamadığı kısıtı da not ediliyor [03:50].</p>
+<p>Ajanların token tüketimi ve Anthropic örneği [04:05]: Kasım 2026 sonu itibarıyla agent'lar insanlardan 8,6 kat fazla token tüketmiş (203 trilyon vs. 24,4 trilyon) [04:13]. Anthropic tarafında çalışan başına 8 agent oranı örnek verilirken, geleneksel şirketlerde de zamanla bire bir veya daha yüksek oranların oluşabileceği belirtiliyor [04:51].</p>
+<p>Agent'ların yapısal farkı ve cache verimliliği [05:24]: Sohbet başına tur sayısı ve tool/MCP çağrıları nedeniyle tek bir agent isteği insan isteğinin 24 katı token tüketme eğiliminde [05:31]. Ancak agent'lar cache kullanımında çok daha verimli (okunan metnin cache'den gelme oranı agent'larda %93, insanlarda %28) ve model-agnostik davranarak görev için en ucuz/uygun modele (örneğin açık kaynak veya farklı sağlayıcılara) yönelebiliyor [06:44] [07:51].</p>
+<p>Tüketim payı ile harcama payı arasındaki fark [07:33]: Kasım 2026'da agent'ların token tüketim payı %79'a ulaşırken harcama payı %54 civarında kalmış; agent'ların token maliyetindeki düşüş %88, insanlarda ise %50 civarında ölçülmüş [07:33] [08:52].</p>
+<p>En pahalı iş ve Jevons paradoksu [09:25] [10:17]: En pahalı iş olarak transcription (sesi yazıya dökme) öne çıkarken, coding/debug/classification gibi işler çok daha ucuz; bu nedenle özetleme gibi işlerde transcript kullanmanın daha mantıklı olduğu vurgulanıyor [09:29] [10:04]. Düşen token maliyetleri talebi kısmak yerine Jevons paradox üzerinden toplam kullanımı ve donanım ihtiyacını büyütüyor [10:17].</p>
+<p>Küçük işletmelerde ciro ve gider dengesi [11:26] [12:20]: Yapay zekaya düzenli ödeme yapan small business'ların, deneyip bırakanlara göre 47.000 dolar ek gelir elde ettiği, ancak ek giderlerin de 31.000 dolar civarında seyrettiği aktarılıyor [11:32] [13:09]. Öğrenme eğrisinin oturması zaman alıyor; 8 yaş ve üzeri işletmelerde anlamlı gelir artışı görülmezken, 2025'te başlayanların agentic/coding araçlarıyla daha iyi performans çizdiği belirtiliyor [11:37] [13:13].</p>
+<p>Gençlerin iş bulması ve işe alım dinamikleri [13:47] [15:31]: AI ile üretilen başvuru seli, uzaktan erişilebilen geniş yetenek havuzu ve çalışanların iş değiştirmemesi (düşük turnover) genç adayların öne çıkmasını zorlaştırıyor [13:48] [16:17]. LinkedIn profil metinlerinde AI payının %40'a çıktığı, online başvuruların işe alımdaki payının %72'den %59'a gerilediği ve bu yüzden network/referans/staj ilişkilerinin kritikleştiği ifade ediliyor [15:31].</p>
+<p>Demografi, verimlilik ve veri merkezi yatırımları [16:26] [18:23]: ABD'de iş gücüne katılabilecek nüfusta 2026 için %0,6 düşüş tahmini ve 65+ nüfusun 2025'teki %18,9'dan 2056'da %25'e çıkacak olması büyümeyi verimlilik artışına (AI ve robotlara) bağlıyor [16:28] [17:17]. İnşaat tarafında ise data center yatırımlarının (105 milyar dolar) multifamily housing yatırımlarına (116 milyar dolar) yaklaşması, kira ve konut arzı tartışmalarını besliyor [18:23].</p>
+<p>http://www.youtube.com/watch?v=hfLG3TKQMYU</p>]]></description>
+    </item>
     <item>
       <title>Bora / Yapay Zeka 2027 Öngörüleri</title>
       <link>https://www.youtube.com/watch?v=fQhe_6_jSbg</link>
