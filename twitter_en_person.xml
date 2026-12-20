@@ -4,7 +4,7 @@
     <title>Twitter — en_person</title>
     <link>https://keep.md</link>
     <description>keep.md x-rss: en_person</description>
-    <lastBuildDate>Sun, 20 Dec 2026 01:30:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:00:51 +0000</lastBuildDate>
     <item>
       <title>@charliebilello: Goldman Sachs and Morgan Stanley are now down 32% and 29% from their all-time highs. The silver lin...</title>
       <link>https://x.com/charliebilello/status/2132846229545537901</link>
@@ -5016,13 +5016,13 @@ It is taking public facing websites offline until they can be patched.</descript
       <content:encoded>&lt;p&gt;Earnings results for Monday, November 30th:&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2127553682031915008/img/Z_rcTwNd6LPCLfZT.jpg" alt=""&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>This X feed needs a free Keep account</title>
-      <link>https://keep.md/tools/twitter-rss-feed</link>
+      <title>This X feed needs a Keep plan</title>
+      <link>https://keep.md/?ref=x-rss#pricing</link>
       <guid isPermaLink="false">keep-x-rss-notice:paid-plan:2026-12</guid>
       <dc:creator>Keep</dc:creator>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Create a free Keep account, then copy your feed URL with its key from the Twitter RSS feed generator to keep getting posts here.</description>
-      <content:encoded>&lt;p&gt;Create a free Keep account, then copy your feed URL with its key from the Twitter RSS feed generator to keep getting posts here.&lt;/p&gt;&lt;p&gt;&lt;a href="https://keep.md/tools/twitter-rss-feed"&gt;https://keep.md/tools/twitter-rss-feed&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <description>X RSS feeds are part of Keep Personal. Subscribe, then copy your feed URL with its key from the Twitter RSS feed generator to keep getting posts here.</description>
+      <content:encoded>&lt;p&gt;X RSS feeds are part of Keep Personal. Subscribe, then copy your feed URL with its key from the Twitter RSS feed generator to keep getting posts here.&lt;/p&gt;&lt;p&gt;&lt;a href="https://keep.md/?ref=x-rss#pricing"&gt;https://keep.md/?ref=x-rss#pricing&lt;/a&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>@FinanceLancelot: Leopold Aschenbrenner is about to blow up his hedge fund again. 💀</title>
