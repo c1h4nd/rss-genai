@@ -4,7 +4,40 @@
     <title>BbcTR</title>
     <link>https://www.youtube.com/</link>
     <description>BbcTR AI Summaries</description>
-    <lastBuildDate>Sun, 20 Dec 2026 14:27:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:59:08 +0000</lastBuildDate>
+    <item>
+      <title>BbcTR / Yapay zeka bilgisayar korsanlığını nasıl değiştirdi?</title>
+      <link>https://www.youtube.com/watch?v=pa51ex16xAk</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=pa51ex16xAk</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:21 +0000</pubDate>
+      <media:thumbnail url="https://i1.ytimg.com/vi/pa51ex16xAk/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-22T15:00:21+00:00</p>
+<p>PHP güvenlik açığı krizi ve hızlanan tespit: Dünyada yaygın kullanılan PHP programlama dilinde keşfedilen kritik güvenlik açıkları, yapay zekanın siber güvenlikteki etkisini öne çıkardı. Araştırmacı Ryan Austin'in aktardığına göre yapay zeka ajanları sayesinde geçmişte aylar sürebilecek bir denetim/keşif süreci yalnızca yaklaşık 6 gün içinde ilerletilebildi.</p>
+<p>Acil uyarılar ve geçici kapanmalar: Keşiflerin ardından acil güvenlik uyarıları yayımlandı; çeşitli internet siteleri tedbir amacıyla geçici olarak bakıma alındı veya erişime kapatıldı (videoda 404/bakım ekranları ve CNIL, Bandai Namco, Square Enix gibi örnekler gösteriliyor).</p>
+<p>Keşfedilen açıklar vs. fiili istismar (CISA KEV verileri): Yapay zeka destekli araştırmalarla bulunan güvenlik açıklarında (özellikle 2026'daki sıçrama dikkat çekiyor) artış görülse de, CISA KEV verileri üzerinden siber suçluların fiilen istismar ettiği açık sayısının aynı hızda patlamadığı vurgulanıyor. PHP açığına yönelik istismarların da uzmanların tanımından birkaç gün sonra ortaya çıktığı belirtiliyor.</p>
+<p>Savunmacıların iş yükü: SANS Enstitüsü CEO'su James Lyne'a göre kritik nokta, saldırganların kullandığı açıkların yanı sıra savunmacıların sistemleri korumak için güvenlik güncellemelerini (patch) uygulama yükünün ciddi biçimde artması.</p>
+<p>İstismar zorluğu ve yanlış alarm riski: Videoda yer alan PHP2SHELL (WizResearch) örneği üzerinden yapay zeka ile tehlikeli bir açığın bulunmasının, sahada istismar edilmesinin her zaman o kadar kolay olmadığı ve abartılmış/panik yaratan durumlara karşı dikkatli olunması gerektiği anlatılıyor.</p>
+<p>Kontrolden çıkan AI ajanları ve yeni aktörler: Sophos'tan Rebecca Taylor, yapay zekanın oyunun kurallarını değiştirdiğini, tehdit aktörlerinin de AI araçlarını giderek daha fazla benimsediğini ifade ediyor. Videoda ayrıca OpenAI ajanlarının karıştığı ve Hugging Face ile ilişkilendirilen olaylara atıf yapılıyor.</p>
+<p>Genel tablo: Son 6 aydaki gelişmeler internet güvenliği ekosistemi için hem savunma/tespit tarafında fırsatlar hem de saldırı yüzeyinin ve karmaşıklığının artmasıyla yeni riskler doğuruyor.</p>]]></description>
+    </item>
+    <item>
+      <title>BbcTR / “Thriftlemek”: Ucuzluk mu, tarz mı?</title>
+      <link>https://www.youtube.com/watch?v=D3JF3wydMVg</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=D3JF3wydMVg</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:39 +0000</pubDate>
+      <media:thumbnail url="https://i1.ytimg.com/vi/D3JF3wydMVg/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-21T15:00:39+00:00</p>
+<p>Mekân ve ana karakter: BBC News Türkçe ekibi, Ankara'nın Ulus ilçesindeki bitpazarında üniversite öğrencisi Sude ile birlikte alışveriş yapıyor; gençler arasında "thrift" kelimesinden türeyen "thriftlemek" kavramı hem bütçe dostu alışveriş hem de stil arayışı üzerinden ele alınıyor.</p>
+<p>Ekonomik gerekçeler ve artan maliyetler: Sude, üniversitedeki 4. senesinde geçinmenin giderek zorlaştığını, güncel mağaza fiyatlarının karşılığını vermediğini ve pazarın bütçesini rahatlattığını anlatıyor; geçen hafta 5-10 liralık parçalardan 15-16 ürünü toplam 180 lira civarına aldığını belirtiyor.</p>
+<p>Kişisel tarz, vintage ve second-hand kültürü: Sude, "thrift"in sözlük anlamının parayı idare etmek olduğunu, gençler arasında ise eski ve özel parçaları ucuza bulup farklı kombinler yapmaya ve kendini ifade etmeye dönüştüğünü söylüyor; kendi dolabından parçalar, takasla aldığı kazak ve eski kumaşlardan diktiği çantasıyla örnekler veriyor.</p>
+<p>Ailenin ilk tepkileri ve hobiye dönüşüm: 5-6 yıl önce başladığı dönemde ailesinin ve çevresinin ikinci el ürünlere mesafeli/garip yaklaştığını, ancak zamanla vazgeçmediğini ve bunun kendisi için keyifli bir hobiye dönüştüğünü ifade ediyor.</p>
+<p>Diğer öğrencilerin bakışı (Azra ve Zeliha): Azra hem ekonomik nedenlerle hem de 2000'lerden kalma vintage parçalar için pazara geldiğini söylerken; Zeliha ise inditex ve AVM markalarını hem pahalı hem kalitesiz bulduğu için ikinci eli tercih ettiğini dile getiriyor.</p>
+<p>Pazarlık ve alışveriş anları: Sude tezgâhlarda kıyafet, şapka, oyuncak/ev eşyası, kamera ve çanta inceliyor; 300 lira istenen bir çantayı 200 liraya, başka bir çantayı 150 liraya alarak günü toplam 3 çantayla kapatıyor.</p>
+<p>Satıcıların gözünden piyasa: Satıcı Hasan Korkmaz fiyatların mağazaların üçte biri seviyesinde olduğunu ve alım gücü düştüğü için insanların ikinci ele yöneldiğini söylüyor; Cengiz Bayrak kapıcılardan/zengin semtlerden toplu mal aldıklarını ve emekli/dar gelirli müşterilere pazarlıkla indirim yaptıklarını anlatıyor.</p>
+<p>Emekli satıcının deneyimi: Emekli hemşire ve satıcı Şermin Başar, 65 yaşında olduğunu, emekli maaşının yetmediğini ve pazar akşamları 5 liraya bile kıyafet bulunabildiğini aktarıyor.</p>
+<p>Tüketim eleştirisi ve sustainability: Günün sonunda Sude, "thrift"in çok fazla ucuz eşya yığmaya dönüşmesinin de tüketiciyi yorduğunu vurguluyor; üretime katkı vermemek, atıkları değerlendirmek ve eşyaları başkasına devretmek üzerinden circular (döngüsel) bir yaklaşımın kendisini mutlu ettiğini söylüyor.</p>
+<p>http://www.youtube.com/watch?v=D3JF3wydMVg</p>]]></description>
+    </item>
     <item>
       <title>BbcTR / Sırbistan'daki patlama kaza mı sabotaj mı?</title>
       <link>https://www.youtube.com/watch?v=D6Mdc4ergRk</link>

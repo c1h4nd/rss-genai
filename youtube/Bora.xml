@@ -4,7 +4,26 @@
     <title>Bora</title>
     <link>https://www.youtube.com/</link>
     <description>Bora AI Summaries</description>
-    <lastBuildDate>Sun, 20 Dec 2026 14:27:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:59:08 +0000</lastBuildDate>
+    <item>
+      <title>Bora / Yapay Zekâ 2027’de Neyi 10 Kat Hızlandırabilir?</title>
+      <link>https://www.youtube.com/watch?v=zKqWE-yzscM</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=zKqWE-yzscM</guid>
+      <pubDate>Tue, 22 Dec 2026 12:53:10 +0000</pubDate>
+      <media:thumbnail url="https://i3.ytimg.com/vi/zKqWE-yzscM/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-22T12:53:10+00:00</p>
+<p>Yapay zekânın iki ayrı dünyası ve pizza fırını metaforu [00:00] [01:35]: Laboratuvarlarda ve benchmark'larda 10x hızlanma yaşanırken gerçek hayatta adaptasyon çok daha yavaş ilerliyor. 35 dakikada gelen pizzanın fırın süresinin 10 kat kısalmasına rağmen sipariş/kurye darboğazları nedeniyle toplamda yalnızca 9 dakika erken gelmesi bu çelişkiyi özetliyor.</p>
+<p>Elad Gil'in 17 Aralık tarihli "AI 10x in 2027" yazısı [02:14]: Yapay zekânın yetenekleri katlanarak artarken insanların bunu duyması ve kullanması geriden geliyor; 2027'de mimarlık ve planlama gibi alanların 10x hızlanabileceği öne sürülüyor.</p>
+<p>İletişim (communication) ve yayılım (diffusion) boşluğu [03:42]: ABD işletmelerinin 5'te 4'ünün (%80) son iki haftada yapay zekâ kullanmadığı belirtiliyor. Kitleler üç gruba ayrılıyor: temel chat/arama düzeyindeki %99, Claude ve ChatGPT gibi araçları yakalamaya çalışan %1'lik meraklılar (konuşmacı yoğun kullanımına rağmen yetişemediğini söylüyor) ve henüz dışarıya açılmamış modelleri test eden laboratuvarlar [05:05].</p>
+<p>Elektrik fabrikaları benzetmesi ve katman ayrımı [05:45] [06:45]: 1880–1920 arasında fabrikaların tek motordan makine bazlı motorlara geçmesinin ~40 yıl sürmesi gibi, yapay zekâda da model/benchmark ve kullanım (prompt/çalıştırma) tarafında 10x artış görülürken kârlılık ve nihai iş sonuçlarına yansıma çok daha arkadan geliyor.</p>
+<p>5.172 çağrı merkezi çalışanı araştırması ve portföy notu [08:07] [09:21]: Yapay zekâ desteği acemi çalışanların 8–10 ay yerine 2 ayda ustalaşmasını sağlarken, deneyimli çalışanlarda belirgin bir sıçrama görülmüyor. Konuşmacı da yapay zekâyı en yoğun kullandığı dönemde hisse seçimi ve zamanlamayı kaçırdığını, yoğun kullanımın otomatik kârlılık anlamına gelmediğini vurguluyor.</p>
+<p>Agentic AI, ajan ekipleri ve insan istihdamı [10:13] [10:59]: Sipariş, kargo ve ödeme ajanlarının tek dosyada çalışıp son onayı insana bırakacağı öngörülüyor. Anthropic örneğinde ajan çalışma süresinin bir yılda 500x artarken çalışan sayısının da 3 kata yakın yükselmesi, denetim ve onay ihtiyacı nedeniyle şirketlerin küçülmek yerine büyüyebileceğine işaret ediyor.</p>
+<p>Bilimsel sıçramalar ve matematik örneği [12:09] [13:12]: Yazılım ve matematikteki ani hızlanmanın ardından 2027'de biyoloji, inşaat, mimari ve planlamada sıçramalar bekleniyor. 2000–2025 arasında ~110 olan çözülmüş matematik problemi sayısının son bir yılda 300'ü aştığı (Levent Alpoge örneğiyle) aktarılıyor.</p>
+<p>Siber saldırılar ve 9.800 olay tahmini [14:25]: Tek bir kişinin AI agent'larla büyük bir ekip gibi hareket edebilmesi saldırıları artırıyor; Bridgewer'ın Kasım 2026 hesaplamasına göre son 60 günün hızı sürerse yıllık siber saldırı olayının 9.800'ü aşacağı ifade ediliyor.</p>
+<p>Ajan yönetimi, yetki sınırları ve satın alma kararları [15:34] [16:37]: İade/ödeme gibi finansal işlemlerde son onayın insanda kalması gerektiği; ürün ve servis seçimlerinde (örneğin konuşmacının veritabanı için Supabase'i yapay zekâ önerisiyle seçmesi) ajanların giderek daha belirleyici olacağı anlatılıyor.</p>
+<p>Hızlı büyüyen şirketler, ARR ve değerleme ikilemi [17:54] [19:11]: Cognition'ın Eylül 2026'da 900 milyon dolar ARR seviyesinde olduğu, 9 milyon dolardan 1,4 milyar dolara iki yılda çıkan örneklerin bulunduğu; Cursor, Anthropic, Perplexity, OpenAI ve Databricks grafiklerinde 1 milyar dolar sınırına ulaşma süresinin kısaldığı belirtiliyor.</p>
+<p>Kazancın dağılımı, 2027 beklentileri ve riskler [20:41] [21:30] [22:10]: Halihazırda kârın Micron, Nvidia, ASML ve TSMC gibi altyapıcılarda toplandığı; ileride model sağlayıcıları (Anthropic, OpenAI), yapay zekâyı etkin kullanan yeni oyuncular ve müşterilere kayabileceği değerlendiriliyor. Açıklama/düzeltme notlarında ABD Kongresi tasarısının tüm AI çipleri yerine belirli ileri çipleri kapsadığı, Databricks'in grafikteki süresinin ~8–9 yıl olduğu ve Cognition'ın mor çizgiyle gösterildiği düzeltiliyor.</p>]]></description>
+    </item>
     <item>
       <title>Bora / Yapay Zekanın En Büyük Müşterisi: Ajanlar</title>
       <link>https://www.youtube.com/watch?v=hfLG3TKQMYU</link>
