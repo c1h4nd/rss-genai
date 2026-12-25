@@ -4,7 +4,26 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Fri, 25 Dec 2026 21:57:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:00:12 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / Staying Sharp: How to Use AI for Learning | Stanford CS193T Lecture 8 with Cynthia Bailey</title>
+      <link>https://www.youtube.com/watch?v=RMt6D0oxBDg</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=RMt6D0oxBDg</guid>
+      <pubDate>Fri, 25 Dec 2026 18:56:37 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/RMt6D0oxBDg/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-25T18:56:37+00:00</p>
+<p>AI'ın öğrenmedeki rolleri ve temel prensip: Ödevin tamamını AI'a yaptırmak öğrenmeyi ortadan kaldırır [01:16]. Bunun yerine non-official grader, feedback generator, copy editor, practice questions üreticisi, debate spar partner, literature/source finder, concept explainer ve accessibility aid gibi rolleri tartışılıyor [02:02]. Temel kural: AI kullanımı seni daha fazla zaman harcamaya, daha çok çalışmaya ve "personal trainer" gibi zorlamaya itmeli [05:31].</p>
+<p>Öğrenme sorumluluğu (Herb Simon): Öğrenme yalnızca öğrencinin yaptığı ve düşündüğü şeylerden kaynaklanır; hocalar veya AI ancak öğrencinin eylemlerini etkileyebilir [08:05].</p>
+<p>Bloom's Taxonomy ve uyumsuzluk: Seviyeler remember, understand, apply, analyze, evaluate ve create olarak sıralanır [10:20]. Hazır bir practice exam çözümünü okuyup "anladım" demek understand seviyesinde kalır; sınava hazır olmak için apply ve daha üst basamaklara çıkmak gerekir [11:43].</p>
+<p>Faculty ve student tarafında hesap verebilirlik: AI öncesi dönemde yazılan ödev/sınav mekanizmalarının (örneğin essay veya Breakout kodu) asıl amacının artifact üretmek değil, zihinsel süreç olduğunu fark etmek gerekiyor [13:44], [22:59]. Hocalar "neden"ini açıkça iletişimle vermeli, öğrenciler de gerektiğinde sorgulamalı [21:28], [25:04].</p>
+<p>Transfer: Bir bağlamda öğrenilen kavramı (örneğin CS106A'da image pixel loop) farklı bir bağlama (matrix data analysis) uyarlayabilmektir [27:30]. AI'dan farklı surface context'lerde karışık örnekler isteyerek pattern recognition ve expertise geliştirilebilir [29:06].</p>
+<p>Productive struggle: Boşa geçen zaman gibi hissedilen ama nöron bağlantılarının kurulduğu zorlanma sürecidir [29:55], [31:37]. AI bu süreci tamamen bypass etmemeli [31:37].</p>
+<p>Expectation failure: Bir şeye çok eminken yanılmak (örneğin multiple choice sorusunda C sanıp A çıkması) beyni yeni bilgiyi almaya hazırlar [32:16], [33:16].</p>
+<p>Zorlayıcı prompting örnekleri: Taslağın en zayıf yerlerini düzeltmeden göstermek, sınırları zorlayan mülakat/roleplay yapmak, eksik kaynak istemek veya katı bir komite üyesi gibi eleştiri üretmek [34:39], [35:40], [36:59].</p>
+<p>No-delegation zones ve AI dependency log: Kariyer ve kişisel yaşamda dışarıya devredilmeyecek kırmızı çizgiler belirlemek (örneğin group chat'te arkadaşları eğlendirmeyi agent'a bırakmamak) [41:14], [41:57]. Kullanımı hafif bir AI dependency log ile takip edip skill atrophy riskini değerlendirmek; aynı kullanımın novice ile expert üzerindeki etkisinin farklı olduğunu unutmamak [43:50], [47:26].</p>
+<p>Disclosure, transparency ve model cards: The Scarlet Letter metaforu üzerinden gizlemek yerine şeffaf olmak; model/versiyon, kullanım türü, etik değerlendirmeler ve yazar sorumluluğunu belirten spesifik disclosure'lar yazmak [50:01], [52:08]. Topluluklarda reciprocity ve model cards (nutrition label benzeri şeffaflık) kültürünü güçlendirmek [57:00], [58:40].</p>
+<p>http://www.youtube.com/watch?v=RMt6D0oxBDg</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / Avrupa’nın ‘çöp başkenti’: Adana I Fayn - Özel Dosya</title>
       <link>https://www.youtube.com/watch?v=NuL9gMTuVhc</link>
