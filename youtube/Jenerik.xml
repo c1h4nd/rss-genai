@@ -4,7 +4,24 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Sat, 26 Dec 2026 03:21:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:24:03 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / Monte Carlo Simulation Explained Simply (With Examples)</title>
+      <link>https://www.youtube.com/watch?v=4XuoO_lw-u0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=4XuoO_lw-u0</guid>
+      <pubDate>Sat, 26 Dec 2026 00:20:12 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/4XuoO_lw-u0/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-26T00:20:12+00:00</p>
+<p>Temel mantık: Input değerleri kesin bilinmediğinde veya zamanla değişebildiğinde, fixed değerler yerine random input değerleriyle modeli tekrar tekrar çalıştırıp olası sonuçların dağılımını inceleme yaklaşımı [00:00], [00:44], [00:59].</p>
+<p>Online shop revenue örneği: Ziyaretçi sayısı, conversion/satın alma yüzdesi ve average order value çarpılarak revenue hesaplanır [00:10]. İlk run'da 10,500 (transcript'te 10,5 visitors olarak geçiyor), %2.57 ve 48 değerleriyle yaklaşık €12,355 revenue bulunur; işlem 20, 1,000+ kez tekrarlanır [01:16], [01:44], [01:52].</p>
+<p>Histogram ile dağılım okuma: Her simulation run'dan çıkan revenue bir histogram'a eklenir; binlerce tekrar sonunda hangi değerlerin daha sık (likely) ve hangilerinin nadir (rare) olduğu görülür [01:44], [01:52].</p>
+<p>Time-dependent simulation (zaman içinde gelişim): İlk örneğin aksine her adımın sonucu önceki adımlara bağlıdır [02:34], [03:54].</p>
+<p>Water reservoir örneği: 10,000 cubic m başlangıç hacminden günlük random inflow (örneğin rainfall) eklenir ve random usage çıkarılır; day 2 başlangıcı day 1'in son seviyesi olur [02:48], [04:10].</p>
+<p>Electric car battery örneği: Speed, weather ve road conditions gibi faktörlere bağlı tüketimle destination'a varmadan battery'nin bitme olasılığı incelenir [03:28].</p>
+<p>Risk ve failure probability tahmini: 100 günlük path simülasyonları (1, 10 veya 1,000 path) interactive lab'da çalıştırılır; sağ tarafta 100. gün sonundaki water level distribution görünür ve reservoir'un boşaldığı simülasyon oranı sayılır [05:00], [05:25], [06:04].</p>
+<p>numiqo calculator kullanımı: Static simulation veya simulation over time seçilir, input variables ve distribution'ları tanımlanır, output variables ile formulas girilir ve simulate ile sonuç alınır [06:31].</p>
+<p>http://www.youtube.com/watch?v=4XuoO_lw-u0</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / 5 Hidden ADHD Signs I See in My Office That Nobody Warns You About</title>
       <link>https://www.youtube.com/watch?v=RrX_hllLuUM</link>
