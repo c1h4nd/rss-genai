@@ -4,7 +4,23 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Sat, 26 Dec 2026 11:09:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:12:04 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / Claude Code'u Yapan Adam Şimdi Nasıl Kullanıyor?</title>
+      <link>https://www.youtube.com/watch?v=2NzeFduIwOI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=2NzeFduIwOI</guid>
+      <pubDate>Sat, 26 Dec 2026 08:06:38 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/2NzeFduIwOI/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-26T08:06:38+00:00</p>
+<p>İki listenin karşılaştırması: Claude Code'u 2024'te geliştiren Boris Cherny'nin 2 Ocak 2026 ve 23 Aralık 2026'da X'te paylaştığı iş akışı listeleri karşılaştırılıyor; bir yılda çalışma şeklinin ciddi biçimde değiştiği ama tek bir tavsiyenin hiç değişmediği vurgulanıyor [00:00].</p>
+<p>Terminal sekmelerinden Projects'e geçiş: Ocak 2026'da terminalde 1-5 numaralı sekmelerde ayrı Claude'lar, tarayıcıda 5-10 Claude ve telefonda işler başlatırken bu düzenin dikkat dağıttığı ve sekmeler arası gezmeye dönüştüğü belirtiliyor [00:26]. Bugün işinin %95'ini Claude masaüstü uygulamasındaki Code sekmesinde yer alan Projects'te tek bir yerden yürütüyor; iş parçalarını bölmeyi ve agent takibini sistem üstleniyor, kalan %5'te Slack üzerinden etiketleme yapıyor, Projects ise beta aşamasında ve bekleme listesine tabi [01:00].</p>
+<p>Bulutta çalışma ve laptop kapanınca devam: İlk dönemde lokal makinede çalışmanın bilgisayar açık kalması ve kilitlenmesi gibi sorunlar yarattığı; 6 ay önce işlerin büyük kısmının buluta taşındığı aktarılıyor [01:52]. Laptop kapağı kapansa da işler günlerce/haftalarca sürebiliyor; lokalde hâlâ yavaş Wi-Fi analizi ve disk temizliği gibi işler yaptırılıyor [02:11].</p>
+<p>İzinler, auto mode ve 1.053 kişilik test: Her komutta izin istemenin yorduğu ve Anthropic'in 1.053 kişilik testinde tehlikeli komutu durduranların oranının %13.6 kaldığı söyleniyor [02:29]. Boris'in artık auto mode kullandığı, riskli işlemleri ikinci bir Claude'un denetlediği ve aynı testte tehlikeli komutların %89'unun yakalandığı (kalan %11'lik açık nedeniyle gözün üstünde olması gerektiği) ifade ediliyor [02:58].</p>
+<p>Prompt yaklaşımı (plan mode yerine hedef): Ocak'ta plan modunda uzun konuşmalarla başlarken artık ne istendiğini, nereye bakılacağını ve sıklığı net verip "nasıl yapılacağı"nı Claude'a bıraktığı; flaky test örneğinde adım adım tarif yerine geçmiş kayıtlardan kök nedenin bulunup haftalık düzeltilmesi istendiği anlatılıyor [03:17].</p>
+<p>Değişmeyen tek tavsiye (kendi işini doğrulama): Claude'a yaptığı işi kontrol edebileceği bir mekanizma vermenin en kritik ilke olduğu; kafe sipariş sayfası örneğinde Chrome eklentisi ile sepete ürün ekleyip toplamı kendi test etmesi veya tablo/fatura tutarlılığını denetlemesi gerektiği belirtiliyor [04:20].</p>
+<p>Daha büyük işler istemek ve limit gerçekliği: Kullanılmayan kod silme, doküman güncelleme ve çökme noktalarını bulma gibi haftalık işlerin yanı sıra yeni modellerle birlikte tek hatadan öte geri bildirim takibi ve tüm hataların giderilmesi gibi daha büyük görevler istenmesi öneriliyor [05:13]. Projects'in tek sohbete kıyasla özellikle Pro planda limiti daha hızlı tüketebileceği; bu yüzden herkesin listeyi birebir kopyalamak yerine hedef verme ve doğrulama isteme alışkanlığına odaklanması gerektiği söyleniyor [05:52].</p>
+<p>http://www.youtube.com/watch?v=2NzeFduIwOI</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / Samsung'da Bixby'den Kurtulun! (İzinleri Kapatma ve Pil Koruma Rehberi)</title>
       <link>https://www.youtube.com/watch?v=s0htCgtKCLI</link>
