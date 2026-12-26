@@ -4,7 +4,42 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Sat, 26 Dec 2026 15:18:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:21:02 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / This Simple Trick Makes People Love Talking to You</title>
+      <link>https://www.youtube.com/watch?v=v750VZ7kLbs</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=v750VZ7kLbs</guid>
+      <pubDate>Sat, 26 Dec 2026 12:10:51 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/v750VZ7kLbs/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-26T12:10:51+00:00</p>
+<p>Sıkıcı konuşmaların sebebi (frame): Sohbetlerin tekrarlayıcı olmasının temel nedeni insanların görünmez sosyal kurallara veya şablonlara (yani framelere) sıkışıp kalmasıdır [00:18]. İlk tanışmada nereden gelindiği veya ne iş yapıldığı gibi kalıplara bağlı kalmak, "patronuma bunu söyleyebilir miyim?" ya da "ilk buluşmada bunu sormalı mıyım?" gibi tereddütler yaratır [00:32].</p>
+<p>Escape the frame: İnsanlar kalıpları kırmanın kötü sonuçlar doğuracağını düşünse de, beklenen framein dışına çıkmak aslında çok daha sevimli ve karizmatik yapar [01:06]. Örneğin bir röportajda orijinal Blade Runner filmlerini hiç izlemediğini utangaçlıkla saklamak yerine bunu açıkça kabul etmek, konuşmanın geri kalanı için eğlenceli bir ton kurar [01:12].</p>
+<p>Follow the shiny thing: Ortamda dikkati çeken en belirgin şeyi ("shiny thing") görmezden gelmemek gerekir [02:07]. Ryan Gosling'in "volkanda mısın" şakası gibi örneklerde olduğu gibi, Zoom toplantısında arkadan geçen bir kedi ya da çalışma arkadaşının kilit ekranındaki seyahat fotoğrafı gibi dikkat dağıtıcı sanılan detayları konuya dahil etmek sohbeti canlandırır [02:15].</p>
+<p>Open the circle: Çoğu sosyal frame ortamdaki diğer kişileri dışarıda bırakır (örneğin iş görüşmesinde resepsiyonisti yok saymak veya kafede sıradakilere aldırmamak) [02:50]. Kameranın arkasındaki Iris'i sohbete dahil eden Ryan Gosling örneğinde olduğu gibi, çevredeki insanlara iltifat etmek veya onları fark etmek karizmatik bir etki yaratır [03:20].</p>
+<p>Imply friendship fast: Kalıcı bağ kurmak için o kişi yakın arkadaşınız olsaydı ne söyleyeceğinizi sormak gerekir [04:16]. Buradaki mantık her baristadan eve varınca mesaj istemek değil, insanlara zaten arkadaşmış gibi yaklaşarak samimiyeti hızlandırmaktır [04:22].</p>
+<p>Acknowledge others' emotions: Birçok frame duygulara yer bırakmaz; toplantı sonrası sinirli olan ya da zor bir dönem geçiren iş arkadaşını görmezden gelmek yerine nazikçe nasıl olduğunu sormak ilişkileri derinleştirir [04:46].</p>
+<p>En hızlı karizma yöntemi (realityyi ilk söyleyen olmak): Toplantı sırasında odaya giren çocuk veya raftaki eşya gibi herkesin fark edip sessiz kaldığı gerçekleri ilk dile getiren kişi, küçük bir sosyal risk alarak etkileşimde doğal lider konumuna geçer [05:13]. Videonun sonunda izleyicilere tek bir framein dışına çıkma meydan okuması verilir ve 30 günlük Charisma University programı (üye yorumları ve tam para iadesi garantisiyle) tanıtılır [06:54].</p>
+<p>http://www.youtube.com/watch?v=v750VZ7kLbs</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / Claude ile İlk Yapay Zeka Ajanını Kur, Sonra Ekibe Çevir (En Basit Haliyle)</title>
+      <link>https://www.youtube.com/watch?v=l4cGsOUgZEA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=l4cGsOUgZEA</guid>
+      <pubDate>Sat, 26 Dec 2026 12:09:54 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/l4cGsOUgZEA/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-26T12:09:54+00:00</p>
+<p>AI Agent ve Sub-agent mantığı: Ajan, işini her seferinde baştan anlatmadığınız bir çalışan gibidir; birden fazla ajan bir müdür altında çalışınca sub-agent (alt ajan), müdür ise orchestrator olur [01:01], [01:16]. Kurulumda 4 temel şey tanımlanır: adı, işi, neye dikkat edeceği ve nereye karışmayacağı [01:27].</p>
+<p>Claude Code ve klasör hazırlığı: Masaüstü uygulamasındaki Code bölümünde (ücretli plan gerektirir) bir çalışma klasörü seçilir (örnekte menü ve istekler dosyalarının bulunduğu bir restoran klasörü) [01:37], [01:54].</p>
+<p>İlk ajan (Garson) ve soruları Claude'a sordurma: Doğrudan "ajan yap" demek yerine önce eksik noktaları sorması istenir [02:32], [02:51]. İstekleri okuyup tahmin yürütmeden nota çevirmesi, eksikleri müşteriye sorulacak şekilde yazması ve "işi bitmiştir" sınırı net verilir [03:04], [03:20].</p>
+<p>Kurallara ekleme ile düzeltme: Çıktı uzun gelirse sadece kısaltmak yerine "kurallarına ekle" denilerek görev dosyasına kalıcı kural yazdırılır (örneğin mutfak notunun en fazla 5 satır olması) [03:56], [04:07], [04:25].</p>
+<p>Ekibi büyütme (Aşçı ve Kasiyer): Hazırlık sırası çıkaran ve düzeltmeleri hafızasında tutan bir Aşçı ajanı ile yalnızca okuma yetkisine sahip, istenenle hazırlananı karşılaştıran bir Kasiyer ajanı eklenir [04:47], [05:05].</p>
+<p>Müdür ajan ve CLAUDE.md: Ajanlar arası taşıma işini kullanıcı yapmasın diye ana sohbet müdür olarak konumlandırılır ve çalışma düzeni klasördeki CLAUDE.md dosyasına yazdırılır [05:44], [06:13].</p>
+<p>Model ve effort seçimi: Koordinasyon, denetleme ve geri gönderme yapan müdür için Opus 5.6, işi belli alt ajanlar için Sonnet 5.6 ve medium effort tercih edilir [06:26], [06:41].</p>
+<p>Tek mesajla iş akışı: 20 kişilik doğum günü masası örneğinde yalnızca müdüre tek mesaj yazılarak garson, aşçı ve kasiyerin sırayla çalışması ve eksik/alerji kontrolü sağlanır [06:55], [07:20], [07:36].</p>
+<p>Farklı işlere uyarlama ve bölme kuralı: Özel ders veya emlak gibi alanlara uyarlanabilir; ancak parçaları sürekli birbirine bağlı işler (örneğin giriş ve sonu ayrı ajanlara yazdırmak) bölünmemelidir [07:52], [08:20], [08:30].</p>
+<p>Limit, onay, hata ve görsel ofis: Her ajan kotadan harcadığı için tek ajanla başlamak, mesaj gönderme/dosya silme gibi geri alınamaz işlerde son onayı kendiniz vermek ve kırmızı hataları kopyalayıp Claude'a vermek önerilir [08:43], [08:52], [08:59]. Başta gösterilen ajan ofisi ise zorunlu olmayan görsel bir eklentidir [09:11].</p>
+<p>http://www.youtube.com/watch?v=l4cGsOUgZEA</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / Zeka Çağının Sonuna Geldik! Yapay Zeka Gerçek Zekayı Nasıl Öldürüyor?</title>
       <link>https://www.youtube.com/watch?v=0W4VSwhP1I0</link>
