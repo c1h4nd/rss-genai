@@ -4,7 +4,41 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Sat, 26 Dec 2026 14:12:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:15:04 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / Hacker WARNS: &quot;You're Not Prepared For What's Next&quot;</title>
+      <link>https://www.youtube.com/watch?v=d5gt2Ui8rdw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=d5gt2Ui8rdw</guid>
+      <pubDate>Sat, 26 Dec 2026 11:01:44 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/d5gt2Ui8rdw/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-26T11:01:44+00:00</p>
+<p>Ofislere gizli cihaz yerleştirilmesi ve Wi-Fi deauth saldırıları: Büyük şirketlerin (örneğin OpenAI ile ilgili bahsedilen iddiada) ofislerde gizli gadget'lara karşı tarama yaptığı anlatılıyor; geçmişte yapılan bir Wi-Fi deauth cihazının tek tuşla kameraları ve Ring doorbell gibi cihazları ağdan düşürebildiği belirtiliyor [00:00], [00:34].</p>
+<p>Smart plug ve ev ağı riskleri: Normal görünen bir smart plug prize takılarak Wi-Fi recon yapılabildiği, ağdaki kameralar, alarmlar, telefonlar ve ses cihazlarının davranışlarının analiz edilebildiği ve MAC address prefix'leri üzerinden üreticilerin tespit edilebildiği gösteriliyor; akıllı cihazların ana ağ yerine ayrı bir ağda tutulması öneriliyor [01:03], [01:40], [02:35].</p>
+<p>Araç alarmı (KAR) açığı ve immobilize riski: Bayilerde önceden takılmış olabilen KAR alarm sisteminin eski bir uygulamasındaki plain-text master key nedeniyle ABD'de yaklaşık 2.2 million aracı etkileyebildiği; Bluetooth üzerinden kapı açma/kilitleme, bagaj açma, korna çalma ve aracı immobilize etme gibi kontrollerin mümkün olabildiği anlatılıyor. Çözüm olarak uygulamanın/logosunun kontrol edilmesi ve en güncel firmware ile patch yapılması söyleniyor [02:55], [03:40], [04:31].</p>
+<p>Key fob klonlama ve rolling code saldırıları: Uzaktan çalıştırma veya rolling code kullanan araç anahtarlıklarının (lock, unlock, panic, trunk fark etmeksizin) tek basımda kopyalanabildiği özel firmware saldırılarından ve laptop ile kısa sürede çalınan bir Range Rover örneğinden bahsediliyor [05:02], [06:06].</p>
+<p>Drone hackleme, Remote ID ve Flock kameralar: Bahsedilen cihazın DJI drone'ları kapatabildiği, bağlı olduğu Wi-Fi şifresini alabildiği, obstacle avoidance özelliğini devre dışı bırakabildiği ve menzilini kontrol edebildiği aktarılıyor; Remote ID ve seri numarası üzerinden operatörün kimliğine/lisansına ulaşılabildiği uyarısı yapılıyor. Ayrıca özel şirketlere ait Flock kameralarının (plaka ve konum verisi) ve law enforcement ile veri alışverişinin yarattığı gizlilik tartışmaları ele alınıyor [06:55], [07:46], [08:30].</p>
+<p>EMP senaryosu, Meshtastic ve Faraday bag: Çin kaynaklı olası bir EMP (electromagnetic pulse) saldırısının çipli sistemleri ve şebekeleri çökertme riski tartışılıyor. Elektrik/hücresel ağ çöktüğünde açık kaynaklı, end-to-end encrypted ve cihazlar üzerinden seken Meshtastic ağları alternatif olarak gösteriliyor; konum sızıntısını önlemek için Faraday bag kullanımı (özellikle federal kurumlarla görüşmelerde) anlatılıyor [09:34], [10:22], [12:07].</p>
+<p>Mobile Advertising ID ve data broker'lar: Uygulamalardaki MAID / ad ID verilerinin data broker'lar aracılığıyla üçüncü taraflara satılabildiği, rutinlerin ve hotspot'ların haritalanabildiği belirtiliyor; riski azaltmak için uygulamalarda tracking'in kapatılması öneriliyor [13:14], [14:09].</p>
+<p>OMG cable (zararlı şarj kablosu) demosu: Normal iPhone kablosuna benzeyen OMG cable içindeki mini bilgisayarın telefonun gücünü kullanarak kendi ağını açabildiği, saniyede 300 characters hızında keystroke/klavye emülasyonu yapabildiği gösteriliyor. Kilit açık cihazlarda geo-fencing veya iPhone Shortcut ile kişilerin/fotoğrafların dışarı aktarılıp iz bırakmadan silinebildiği, ayrıca kablolar arası keylogger gibi çalışabildiği anlatılıyor [14:13], [15:03], [17:22].</p>
+<p>Chameleon Ultra ile RFID/NFC klonlama: Otel kartları ve erişim fob'larının Chameleon Ultra (RFID/NFC reader-writer) ile okunup emüle edilebildiği veya başka karta yazılabildiği; kalabalıkta anten/bakır bobinle fob toplamanın kredi kartı kopyalamaktan daha kritik bir fiziksel güvenlik tehdidi olduğu gösteriliyor. Masadaki RFID blocker cüzdanın testte kartı tam bloklamadığı görülüyor [18:22], [20:19], [21:10].</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / Why Is Everyone Leaving New Zealand?</title>
+      <link>https://www.youtube.com/watch?v=zIxTKc67tHU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=zIxTKc67tHU</guid>
+      <pubDate>Sat, 26 Dec 2026 11:01:28 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/zIxTKc67tHU/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-26T11:01:28+00:00</p>
+<p>Rekor göç ve değişen profil [00:34]: 2026'nın ilk 3 ayında Avustralya'ya giden vatandaş sayısı son 13 yılın zirvesine çıktı; 2025'te 41.000'den fazla Yeni Zelanda vatandaşı Avustralya'ya taşındı [01:40]. Geleneksel "overseas experience" (OE) döneminin aksine artık 30 ve 40'lı yaşlardaki yerleşik çalışanlar ve aileler de gidiyor [00:41], [02:06].</p>
+<p>Kişisel ve toplumsal kırılmalar [02:18]: Okul kayıtlarındaki düşüş, ailelerin parçalanması ve eski başbakan Jacinda Ardern'in ailesiyle Sydney'i merkez seçmesi gibi örnekler göçün normalleştiğini ve kendi ivmesini yarattığını gösteriyor [02:18], [02:34]. Yaklaşık 5,3 milyon nüfuslu ülkenin 1 milyondan fazlası yurt dışında yaşıyor ve bu, en yüksek OECD diasporalarından biri [02:58].</p>
+<p>Ortak iş gücü pazarı ve ücret makası [03:19]: 1970'lerden beri süren vizesiz yaşama/çalışma düzeni, benzer kültür ve agresif işe alımlar nedeniyle Avustralya'da aynı iş için ortalama %30–40 daha fazla maaş alınabiliyor [03:19].</p>
+<p>Ekonomik yapı ve "büyük ağabey" etkisi [04:00]: Yeni Zelanda'nın dış geliri büyük ölçüde dar bir ihracat grubuna (beef, dairy, trees) dayanırken [04:10], Avustralya'nın ekonomisi 7 katından büyük; emtia ve güçlü financial services sektörüne sahip [04:21].</p>
+<p>"Quarter acre dream" ve konuta kilitlenen sermaye [05:14]: 1987 stock market crash sonrası oluşan güvensizlikle haneler birikimlerini borsaya değil residential housing'e yönlendirdi [05:29]. Hanehalkı tasarruflarının yaklaşık %60–70'i konutta; housing market (~1,6 trilyon dolar, GDP'nin ~4 katı), stock market'in (200 milyar dolar) yaklaşık 9 katı büyüklüğe ulaştı [05:51].</p>
+<p>Balonun patlaması ve cost-of-living şoku [06:38]: 2022 sonunda başlayan düşüşte değerler Wellington'da neredeyse %30, Auckland'da %25, ülke genelinde ~%19 geriledi [06:54]. 2021'den itibaren inflation'ın wage growth'u aşmasıyla alım gücü zayıfladı [07:24].</p>
+<p>Göç dengesizliği ve skill drain [07:42]: 2023'te çeyrek milyon göçmen girişi ve 130.000+ net artış yaşansa da (örneğin GP'lerin ~%40'ı yurt dışından geliyor) [07:42], giden nitelikli iş gücü birebir karşılanamıyor; health care, IT ve construction alanlarında açıklar oluşuyor [08:10]. Nüfus hızla yaşlanıyor [08:34].</p>
+<p>Bölgesel ayrışma ve Golden Visa kazananları [08:52]: Auckland ve Wellington durgunluk/işsizlik yaşarken Christchurch, tarım ihracatı ve space rocketry, gaming, agricultural technology gibi alanlarda öne çıkıyor [08:52]. 2025'te yenilenen Golden Visa (3 yılda 5 milyon dolar yatırım ve 21 gün kalış şartı gibi) özellikle ABD'den gelen milyarderlerin ilgisini çekiyor [09:42].</p>
+<p>Çıkış yolu [10:24]: Ülkenin sadece "bolt hole" veya doomsday prepper sığınağı olmanın ötesine geçip productivity ve wages'i artırması, konut merkezli servet modelini dönüştürmesi ve yurt dışındaki vatandaşlarla bağ/yatırım kanallarını koruması gerektiği vurgulanıyor [10:24].</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / &quot;Meşgul Olmayan İşgal Edilir&quot;: Başarı, Mizaç ve Marifet | Mümin Sekman</title>
       <link>https://www.youtube.com/watch?v=MOPuBgK_t0o</link>
