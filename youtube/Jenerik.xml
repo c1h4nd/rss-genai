@@ -4,7 +4,26 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Sun, 27 Dec 2026 08:54:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:57:04 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / A Curiously Minty Cyberdeck</title>
+      <link>https://www.youtube.com/watch?v=j262kCYZxZI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=j262kCYZxZI</guid>
+      <pubDate>Sun, 27 Dec 2026 04:32:13 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/j262kCYZxZI/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-27T04:32:13+00:00</p>
+<p>Konsept ve amaç: Altoids kutusunu mechanical keyboard, display ve harici I/O portlarına sahip tam teşekküllü bir mini cyberdeck'e dönüştürme fikri [00:01], [00:50].</p>
+<p>Ana donanım ve ekran kurulumu: CPU olarak eski bir Raspberry Pi Zero kullanılıyor; SPI arayüzlü 2-inch LCD'yi çalıştırmak için legacy Raspberry Pi OS sürümü ve config değişiklikleri gerekiyor [01:13], [01:25].</p>
+<p>Güç kaynağı ve lehim düzeltmesi: Bağımsız çalışma için UPS hat ekleniyor; hatalı fabrika/önceki lehimleri aşmak amacıyla pin 6 ground'dan pin 9 ground'a jumper atılıyor [01:41], [01:55].</p>
+<p>Klavye öğrenme süreci: Kutuya sığacak klavye öncesi Mech Boards'tan Pocket Type kit kurulup diode matrix (row/column ve microcontroller girişleri) mantığı öğreniliyor [02:11], [02:28].</p>
+<p>Özel mini klavye ve firmware: 4 tuşlu test PCB sonrası RP2040 microcontroller ve Python tabanlı KMK firmware ile protoboard üzerinde kutuya özel klavye üretilip key map programlanıyor [03:18], [04:31].</p>
+<p>Ek özellikler ve yer açma: Daha küçük battery seçimi, gereksiz bileşenlerin çıkarılması, UPS/display bağlantılarının doğrudan lehimlenmesi, 15-pin GPIO breakout ve USB hub ekleniyor [04:46], [05:13].</p>
+<p>Mekanik yerleşim ve soğutma: Çoklu iterasyon sonunda esnek 3D printed frame ile parçalar sabitleniyor; ısıyı kutunun arkasına aktarmak için thermal pad kullanılıyor [05:34], [05:54].</p>
+<p>Son sıkıştırma ve menteşe modifikasyonu: Kablo boyları ayarlanıp super glue + baking soda ile somunlar sabitleniyor, LCD konnektörü sökülüp kablolar doğrudan lehimleniyor ve kapağın kapanması için başka bir Altoids kutusundan alınan parçalarla hinges uzatılıyor [06:10], [06:52].</p>
+<p>Kozmetik ve kilit mekanizması: Yan yüzeye GPIO, charging port ve USB port etiketleri gravürleniyor, faceplate vintage desktop tarzında bej boyanıyor ve uzatılan menteşe sonrası kapanma için kutunun kenarı hafifçe bükülüyor [07:10], [07:38].</p>
+<p>Test ve kapanış: GPIO breakout üzerinden pigpio CLI aracıyla servo motor kontrolü gösteriliyor; kanalın 5.000 üzeri aboneye ulaştığı belirtilip Idea Idler ve Ingenuity Engine membership seçenekleri tanıtılıyor [08:12], [08:38].</p>
+<p>https://www.youtube.com/watch?v=j262kCYZxZI</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / FORZA250 DİFRANSİYEL YAĞI NEZAMAN NASIL DEĞİŞTİRİLİR/DİKKAT!! AŞIRI BİLGİ İÇERİR</title>
       <link>https://www.youtube.com/watch?v=DFoAr5l7tO8</link>
