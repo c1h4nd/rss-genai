@@ -4,7 +4,51 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Mon, 28 Dec 2026 08:30:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:33:04 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / 30 Dakikada Claude Code Eğitimi | İLK AJANINI KUR.</title>
+      <link>https://www.youtube.com/watch?v=j1_Emk-8mz0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=j1_Emk-8mz0</guid>
+      <pubDate>Mon, 28 Dec 2026 05:22:25 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-28T05:22:25+00:00</p>
+<p>Giriş ve Claude Code mantığı: Panel gezintisi yerine uygulamalı örneklerle anlatım yapılıyor; sohbet arayüzünden farkı, bilgisayarınızdaki bir klasör içinde planlama, dosya okuma/yazma, komut çalıştırma, internet araştırması ve kendi çıktısını kontrol etme döngüsüyle çalışması.</p>
+<p>Kurulum, paketler, token ve cache: Windows/Mac masaüstü uygulaması üzerinden (Code sekmesinde) ilerleniyor; ücretsiz planda yer almadığı, en az Pro paket gerektiği belirtiliyor. 5 saatlik oturum ve haftalık kullanım limitleri, 1 saatlik prompt cache süresi ve uzun aralar sonrası cache silinmesinin maliyeti anlatılıyor.</p>
+<p>İlk oturum ve workspace yapısı: Proje bazlı ayrı klasör seçimi (Choose Folder), güven onayı ve tek dosyalık HTML yapılacaklar listesi örneği üzerinden sağ paneldeki dosya takibi, terminal, diff/değişiklik görünümü, dahili tarayıcı ve /context kontrolü gösteriliyor.</p>
+<p>Model ve effort seçimi: Haiku, Sonnet, Opus ve daha yüksek limit tüketen üst modellerin kullanım alanları ile Low–Max effort seviyeleri karşılaştırılıyor; sohbet ortasında model değiştirmenin ayrı cache yapıları nedeniyle limit tüketimini artırabileceği vurgulanıyor.</p>
+<p>Çalışma modları: Auto, Manual, Accept Edits, Plan ve Bypass Permissions modları inceleniyor; geri alınamayan işlemlerde onay istenmesi ve plan modu yerine soru-cevapla planlatma yaklaşımı öneriliyor.</p>
+<p>Prompt yazımı ve "sorgulatma" yöntemi: Mikrofonla sesli prompt kullanımı, belirsiz ifadeler yerine hedef ve kontrol kriteri verme, ayrıca kararsız kalındığında Claude'un seçenekli sorular sorarak plan çıkarmasını isteme örneği (sürükle-bırak, filtre, öncelik, saat/gün geçişi eklenen yapılacaklar uygulaması) paylaşılıyor.</p>
+<p>Görsel ve dosya referansı: Ekran görüntüsü yapıştırma, @ ile belirli dosya gösterme ve tarayıcı içinde doğrudan element seçip düzenleme (örneğin buton rengi değiştirme) adımları gösteriliyor.</p>
+<p>Araştırma ve hallucination önleme: Tools üzerinden internet araştırması ile sabun markaları karşılaştırma tablosu oluşturuluyor; kaynak linki zorunluluğu, çelişen bilgilerin not düşülmesi ve uydurma yerine boş bırakma kuralı vurgulanıyor.</p>
+<p>Hafıza ve CLAUDE.md: /init ile proje kurallarının Markdown dosyasına yazılması, proje geneli/global kurallar ve oturumlar arası kalıcı hafıza kullanımı "Kökten Sabunu" örneğiyle test ediliyor.</p>
+<p>Dış servis bağlantıları (MCP, API, CLI):</p>
+<p>MCP: ElevenLabs bağlayıcısı ile Türkçe seslendirme üretimi ve Meta Ads, Shopify, Gmail, Google Drive, Notion kullanım örnekleri.</p>
+<p>API: Google AI Studio anahtarı, .env dosyasına gizli saklama ve Nano Banana 2.1 ile batch görsel üretimi.</p>
+<p>CLI: ffmpeg ile görseller ve seslendirmeden dikey video/slayt oluşturma.</p>
+<p>GitHub ve Vercel yayını: Gizli repo oluşturma, .env dosyasını dışarıda tutma, CLI üzerinden Vercel'e deploy etme ve mobil tarayıcıda test etme adımları gösteriliyor.</p>
+<p>Skills, Plugins, Agents ve Routines: Yeniden kullanılabilir Skill tanımlama (Instagram metni örneği), Plugin paketleri, paralel çalışan Agent alt görevleri (araştırmacı ajanlarla kahve zinciri karşılaştırması) ve bulutta zamanlanan Routine otomasyonları (örneğin 5 saatlik pencereyi erkenden açma taktiği) anlatılıyor.</p>
+<p>Context, limit yönetimi ve yaygın hatalar: /usage, /compact, /rewind ve /clear komutları; her yeni işe yeni session açma, kritik çıktıları manuel kontrol etme, kısa/muğlak prompt yazmama ve API anahtarını sohbete yapıştırmama uyarılarıyla kapanış yapılıyor.</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / Running on Your Toes Can Actually Make You Slower</title>
+      <link>https://www.youtube.com/watch?v=7XE6zIc8I5w</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=7XE6zIc8I5w</guid>
+      <pubDate>Mon, 28 Dec 2026 05:22:12 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/7XE6zIc8I5w/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-28T05:22:12+00:00</p>
+<p>"Run on your toes" coaching cue vs. gerçek temas: En hızlı sprinterler bile yere ball of the foot (spike'ların olduğu bölge) ile iner ama temas öncesi toes yukarıdadır. Toe'ları aşağı pointing etmek ground contact daha erken başlatır; heel drop yine olur ama saat çoktan çalışmaya başladığı için ground time artar.</p>
+<p>Top speed'de zaman ve force baskısı: Elite sprinter'lar top speed'de yerde yaklaşık a tenth of a second kalır. Hız arttıkça daha kısa sürede daha fazla force uygulamak gerekir.</p>
+<ol>
+<li>ve 2. problem (ground time &amp; force transfer): Ankle'ın yerde collapsing yapması shock absorber gibi çalışarak force transfer'i zorlaştırır ve ground time'ı uzatır.</li>
+</ol>
+<p>Ken Harnden'ın yaklaşımı &amp; dorsiflexion: Olimpik koç Ken Harnden'a göre doğru pozisyon ellerden başlar. Dorsiflexion (foot'u kneecap'e doğru çekmek), ayağın vücudun önünde reaching yapmak yerine under the hip temas etmesini sağlar. Ballerina gibi toe pointing yapmak ise hip gelmeden track'e impact yaratır ve hip geçene kadar yerde kalmaya zorlar; bu da diğer ayağın havada daha uzun kalması demektir.</p>
+<p>Hand–knee–elbow ilişkisi: Harnden'a göre knee ve elbow bağlantılıdır. Kolun vücudun önüne/çaprazına geçmesi mekaniği bozar; hedef 90°, thumbnail'in chin hizasında görülebildiği, düz/kontrollü bir arm action ve elbow'u geriye iterek yere power üretmektir.</p>
+<p>Drill progression (Israel / Auburn): Drill'ler abartılıdır ve muscle memory kazandırır. İlk denemelerde shoulders hips'in gerisinde kalıp foot öne uzanabilir, sonraki tekrarda toe hafif pointing olabilir; el/kol ayarı yapıldıktan sonra shoulders slightly in front of hips konumunda yere daha iyi pushing ve horizontal movement elde edilir.</p>
+<p>Ankle stiffness vs. locked ankle: Ankle stiffness (sand drills, bands vb. ile desteklenen) hip height'ı korumaya yardım eder ama bu, kilitlenmiş bir eklem demek değildir.</p>
+<ol>
+<li>problem (elastic energy &amp; rebound): Temas öncesi calf kaslarının kasılması pre-activation sağlar. İnişte Achilles tendon yay gibi gerilip elastic energy depolar; muscle spindles hızlı boy değişimini algılayıp stretch reflex'i tetikler ve recoil ile enerji geri döner. Toe'larda koşup yere sinking devam ettiğinde, forward propulsion için bu enerjiyi kullanacak zaman azalır.</li>
+</ol>]]></description>
+    </item>
     <item>
       <title>Jenerik / Your Daily Steps Aren't Saving Your Brain (But These 2 Things Are)</title>
       <link>https://www.youtube.com/watch?v=H2sye2OSA18</link>
