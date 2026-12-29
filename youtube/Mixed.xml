@@ -4,7 +4,23 @@
     <title>Mixed</title>
     <link>https://www.youtube.com/</link>
     <description>Mixed AI Summaries</description>
-    <lastBuildDate>Tue, 29 Dec 2026 18:54:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:57:02 +0000</lastBuildDate>
+    <item>
+      <title>Mixed / Bebar: Siz de Evinizden Gezegen Avlayabilirsiniz!</title>
+      <link>https://www.youtube.com/watch?v=2UbomiB3g6k</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=2UbomiB3g6k</guid>
+      <pubDate>Tue, 29 Dec 2026 15:52:21 +0000</pubDate>
+      <media:thumbnail url="https://i3.ytimg.com/vi/2UbomiB3g6k/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-29T15:52:21+00:00</p>
+<p>Pavel Rabtsevich vakası ve motivasyon: İspanya'nın Tarragona kentinde yaşayan ürün müdürü Pavel Rabtsevich, NASA'nın açık TESS verisinde 116 ışık yılı uzaklıktaki yıldızda 2.000'de 1 civarı tekrarlayan sönme (transit) buldu, yapay zekâya 70'ten fazla test yaptırdı ve Kasım 2026'daki geçiş saatini önceden ilan etti. Anlatıcı da teleskopsuz birinin gerçekten yeni bir gezegen bulup bulamayacağını test etmek için bir akşam boyunca kendi aracını kurup denemeye karar veriyor.</p>
+<p>Transit yöntemi ve TESS uydusu: Gezegenlerin doğrudan görülmesi yerine yıldız ışığındaki periyodik düşüşler (transit) ölçülüyor; Jüpiter boyutunda bir gezegen %1, Dünya boyutunda bir gezegen ise 10.000'de 1 civarı düşüş yaratır. 2018'de fırlatılan TESS uydusu gökyüzünü yaklaşık 27 günlük dilimlerle tarıyor, bugüne kadar ~8.000 gezegen adayı (~1.000 doğrulanan) buldu ve verileri herkese açık.</p>
+<p>Wolf Cukier ve çift yıldız tuzağı: 17 yaşındaki stajyer Wolf Cukier'in 2019'da TESS verisinde TOI-1338 b (iki güneşli gezegen) keşfi kolaylık izlenimi verse de NASA NExScI'den Kevin Hardegree-Ullman'ın vurguladığı gibi asıl zorluk sinyali gezegen gibi gösteren eclipsing binary (çift yıldız) ve diğer sahte pozitifleri elemek.</p>
+<p>ChatLLM by Abacus AI ile "ekip" kurma: Anlatıcı, tek modele bağlı kalmamak için Claude Opus'u "gezegen avcısı", GPT'yi ise "şüpheci" rolünde çalıştırıyor. Avcı, gezegen olduğunu kanıtlamaya çalışmak yerine önce çift yıldız ihtimalini çürütmeye odaklanan üç kontrol sorusu sunuyor: sönmenin şekli (düz tabanlı çukura karşılık sivri/kademeli çukur), ardışık çukurların derinliği ve yarım turdaki (secondary eclipse) gizli çukur; şüpheci ise komşu yıldız bulaşması ve veri boşluklarının (gap) kenarındaki sinyallere dikkat çekiyor.</p>
+<p>Abacus AI Agent ile "Test Geçiş Karnesi" aracı: Yaklaşık bir saatte NASA arşivinden TESS verisi çeken, periyot arayan, üç soruyu test eden ve "gezegen adayı / muhtemel çift yıldız / belirsiz" karnesi veren bir araç üretiliyor; ajan kendi testinde 3 bilinen gezegen ve 14 çift yıldızı değerlendirip hiçbir çift yıldıza gezegen demiyor.</p>
+<p>Phase folding (katlama) mantığı: Gürültülü "testere" grafiklerde tek bir geçiş görünmez; aday periyotlara (yarım gün, 1 gün, 1.5 gün, 2 gün, 3 gün vb.) göre ışık eğrisi kesilip üst üste katlandığında rastgele gürültü sönümlenirken gerçek sönme derinleşir.</p>
+<p>Doğrulama sınavları ve 28 yıldızlık tarama: Araç, Pi Mensae sisteminde (~6.26 gün periyot, NASA'nın 6.27 gün değeriyle uyumlu) ve çift yıldız testinde başarılı oluyor. Ardından aday kaydı olmayan 28 yakın/küçük TESS yıldızı toplu taranıyor; zirvede HIP 31878 (~%1 sönme) çıksa da tek seferlik olduğu, 39 saat sürdüğü, uçlarının boşluk kenarına denk geldiği ve ham verideki sönmenin temizleme kaynaklı yapay bir iz olduğu anlaşılıyor; kalan yıldızlarda da yeni bir gezegen çıkmıyor.</p>
+<p>Pi Mensae c görselleştirmesi ve doğrulamanın süresi: Aletin ilk sınavda bulduğu Pi Mensae gezegeni için (~2 Dünya yarıçapından biraz büyük, ~6 günlük yıl, ~900°C yüzey, Güneş'in 17 katı görünür büyüklük) Abacus AI görsel araçlarıyla temsili çizim/kısa video üretiliyor. Ankara Üniversitesi ekibinin TÜBİTAK Ulusal Gözlemevi teleskobuyla 10 yıl süren salınım ölçümü örneğiyle "bulmak kolay, emin olmak yıllar alır" vurgulanıyor ve araç gezegenavi.abacusai.app adresinde paylaşılarak sponsorlu ChatLLM tanıtımıyla video bitiyor.</p>]]></description>
+    </item>
     <item>
       <title>Mixed / İlayAksoy: Amerikalı Kubalıların Kuba operasyonu!</title>
       <link>https://www.youtube.com/watch?v=t3JepW__N7U</link>
