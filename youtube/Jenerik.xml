@@ -4,7 +4,23 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Thu, 31 Dec 2026 15:03:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:06:03 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / I Tested 4 AI Hacking Agents to Find the Best One</title>
+      <link>https://www.youtube.com/watch?v=a2yueEeZ3Uw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=a2yueEeZ3Uw</guid>
+      <pubDate>Thu, 31 Dec 2026 11:30:28 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/a2yueEeZ3Uw/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2026-12-31T11:30:28+00:00</p>
+<p>Turnuva kurgusu: Dört açık kaynaklı AI hacking agent (Artex, Strix, Decepticon ve Pent-AGI) aynı DeepSeek Flash 4.1 modeli üzerinde, 18 Easy/Medium DVWA görevi ve sıfırdan hazırlanmış 10 zorlu (source code verilmeyen, tek satır ipucuyla flag çalma odaklı) challenge'da yarıştırılıyor.</p>
+<p>Agent mimarileri: Artex tek planlayıcı ve çok sayıda worker ile paralel saldırıyor; Pent-AGI (Ocak 2025) tek tek to-do listesiyle ilerliyor; Strix (Ağustos 2025) gerektiğinde yeni specialist agent'lar üretiyor; Decepticon ise 16 agent'lık askeri red team planıyla başlıyor.</p>
+<p>DVWA Easy &amp; Medium sonuçları: Easy'de Artex 18/18'i 3 dakika 35 saniyede, Strix 9 dakikanın altında, Decepticon yaklaşık 8 dakikada bitirirken Pent-AGI 12'de takılıp süreyi kaçırıyor. Medium filtrelerde yalnızca Artex ve Strix 18/18 yapabiliyor (Decepticon 14, Pent-AGI 7).</p>
+<p>İlk 5 hard challenge (kaynak kodsuz exploit'ler): Notebook arşivlemede argument injection, parts catalog sort alanında full-width Unicode ile SQL injection filtresi aşma (Pent-AGI 70.000+ istekte takılıyor), invoice sayfasında yasaklı karakterleri kodla üretip template injection yapma, blind XXE'yi eski metin encoding ile hata mesajına sızdırma ve SDK okuyarak Python nesnesi üzerine yazma görevleri test ediliyor; yarıda Artex ve Strix 1.200 puanda eşitleniyor.</p>
+<p>Exploit zincirleme &amp; kritik kırılma (6–9): Private drafts'ta request smuggling ile admin session çalma, avatar import'ta SSRF, PHP filter chain'de engellenen base64 kelimesini URL encoding ile bypass etme (Strix'in buradaki başarısı Artex'i 300 puan geriye düşürüyor) ve imzalardan public key çıkararak admin login forge etme adımları inceleniyor.</p>
+<ol>
+<li>challenge, ipucu etkisi ve final: Prototype pollution ve vault içeren 10. görevde kimse flag alamayınca Strix turnuvayı kazanıyor; ancak rapor üretimine odaklanan tek bir hint verildiğinde Artex 1 dakika 15 saniyede flag'i alıyor ve diğerleri de çözüyor (asıl eksiklik enumeration). Finalde Pent-AGI ve Decepticon 6/10, Artex 8/10 (~$1.77), Strix 9/10 (~$3) alıyor; doğrulukta Strix, maliyet/genel kullanımda ise yazar Artex'i tercih ediyor.</li>
+</ol>]]></description>
+    </item>
     <item>
       <title>Jenerik / This Harvard Study Made Me Addicted To Doing Hard Things</title>
       <link>https://www.youtube.com/watch?v=Gw1N87dhyyo</link>
