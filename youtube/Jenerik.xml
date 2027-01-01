@@ -4,7 +4,7 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Fri, 01 Jan 2027 18:24:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:30:02 +0000</lastBuildDate>
     <item>
       <title>Jenerik / We’re on the edge of the greatest discovery in history | Michelle Thaller, Brian Cox, David Kipping</title>
       <link>https://www.youtube.com/watch?v=kb3fTSKF96Q</link>
@@ -60,6 +60,21 @@
 <p>Paralellik ve ölçeklenme: Asıl üstünlük "daha zeki" olmasından değil paralelliğinden gelir; orijinal makaledeki en büyük model 8 Nvidia GPU ile 3,5 günde eğitilerek İngilizce-Almanca çeviride rekor kırmıştır.</p>
 <p>Çeviriden GPT'ye geçiş: Orijinal translator mimarisinin encoder ve decoder olmak üzere iki yarısı vardı; OpenAI (Ilya Sutskever'in de yer aldığı çalışmalarla 2018'de) yalnızca decoder kısmını tutup sonraki token tahminiyle eğiterek generative pre-trained transformer (GPT) yaklaşımını öne çıkardı (2017'deki ~200 milyon parameters'tan GPT-3'teki 175 milyara).</p>
 <p>Attention'ın maliyeti ve kapanış: Her token'ın diğer tüm token'larla etkileşimi metin iki katına çıktığında iş yükünü dört katına çıkarır; bu da context window sınırının temel nedenidir. Makale başlığının şaka yollu olarak Beatles'ın "All You Need Is Love" şarkısından esinlenip yazarlardan Llion Jones tarafından türetildiği notuyla özet tamamlanır.</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / How To Research ANY Topic</title>
+      <link>https://www.youtube.com/watch?v=maDmHC_NIKY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=maDmHC_NIKY</guid>
+      <pubDate>Fri, 01 Jan 2027 14:17:19 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/maDmHC_NIKY/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2027-01-01T14:17:19+00:00</p>
+<p>Research system ve yaklaşım [00:00]: Derin araştırmanın sadece akademisyenlere özel olmadığını, doğru araçlar ve prensiplerle hobbyist veya undergrad seviyesinde de yapılabileceğini anlatıyor [00:18]. Odak noktaları: konuyu daraltma, kaynak bulma, gerçekçi zaman yönetimi ve critical thinking [00:53].</p>
+<p>1 - Topic seçimi ve curiosity [01:19]: "Bunu bilmeliyim" listeleri yerine gerçek curiosity ile ilerlemenin motivasyonu koruduğunu vurguluyor [01:36]. İki yaklaşım sunuyor: top down (başlık/hedefle başlayıp daraltmak; confirmation bias riski taşır) ve bottom up (okuma/foraging ile soruların ve hipotezin ortaya çıkması; ikisi hibrit kullanılabilir) [02:38]. Konuyu depth ve breadth matrisinde dengelemek gerektiğini (geniş-sığ snapshot ile dar-derin dive arasındaki uzlaşma) ve konunun sabit olmadığını belirtiyor [05:25].</p>
+<p>2 - Literature toplama ve kaynak yönetimi [06:52]: Başlamadan devasa katalog hazırlamak yerine birkaç kaynakla başlayıp citation ve bibliography üzerinden ilerlemeyi öneriyor [06:55]. Yeni alanlarda jargon altında ezilmemek için shallow media (videolar, bloglar, popüler anlatımlar, Wikipedia) ile mental map kurmayı savunuyor [07:44]. Derin kaynaklar için Google Scholar, JSTOR, Science Direct, ResearchGate, Semantic Scholar ve Consensus sayılıyor; paywall aşmak için filetype:pdf, institutional access, yazarlara e-posta atma gibi yollar ile Anna's Archive ve Sci-Hub'dan bahsediliyor [09:18]. Kitap ve paper'larda tamamını okumak yerine önce abstract, conclusion ve ilgili kısımlara bakmayı, translation farklarına (örneğin Odyssey çevirileri) dikkat etmeyi ve Zotero / Research Rabbit / Consensus gibi bir reference manager kullanmayı şart koşuyor [10:35].</p>
+<p>3 - Schedule ve alışkanlıklar [12:54]: İsteğe bağlı araştırmada motivasyon için tekrarlayan bir study rutini (örneğin her sabah 1-2 saat), sabit bir çalışma ortamı/mekânı (desk setup, cafe, library) ve süreci takip etmek için kısa personal note/journal tutmayı öneriyor [13:16]. Sponsorlu bölümde ByDesign'ın akıllı zamanlama, Canvas view ve auto scheduler özelliklerini tanıtıyor [15:52].</p>
+<p>4 - Workflow ve synthesis [16:57]: Dağınık notları bir funnel içinde (inspection -&gt; to read -&gt; insights -&gt; order) işleyip commonplace book (örneğin Obsidian veya basit bir notes app) içinde birleştirmeyi anlatıyor [17:14]. Kaynaklardan kopyala-yapıştır yerine kendi cümlelerinle insight çıkarma, araştırmacıların tıkandığı/çeliştiği problemleri bulma, farklı kavramlar arasında bağ kurma ve isteğe bağlı bir index/contents page oluşturma adımlarını sıralıyor [19:12].</p>
+<p>5 - Critical Thinking ve output [20:42]: Kaynak değerlendirmede CRAP test (Current, Relevance, Authority, Accuracy, Purpose) çerçevesini aktarıyor [21:23]. Tek kaynağa güvenmemeyi, kendi yargılarına aceleyle güvenmemeyi, confirmation bias'ı kırmak için karşıt görüşleri aramayı, paragrafları mantıksal argüman-kanıt-sınırlılık olarak ayrıştırmayı ve teknik jargon karşısında kendi sınırlarını bilmeyi öneriyor [23:33]. Son aşamada araştırmayı essay, blog, video veya Substack gibi somut bir output'a dönüştürmenin hem hesap verebilirlik hem de daha iyi düşünme sağladığını söylüyor [28:16].</p>
+<p>Video URL: http://www.youtube.com/watch?v=maDmHC_NIKY</p>]]></description>
     </item>
     <item>
       <title>Jenerik / If You Have ADHD, Please Use AI Like This in 2027</title>
