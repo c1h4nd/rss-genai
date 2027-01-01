@@ -4,7 +4,24 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Fri, 01 Jan 2027 10:45:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:48:03 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / How SendCutSend Is Changing The Way We Build</title>
+      <link>https://www.youtube.com/watch?v=WavgGoGk034</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=WavgGoGk034</guid>
+      <pubDate>Fri, 01 Jan 2027 07:45:31 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/WavgGoGk034/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2027-01-01T07:45:31+00:00</p>
+<p>Giriş ve temel fikir: SuperfastMatt (sponsorlu olmayan bu videoda), bir şeyler üretmenin önündeki en büyük engelin genellikle araçlara erişim olduğunu anlatıyor [00:00], [00:43]. Podcast daveti üzerine gittiği SendCutSend'de yaptığı fabrika turundan yola çıkarak videonun asıl odağının sadece şirket değil, üretim kültürünün dönüşümü olduğunu vurguluyor [00:47].</p>
+<p>Eski metal fabrika (metal fab shop) deneyimi: ABD'de küçük adetli iş yaptırmanın eskiden ne kadar zor olduğunu; RFQ, telefon/geri dönüş beklemeleri veya devasa sipariş şartları yüzünden garage builder'ların dışlandığını aktarıyor [01:09], [04:01]. Geçmişte water jet erişimi için akşamları USB bellek ve bir kasa birayla operatöre gittiği anısını paylaşıyor [01:47].</p>
+<p>Çin ile kıyaslama: Bir dönem düşük maliyet, hız ve iletişim kolaylığı nedeniyle üretimin Çin'e kaydığını; ancak oradaki tutarsız malzeme kalitesi, aşırı hızlandırılmış lazer kesimler ve rework maliyetlerinin "ucuz yolun çoğu zaman daha pahalıya geldiğini" gösterdiğini söylüyor [02:06], [08:33].</p>
+<p>Jim Blossk ve SendCutSend'in yükselişi: 2018'de kendi projeleri için parça üretirken aynı engellerle karşılaşan Jim Blossk'un tek bir laser cutter ile başlayıp diğer atölyelerin fazla/küçük işlerini alarak büyüdüğünü anlatıyor [02:40]. Bugün 20'den fazla lazer kesici ve onlarca makineyle ayda 30.000 parça gönderdiklerini (ve Nevada'da en büyük Sour Patch Kids alıcısı olduklarını) belirtiyor [03:25].</p>
+<p>Müşteri deneyimi ve yazılım gücü: Dosya yükleyince anında tasarım hatalarını, fiyatı ve teslim süresini gösteren akışın satışçı/teklif bekleme derdini bitirdiğini; kargo dahil $39 minimum siparişin [03:46], [04:13] küçük üreticiler için büyük avantaj sağladığını vurguluyor. CNC'nin lazer kesime göre daha karmaşık olduğunu, CAD bilmeyenler içinse AI builder bulunduğunu ekliyor [04:47], [05:04].</p>
+<p>Otomasyon sanılsın ama asıl sır "bus stop" ve kapasite: Düşük maliyetin devasa bir otomasyondan ziyade yazılımdan ve süreç yönetiminden geldiğini; parçaların motorized cart ve insan eliyle taşındığını anlatıyor [04:22], [04:29]. 4x10 ft sacların boşa gitmemesi için parçaların "bus stop" mantığıyla tek plakada birleştirildiğini; 1 milyonu aşan sipariş geçmişi ve metal, ahşap, plastik, kauçuk/gasket stokları olduğunu aktarıyor [05:11], [05:57].</p>
+<p>Kendi lazer kesicini almamanın gerçek maliyeti: Alan darlığının yanı sıra buharlaşan metal tozu vakumlama sistemleri, bakım/onarım yükü ve Reno'daki tesisin haftada bir kamyon dolusu nitrogen tüketmesi nedeniyle kendi makineni işletmenin ("a laser cutter is a boat") çoğu zaman pratik olmadığını söylüyor [06:10], [06:21], [06:34].</p>
+<p>Bireyselden kurumsala müşteri profili ve darboğazlar: Garage tinkerer odağı korunurken SpaceX, Tesla ve Boeing gibi şirketlerin çalışanlarının da dahili süreçler yerine buradan sipariş verebildiğini belirtiyor [06:53], [06:59]. Alan yetersizliği ve CNC talebinin lead time ile maliyeti yukarı çektiğini; bootstrapped yapının ardından gelen dış yatırımla Texas, Kentucky ve Reno'daki yeni tesislerin kapasiteyi artıracağını aktarıyor [07:14], [07:32], [07:49].</p>
+<p>ABD imalatının dönüşü ve ekosistem: Reno'da iyi ücretle kaliteli üretim yapılabildiğini; Ponaco ve Oshkut gibi çağdaşlar ile kopyacıların artmasının sektörü büyüttüğünü söylüyor [08:25], [10:24], [10:35]. Amazon'un var olanı hızla ulaştırmasına karşılık SendCutSend'in "henüz var olmayan bir şeyi tasarlayıp birkaç gün içinde elinde tutma" (wizard olma) imkânı verdiğini özetliyor [10:51], [11:01].</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / How to enjoy an Irish pub | Cheers &amp; Chats Ep. 11</title>
       <link>https://www.youtube.com/watch?v=LPlRdmf_Wmg</link>
