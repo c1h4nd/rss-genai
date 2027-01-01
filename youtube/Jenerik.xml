@@ -4,7 +4,48 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Fri, 01 Jan 2027 17:18:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:21:02 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / If You Have ADHD, Please Use AI Like This in 2027</title>
+      <link>https://www.youtube.com/watch?v=NHsenko3kR8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=NHsenko3kR8</guid>
+      <pubDate>Fri, 01 Jan 2027 14:16:08 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/NHsenko3kR8/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2027-01-01T14:16:08+00:00</p>
+<p>Giriş ve temel tez: Sunucu (ADHDVision / Nik), AI çağında ADHD'li kişilerin creativity, curiosity ve farklı bağlantılar kurma gibi alanlarda avantajlı olabileceğini; AI'ın ise working memory, organizing, planning ve following through eksiklerini kapatabileceğini söylüyor [00:00].</p>
+<p>Hack 19 — ADHD mode ve memory: Custom instructions / personalization kısmına kısa, numaralı (en fazla 5 adımlı, tek seferde 1 adım), 2 dakikalık ilk aksiyon ve buffer'lı süre tahmini isteyen bir prompt yapıştırmayı öneriyor [01:00]. Ayrıca bağlamı korumak için memory özelliğinin açılmasını tavsiye ediyor [02:38].</p>
+<p>Hack 18 — Stop typing, start talking (ve Wispr Flow sponsorluğu): Düşüncelerin yazma hızını geçtiği durumlarda mikrofon/voice kullanımını öneriyor; Stanford speech recognition araştırmasına atıf yapıyor ve sponsoru Wispr Flow'un (Kanto 2 modeli dahil) uygulamalar arası dictation ile dolgu kelimeleri/düzeltmeleri ayıklamasını gösteriyor [03:11].</p>
+<p>Hack 17 — Second brain ve uygulama bağlantıları: 40+ browser tab, email, Slack, Drive ve notları tek tek aramak yerine seçili hesapları (gizlilik ve izinleri kontrol ederek) AI'a bağlayıp soru sorarak bilgi çekmeyi anlatıyor [05:31].</p>
+<p>Hack 16 — ADHD tax tespiti: Unutulan free trial'lar, recurring subscriptions, late fees ve mükerrer alımlar için e-postaları taratıp aylık toplamı çıkarmayı, bank statements ile cross-check yapmayı ve cancellation email taslakları yazdırmayı öneriyor [07:36].</p>
+<p>Hack 15 — Korkutucu mektupları fotoğraftan çözme: Sigorta, vergi veya banka mektuplarının (hassas bilgileri gizleyerek) fotoğrafını yükleyip ne istendiğini, deadline'ı ve ilk 2 dakikalık adımı sadeleştirmeyi anlatıyor [08:56].</p>
+<p>Hack 14 &amp; 13 — Dağınık oda ve buzdolabı karar yorgunluğu: Dağınık odanın fotoğrafını "project manager" prompt'uyla 2 dakikalık ilk adıma bölmeyi; buzdolabının fotoğrafıyla da hyperfocus sonrası tek bir 15 dakikalık yemek önerisi almayı gösteriyor [10:03].</p>
+<p>Hack 12 — Time blindness düzeltme: "5 dakika sürer" yanılgısına karşı AI'dan görevleri alt adımlara bölüp buffer'lı gerçekçi süre tahmini istemeyi öneriyor [11:25].</p>
+<p>Hack 11 — Impulse purchase freni: Satın alma anında AI'dan "brutally honest" şekilde almamak için en güçlü gerekçeleri sıralamasını isteyerek dürtü ile alım arasına mesafe koymayı anlatıyor [12:14].</p>
+<p>Hack 10 — Brain dump'tan plan çıkarma: Voice ile dağınık düşünceleri döküp AI'dan haftanın en kritik 3 işini ve başlaması en kolay olanı seçmesini istemeyi öneriyor [13:07].</p>
+<p>Hack 9 — Spiky profile ve "her şeyi outsource etme" uyarısı: Memory biriktikten sonra AI'a en güçlü 5 yönü sormayı (bunu bilimsel test gibi değil yansıma egzersizi olarak görmeyi) öneriyor [14:20]. Ardından kritik bir denge kuruyor: spiky profile içindeki "dips" (admin, tekrarlayan işler) outsource edilmeli; "spikes" ve anlam üreten struggle tamamen AI'a devredilmemeli [16:31].</p>
+<p>Hack 8 — Soruları AI'a sordurtma: Net prompt yazacak enerji olmadığında AI'dan önce bağlamı netleştirecek soruları tek tek sormasını istemeyi anlatıyor [18:03].</p>
+<p>Hack 7 — Rejection sensitivity ve mesaj analizi: Kısa/muğlak mesajlarda (örneğin tek kelimelik "okay.") en kötü senaryoya kapılmak yerine screenshot üzerinden (kişisel verileri silerek) en iyimser dahil 3 yorum ve sakin yanıt taslağı istemeyi öneriyor [19:12].</p>
+<p>Hack 6 — Zor konuşma provası: Voice modda karşı tarafı gerçekçi ve meydan okuyucu şekilde roleplay yaptırarak zor konuşmalara hazırlanmayı anlatıyor [20:23].</p>
+<p>Hack 5 — Done list (diddo list): To-do list yerine calendar, gönderilen mailler ve mesajlardan o gün gerçekten bitirilenleri çıkaran bir liste oluşturmayı ve kazanılan her dakikayı yeni işle doldurmamayı öneriyor [21:08].</p>
+<p>Hack 4 — Proaktif hatırlatıcı ve sabah brifingi: Kaybolan bildirimler yerine scheduled tasks ile hatırlatma ve hafta içi sabahları kritik mailler/toplantılar/sözler için kısa özet almayı anlatıyor [22:36].</p>
+<p>Hack 3 — Visual dashboards: Adults with ADHD'de visual learning avantajına değinip Claude ile calendar, öncelikler, progress ve Pomodoro timer içeren etkileşimli dashboard kurmaktan bahsediyor [23:28].</p>
+<p>Hack 2 — Curiosity ve rabbit holes: Autobon yakıt verimliliği örneğindeki gibi merak edilen konularda AI ile derinleşmeyi (ancak fact-check şartıyla) öneriyor [24:54].</p>
+<p>Hack 1 — AI body doubling ve master prompt kapanışı: Voice mode'da 50 dakikalık body double olarak ilk adımı seçtirme, check-in yapma ve "done" dedikçe sonraki adımı verme yöntemini anlatıyor [25:53]. Sonda tüm 19 hack'i aynı anda denememek için açıklama kısmındaki master prompt ile tek tek, 2 dakikalık adımlarla ilerlemeyi öneriyor [27:04].</p>]]></description>
+    </item>
+    <item>
+      <title>Jenerik / Kitap Özeti: Akış| Mutluluk Bilimi | Mihaly Csikszentmihalyi</title>
+      <link>https://www.youtube.com/watch?v=tdGJ_gEUT9s</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=tdGJ_gEUT9s</guid>
+      <pubDate>Fri, 01 Jan 2027 14:14:08 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/tdGJ_gEUT9s/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2027-01-01T14:14:08+00:00</p>
+<p>Giriş ve Alex Honnold örneği: Yosemite'de 900 metre yükseklikte i̇psiz/güvenlik önlemsiz tırmanan Alex Honnold (videoda "Alex Hun / Alex Hanold") üzerinden flow (akış) hali anlatılıyor; beyin taramalarında korku merkezi olan amigdala'nın o anlarda devre dışı kaldığı, geçmiş/gelecek ve dertlerin silindiği vurgulanıyor. Mihaly Csikszentmihalyi'nin Akış kitabının bir önceki Psikosibernetik özetiyle bağlantısı kurulup video 4 ana başlığa ayrılıyor.</p>
+<p>Bölüm 1 — Mutluluk paradoksu ve zihinsel entropi: Emeklilikte "hiçbir şey yapmamak" mutluğu getirmiyor; 20 yıllık araştırmaya göre insanlar kapasitelerini zorlayan anlamlı işlerde daha mutlu. Zihin boş kaldığında zihinsel entropi (termodinamiğin ikinci yasası, Dan Brown'ın Başlangıç benzetmesi ve bakımsız bahçe metaforu) kaygı ve kaos üretiyor. Canan Dağdeviren örneği ile Ronaldinho (yetenek + konfor) ve Cristiano Ronaldo (disiplin + amaç) kıyaslanıyor.</p>
+<p>Bölüm 2 — Akışın formülü (zorluk ve beceri grafiği): Dikey eksende zorluk, yatay eksende beceri olmak üzere üç senaryo ele alınıyor: yüksek zorluk/düşük beceri = kaygı-panik (Wimbledon/eğitimsiz yeni çalışan), düşük zorluk/yüksek beceri = sıkıntı (profesörün alfabe yazması/20 yıllık CEO'nun fotokopi çekmesi), dengeli eksenler = flow kanalı (Candy Crush ve FIFA örnekleri).</p>
+<p>Bölüm 3 — Odaklanmanın biyolojisi ve kesintisiz dikkat: Bildirimlerin akışı bozduğu belirtiliyor. 12 saatlik ameliyatta açlık/yorgunluk hissetmeyen cerrah ve Harvard'daki görünmez goril deneyiyle beynin odaklanınca gereksiz verileri filtrelediği anlatılıyor. Ardından 21 Günde Zihnini Formatla eğitimi (7 Ocak'tan itibaren sabah 05:30 Zoom, 4. grup) tanıtılıyor.</p>
+<p>Bölüm 4 — Ototelik kişilik ve uygulama adımları: Yunanca auto + telos kökünden gelen ototelik kişilik (işi dış ödül için değil kendi hazzı için yapma) açıklanıyor. Uygulanabilir 3 adım veriliyor: (1) net hedef (ör. girişteki 3 paragrafı 20 dakikada bitirmek), (2) anında geri bildirim, (3) zorluğu ayarlama/oyunlaştırma.</p>
+<p>Kapanış, yapay zeka önerisi ve toplumsal çağrı: Dale Carnegie'nin İşten ve Yaşamdan Zevk Almanın Yolları alıntısıyla iş-mutluluk ilişkisi vurgulanıyor; yetenek ve kısıtlı zamana göre plan yapmak için yapay zekadan stratejist gibi program isteme öneriliyor. Son bölümde Filistin, Doğu Türkistan ve Sudan hatırlatılarak paylaşım, eğitim, yardım, dua ve boykot çağrısıyla video tamamlanıyor.</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / Living in flow - the secret of happiness with Mihaly Csikszentmihalyi at Happiness &amp; Its Causes 2014</title>
       <link>https://www.youtube.com/watch?v=TzPky5Xe1-s</link>
