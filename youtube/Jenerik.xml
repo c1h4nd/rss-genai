@@ -4,7 +4,22 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:09:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:12:01 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / It's getting harder to balance the power grid. Here's why.</title>
+      <link>https://www.youtube.com/watch?v=NBXu6Z9Fw_M</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=NBXu6Z9Fw_M</guid>
+      <pubDate>Fri, 01 Jan 2027 10:01:41 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/NBXu6Z9Fw_M/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2027-01-01T10:01:41+00:00</p>
+<p>National Control Center &amp; NESO: Tom Scott visits Britain's electricity national control center in Berkshire (not a secret location, though heavily secured), speaking with Craig (Director of System Operations at NESO, the publicly owned National Energy System Operator).</p>
+<p>High-Voltage Grid Map &amp; Interconnectors: The control room displays the high-voltage network across England, Wales, and Scotland—color-coded by voltage (400,000V blue, 275,000V red, and 132,000V purple in Scotland)—along with substations, circuit breakers, bus bars, and subsea interconnectors linking Great Britain to Norway, Denmark, Belgium, the Netherlands, France, Northern Ireland, and the Republic of Ireland (noting EWIC/Green Link status and cross-border electricity flows driven by price differences).</p>
+<p>50 Hz Frequency &amp; Turbine Inertia: The British grid operates at 50 Hz alternating current. Giant spinning turbines in thermal power stations stay locked in sync and act as physical ballast/kinetic energy buffers, slowing down or speeding up slightly to absorb mismatches between generation and demand.</p>
+<p>Shift from Demand Forecasting to Supply: Historically, the main challenge was predicting sudden demand spikes like TV pickup (millions of kettles turning on after a broadcast). With streaming and changing habits, predicting variable supply—especially wind farms (such as Galloper, Greater Gabbard, Gunfleet Sands, mostly offshore)—is now central.</p>
+<p>Routing, Rerouting &amp; Throttling Power: Balancing is both a matching problem and a logistics/transportation problem. Operators use offshore and onshore links (including cables connecting Scotland and North Wales, with plans for two eastern circuits into northern England), flip switches in substations, and throttle power flow on key overhead lines (e.g., around London) so electricity distributes safely.</p>
+<p>Resilience Risks &amp; Loss of Load Expectation: Dr. Debs Pettison (Director of Resilience at NESO) outlines two main risk categories: security threats (subsea cable cuts in the North Sea, cyberattacks, physical attacks on substations, lessons from Ukraine) and weather/climate (planning for a 1-in-20 cold snap plus major infrastructure loss). She explains Loss of Load Expectation (LOLE), noting the UK standard is 3 hours per year while winter outlooks are typically around 0.1 hours.</p>
+<p>Fault Response &amp; Fast Automatic Services: When a major asset like Drax (now biomass) or an interconnector trips, frequency drops rapidly; automated services—led by batteries reaching full output in roughly half a second, followed by pumped hydro storage and other measures—arrest the drop before human intervention or rare industrial load-shifting is needed. Control rooms stay quiet and focused during faults, operating 24/7/365 with restoration plans in place for a hypothetical full blackout.</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / Beyninizdeki Buğudan Kurtulmak</title>
       <link>https://www.youtube.com/watch?v=_4ohKoqzQik</link>
