@@ -4,7 +4,27 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Fri, 01 Jan 2027 09:51:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:54:03 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / The Future of Off-Grid Communication</title>
+      <link>https://www.youtube.com/watch?v=u8ktoB5ec5M</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=u8ktoB5ec5M</guid>
+      <pubDate>Fri, 01 Jan 2027 06:50:07 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/u8ktoB5ec5M/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2027-01-01T06:50:07+00:00</p>
+<p>NOCT tanıtımı ve kapsamı: NOCT (Networked Off-Grid Communications Terminal), Raspberry Pi üzerinde çalışan off-grid communication ve situational awareness platformudur; APRS, packet radio, JS8, Winlink, MeshCore, ADS-B, SDR, GPS ve mapping özelliklerini tek çatıda toplar [00:12].</p>
+<p>Plugin desteği ve community eklentileri: Kullanıcıların FlightRadar24 veya ADS-B Exchange gibi internet tabanlı servislere ADS-B verisi besleme talebi off-grid odağına uymadığı için varsayılan özellik yerine plugin olarak düşünülüyor; ayrıca Meshtastic, TAK Server desteği ve community plugins üzerinde çalışılıyor [00:28], [01:56].</p>
+<p>Bluetooth bataryalardan APRS ile durum sorgulama: Ormandaki uzak digipeater gibi sahadaki bataryaların durumunu görmek için hesap açma ve yakın mesafe gerektiren Bluetooth uygulamaları yerine, batarya Bluetooth bağlantısı reverse engineering ile NOCT'a bağlanıyor; böylece APRS mesajıyla batarya durumu sorgulanabilecek (packet radio veya MeshCore ile de mümkün) [02:17].</p>
+<p>Donanım test tezgahı ve Raspberry Pi modelleri: Test masasında Raspberry Pi 3 B+, Pi 4, Pi 5 ve Pi 3B ile aynı Wi-Fi çipini kullanan Pi Zero 2 W bulunuyor [02:55].</p>
+<p>SDR ve BSS protokolü (GMRS / MURS): PortaPack / HackRF ile yapılan reverse engineering çalışmaları, BTECH ve VGC telsizlerindeki BSS protokolüne odaklanıyor; amaç lisans gerektirmeyen GMRS ve MURS tarafında (örneğin BTECH GMRS-PRO ve GMRS-50PRO) text messaging ve location sharing özelliklerini NOCT'a getirmek [03:15].</p>
+<p>KrakenSDR ve direction finding: Beş SDR'ı bir arada barındıran KrakenSDR ile radyo sinyallerinin yönünü/konumunu tespit edip APRS gibi servislerle paylaşma planlanıyor; yüksek işlem gücü gerektirdiği için Pi 3 ve muhtemelen Pi 4 yerine Pi 5 gerekeceği belirtiliyor [04:46].</p>
+<p>ZimaBoard, Docker ve Linux distro hedefi: NOCT'u ileride kendi Linux distro'su ve Docker container olarak sunma planı kapsamında, 12V ile çalışabilen ve dahili Docker barındıran ZimaBoard test ediliyor [05:42].</p>
+<p>Telsiz ve TNC uyumluluk testleri: CAT control ve dahili sound card için Icom IC-705, özel firmware ve NOCT desteği için Radtel RT-950 Pro, özel firmware ile CAT control sağlanan Quansheng, Bluetooth/serial KISS TNC testleri için BTECH/VGC ve Kenwood TH-D72 / TH-D74 / TH-D75 ile NucleoTNC üzerinde çalışılıyor; ayrıca QDX ve uSDX Plus QRP telsizlere destek planlanıyor [06:20].</p>
+<p>USB audio interface, MeshCore ve GPS: APRS, Packet, JS8 ve Winlink gibi sound card modları için DigiRig Mobile, DigiRig Lite ve SignaLink test ediliyor; MeshCore için KISS ve Companion firmware yüklü RAKwireless WisMesh Tag cihazları ile el tipi Garmin ve USB GPS donanımları kullanılıyor [08:11].</p>
+<p>Hava istasyonu entegrasyonu: 915 MHz sinyali veya Wi-Fi konsolu üzerinden hava istasyonunu NOCT'a bağlayıp APRS ile beacon yayınlama ve mesajla hava raporu döndürme özelliği geliştiriliyor [08:57].</p>
+<p>uConsole, PicoCalc ve mobil/destek planı: ClockworkPi uConsole için doğrudan NOCT'a açılan özel image, PicoCalc için ise APRS ve packet radio odaklı daha hafif "NOCT Retro" sürümü hazırlanıyor; ayrıca smartphone sürümü geliştiriliyor ve proje Ko-fi kademeleri üzerinden desteklenebiliyor [09:30].</p>
+<p>http://www.youtube.com/watch?v=u8ktoB5ec5M</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / Trakya'da Hangi Sahil Kum, Hangisi Taş? Saros'ta 8 Sahil</title>
       <link>https://www.youtube.com/watch?v=_J1K2TzH70Q</link>
