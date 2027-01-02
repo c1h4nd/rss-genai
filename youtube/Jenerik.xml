@@ -4,7 +4,22 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Sat, 02 Jan 2027 09:42:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:45:08 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / I Downloaded the Internet for the Apocalypse</title>
+      <link>https://www.youtube.com/watch?v=gJMxkukEVkM</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=gJMxkukEVkM</guid>
+      <pubDate>Sat, 02 Jan 2027 06:41:12 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/gJMxkukEVkM/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2027-01-02T06:41:12+00:00</p>
+<p>Off-grid internet kavramı ve donanım seçenekleri: Sunucu, 256 GB microSD kart üzerinde internet bağlantısı (Wi-Fi) olmadan çalışan bir offline library gösteriyor [00:00]. Başlangıç için 64 GB SD kart veya thumb drive, büyük video arşivleri için ise 2 TB SSD gibi seçenekler öneriliyor ve kart okuyucu/converter ile bilgisayara bağlanma adımı anlatılıyor [00:23].</p>
+<p>Klasör yapısı ve portable Kiwix: Kartta 13 klasör bulunuyor [00:52]. İlk klasörde bilgisayara kurulum gerektirmeyen portable Kiwix yer alıyor; bu open-source offline reader, indirilen web sitelerini ve ansiklopedileri taramayı sağlıyor [00:59].</p>
+<p>İkinci klasör ve offline web kütüphaneleri: İkinci klasör Kiwix'in okuyabildiği offline web sitelerini ve arşivleri barındırıyor [01:13]. Örnek olarak bicycle Q&amp;A ve cooking Q&amp;A gösteriliyor; engineering, gardening ve woodworking gibi alanların da eklenebileceği belirtiliyor [01:19].</p>
+<p>Offline Wikipedia ve radyo/frekans araması: 7 milyondan fazla makale içeren English Wikipedia'nın çevrimdışı sürümü tanıtılıyor [01:33]. Arama çubuğu üzerinden "frequency allocation" aratılarak ham, CB ve SDR radyolar için amateur radio frequency allocations ve band characteristics incelenebiliyor [01:50].</p>
+<p>Wikibooks ve iFixit örnekleri: Grid-down senaryoları için Wikibooks üzerinden cookbook: aramasıyla simple flatbread tarifi (all-purpose flour, water, vegetable oil) gösteriliyor [02:21]. Ardından iFixit arşivi kullanılarak chainsaw teeth bileme gibi step-by-step onarım rehberlerine erişim örneklendiriliyor [02:53].</p>
+<p>3–13. klasörler (manuel haritalar, videolar ve PDF'ler): Manuel indirilen aerial ve topographic map dosyalarıyla yollar, yapılar, su kütleleri ve arazi detaylarına yakınlaşma gösteriliyor; topographic map okuma rehberi ve US highway system haritası paylaşılıyor [03:13]. Equipment maintenance klasöründe chainsaw carburetor değişimi gibi videolar ve equipment manuals bulunuyor; depolama tasarrufu için videoların 720p veya daha düşük çözünürlükte indirilmesi öneriliyor [04:04].</p>
+<p>Kapanış ve pratik önerisi: Google veya YouTube'da arama yapmadan önce kendi grid-down kurulumundan kontrol etme ve eksik kalanları arşive ekleme yaklaşımı öneriliyor; açıklama kısmında donanım ve ücretsiz kaynak bağlantılarının yer aldığı belirtiliyor [04:34].</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / What if it actually works out?</title>
       <link>https://www.youtube.com/watch?v=5aR-5cNABAI</link>
