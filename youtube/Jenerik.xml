@@ -4,7 +4,22 @@
     <title>Jenerik</title>
     <link>https://www.youtube.com/</link>
     <description>Jenerik AI Summaries</description>
-    <lastBuildDate>Sat, 02 Jan 2027 08:36:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:39:02 +0000</lastBuildDate>
+    <item>
+      <title>Jenerik / [Satisfying] Building a Tiny Pocket AI Assistant</title>
+      <link>https://www.youtube.com/watch?v=25RGnr407PM</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=25RGnr407PM</guid>
+      <pubDate>Sat, 02 Jan 2027 05:32:59 +0000</pubDate>
+      <media:thumbnail url="https://i.ytimg.com/vi/25RGnr407PM/hqdefault.jpg"/>
+      <description><![CDATA[<p>Published: 2027-01-02T05:32:59+00:00</p>
+<p>Proje Özeti: Huy Vector tarafından geliştirilen, iki parmak boyutunda, şarj edilebilir bataryalı ve el yapımı brass-wire (pirinç tel) çerçeveli bir Tiny Pocket AI Assistant (cep boyutunda yapay zeka asistanı).</p>
+<p>Donanım ve Tasarım: Cihaz ESP32-C3 tabanlı; üzerinde 0.96-inch OLED display, microphone, speaker ve Wi-Fi connectivity bulunuyor.</p>
+<p>AI ve Konuşma Yetenekleri: Doğal AI conversation yapabiliyor, soruları yanıtlayabiliyor, şaka yapabiliyor, müzik çalabiliyor, hava durumu söyleyebiliyor ve kullanıcıya hafif "roast" yapabiliyor; ayrıca customizable AI personality ve çoklu dil desteği sunuyor. AI yapılandırmasında Xiaozhi.me kullanılıyor.</p>
+<p>Smart Home Control: ESPHome üzerinden uyumlu akıllı ev cihazlarını sesli komutlarla yönetebiliyor. Videodaki örneklerde (00:00:09 ve 07:11 civarı) aquarium light / fish tank light ve studio light açma komutları, ayrıca volume'u %100'e çıkarma (06:38) gibi etkileşimler görülüyor.</p>
+<p>Hava Durumu ve Kişilik Etkileşimleri: Asistan kendisini "ESP" olarak tanıtıyor, boyutuna "small" denmesine "compact" diyerek karşılık veriyor ve New York için hava durumu yanıtı veriyor (07:41).</p>
+<p>Ek Kaynaklar: Malzeme listesi, wiring diagram, firmware ve kurulum rehberi için huyvector.org/robots-kinetic/pocket-ai-assistant bağlantısı paylaşılmış; arka planda Kevin MacLeod'un "Meditation Impromptu 03" parçası yer alıyor.</p>
+<p>Video Bağlantısı: http://www.youtube.com/watch?v=25RGnr407PM</p>]]></description>
+    </item>
     <item>
       <title>Jenerik / Why You Should Start Skipping Again as You Age | Andrew Huberman</title>
       <link>https://www.youtube.com/watch?v=Xkm4PNEJ71s</link>
